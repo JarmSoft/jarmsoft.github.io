@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WipeShot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg:         #0E1116;
+            --surface:    #171C24;
+            --surface-hi: #1F2632;
+            --border:     rgba(255, 255, 255, 0.09);
+            --emerald:    #10B981;
+            --emerald-hi: #34D399;
+            --indigo:     #818CF8;
+            --text:       #F3F5F8;
+            --subtext:    rgba(243, 245, 248, 0.82);
+            --muted:      rgba(243, 245, 248, 0.56);
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            margin: 0;
+            padding: 0;
+            background-image: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.12) 0%, #0E1116 65%);
+        }
+        .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+        header {
+            text-align: center;
+            margin-bottom: 36px;
+            background-color: var(--surface);
+            padding: 44px 24px 34px;
+            border-radius: 24px;
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--emerald), var(--indigo), var(--emerald));
+        }
+        h1 { margin: 0 0 8px; font-size: 2.2rem; font-weight: 800; color: var(--text); }
+        .subtitle { color: var(--muted); font-size: 0.92rem; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 14px; }
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(52, 211, 153, 0.4);
+            color: var(--emerald-hi);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 999px;
+        }
+        .last-updated { color: var(--muted); font-size: 0.88rem; margin-top: 12px; }
+        .nav-lang { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+        .nav-lang a {
+            background: var(--surface-hi);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .nav-lang a:hover { border-color: var(--emerald-hi); color: var(--emerald-hi); }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 26px;
+            margin-top: 24px;
+        }
+        h2 {
+            color: var(--emerald-hi);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            font-size: 1.45rem;
+            font-weight: 700;
+        }
+        .card h2 { margin-top: 0; }
+        h3 { color: var(--indigo); margin-top: 24px; font-size: 1.12rem; }
+        p, li { color: var(--subtext); font-size: 1rem; }
+        ul { padding-left: 22px; }
+        li { margin-bottom: 8px; }
+        a { color: var(--emerald-hi); }
+        .highlight-box {
+            border-left: 4px solid var(--emerald);
+            background: var(--surface-hi);
+            border-radius: 0 12px 12px 0;
+            padding: 14px 18px;
+            margin: 18px 0;
+        }
+        code {
+            background: rgba(0, 0, 0, 0.35);
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            color: var(--emerald-hi);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 56px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>WipeShot</h1>
+        <p class="subtitle">Smart Screenshot Cleaner &amp; Ephemeral Camera &bull; JarmSoft</p>
+        <span class="badge">Privacy Policy / Política de Privacidad</span>
+        <p class="last-updated">Effective Date / Fecha de entrada en vigor: November 30, 2026</p>
+        <nav class="nav-lang">
+            <a href="#english">English</a>
+            <a href="#espanol">Español</a>
+            <a href="/wipeshot/terms">Terms of Use / Condiciones</a>
+        </nav>
+    </header>
+
+    <section id="english" lang="en">
+        <div class="card">
+            <h2>Privacy Policy (English)</h2>
+            <p><strong>WipeShot</strong> is developed and published by <strong>JarmSoft</strong> ("we", "us", or "our"). WipeShot is built around a strict on-device privacy principle: your screenshots, extracted text, QR codes, and temporary photos stay on your phone and are never uploaded to JarmSoft servers.</p>
+        </div>
+
+        <h2>1. On-Device Image, OCR &amp; Camera Processing</h2>
+        <div class="highlight-box">
+            <p><strong>100% On-Device Processing:</strong> WipeShot analyzes screenshot thumbnails, computes perceptual duplicate hashes (dHash), and performs text recognition (OCR) and QR/barcode scanning <strong>entirely locally on your Android device</strong> using Google ML Kit on-device models. Neither your screenshots, nor extracted text, IBANs, phone numbers, URLs, or ephemeral photos ever leave your device.</p>
+        </div>
+        <ul>
+            <li><strong>Photo &amp; Screenshot Access (<code>READ_MEDIA_IMAGES</code> / Android 14+ Partial Access):</strong> Used exclusively to list, preview, detect duplicates, extract local searchable text, and move items you explicitly select to the Android system trash (30-day recovery).</li>
+            <li><strong>Camera (<code>CAMERA</code>):</strong> Optional permission requested only when you open the Ephemeral Camera to take temporary photos (such as parking spots or notes) stored in private app storage until their selected expiration time.</li>
+            <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used solely for your weekly cleanup reminder and ephemeral expiration alerts.</li>
+        </ul>
+
+        <h2>2. Data Stored Locally</h2>
+        <p>WipeShot stores an index of your screenshots (extracted text, categories, duplicate hashes, pinned items, cleanup stats, and preferences) in a local SQLite database and SharedPreferences on your device. Uninstalling the app or clearing app storage removes this local database.</p>
+
+        <h2>3. Third-Party Services &amp; Telemetry</h2>
+        <p>WipeShot operates with zero JarmSoft backend servers. To keep the app stable, measure anonymous feature usage, offer optional rewarded ads, and process Pro purchases, WipeShot uses:</p>
+        <ul>
+            <li><strong>Google Firebase Analytics:</strong> Collects strictly anonymous, aggregated usage events (such as <code>onboarding_completed</code>, <code>cleanup_completed</code>, <code>paywall_viewed</code>, and <code>purchase_completed</code>). WipeShot explicitly strips and never sends file paths, file names, search queries, OCR text, IBANs, phone numbers, URLs, or QR contents.</li>
+            <li><strong>Google Firebase Crashlytics:</strong> Collects anonymous crash stack traces, app version, OS version, and device model to diagnose and fix bugs.</li>
+            <li><strong>Google AdMob (Voluntary Rewarded Ads Only):</strong> WipeShot has <strong>zero banners and zero interstitials</strong>. AdMob and Google's User Messaging Platform (UMP) consent dialog are initialized <strong>lazily only if a free user explicitly taps to watch a voluntary rewarded video</strong>. In the EEA/UK, UMP requests your consent before loading an ad, and Pro users never initialize or see ads. AdMob may process your Android Advertising ID (AAID) and basic device/IP signals according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+            <li><strong>Google Play Billing &amp; RevenueCat:</strong> All subscriptions and one-time purchases are processed securely by Google Play. RevenueCat validates purchase receipts and manages your Pro entitlement without receiving your payment card details. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>4. Your Rights &amp; Controls (GDPR / CCPA)</h2>
+        <p>You can revoke photo or camera permissions at any time in Android Settings, reset or delete your Android Advertising ID in system privacy settings, or adjust your ad consent preferences inside WipeShot under <strong>Settings &rarr; Ad privacy options</strong> (when applicable). For data inquiries under GDPR or CCPA, contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>WipeShot is not directed at children under 13 (or under 16 in the EEA). We do not knowingly collect personal information from children.</p>
+
+        <h2>6. Contact</h2>
+        <p>Developer: <strong>JarmSoft</strong> &bull; Email: <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
+    </section>
+
+    <section id="espanol" lang="es">
+        <div class="card">
+            <h2>Política de Privacidad (Español)</h2>
+            <p><strong>WipeShot</strong> ha sido desarrollada y publicada por <strong>JarmSoft</strong>. La aplicación se basa en un principio estricto de privacidad local: tus capturas de pantalla, el texto reconocido, los códigos QR y las fotos efímeras permanecen siempre en tu teléfono y nunca se suben a servidores de JarmSoft.</p>
+        </div>
+
+        <h2>1. Procesamiento 100 % en tu Dispositivo</h2>
+        <div class="highlight-box">
+            <p><strong>Sin nube ni envío de imágenes:</strong> WipeShot analiza miniaturas de tus capturas, detecta duplicados y lee texto o códigos QR (OCR local con Google ML Kit) <strong>íntegramente dentro de tu teléfono</strong>. Nunca enviamos tus imágenes, textos detectados, cuentas bancarias (IBAN), teléfonos ni enlaces fuera del dispositivo.</p>
+        </div>
+        <ul>
+            <li><strong>Acceso a fotos y capturas (<code>READ_MEDIA_IMAGES</code>):</strong> Se usa únicamente para mostrar tus capturas, detectar repetidas, indexar texto en local y mover a la papelera del sistema las que decidas limpiar.</li>
+            <li><strong>Cámara (<code>CAMERA</code>):</strong> Permiso opcional que solo se pide al abrir la Cámara Efímera para tomar fotos temporales aisladas de tu galería pública.</li>
+            <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong> Permiso opcional para el recordatorio semanal de limpieza.</li>
+        </ul>
+
+        <h2>2. Servicios de Terceros y Telemetría Anónima</h2>
+        <ul>
+            <li><strong>Firebase Analytics:</strong> Recoge únicamente eventos agregados y anónimos de uso (como limpieza completada o compra realizada), bloqueando expresamente cualquier ruta de archivo, consulta de búsqueda, texto OCR, IBAN, teléfono o enlace.</li>
+            <li><strong>Firebase Crashlytics:</strong> Recoge informes anónimos de fallos técnicos y modelo/versión del dispositivo para corregir errores.</li>
+            <li><strong>Google AdMob (Solo anuncios bonificados voluntarios):</strong> WipeShot no muestra banners ni anuncios sorpresa. El SDK de AdMob y el formulario europeo de consentimiento (UMP) solo se inicializan si un usuario gratuito pulsa voluntariamente ver un vídeo con recompensa. Los usuarios Pro no ven ni cargan anuncios nunca.</li>
+            <li><strong>Google Play Billing y RevenueCat:</strong> Los pagos se procesan de forma segura mediante Google Play. RevenueCat gestiona únicamente la validación anónima de recibos y el estado de la licencia Pro.</li>
+        </ul>
+
+        <h2>3. Tus Derechos y Contacto</h2>
+        <p>Puedes revocar los permisos de fotos o cámara en cualquier momento desde los ajustes de Android, restablecer tu ID de publicidad en el sistema o gestionar tu consentimiento publicitario desde <strong>Ajustes &rarr; Preferencias de privacidad de anuncios</strong> dentro de WipeShot. Para cualquier consulta sobre privacidad (RGPD/CCPA), escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
+    </section>
+
+    <div class="footer">
+        &copy; 2026 JarmSoft &bull; WipeShot &bull; <a href="/wipeshot/terms">Terms of Use / Condiciones de Uso</a>
+    </div>
+</div>
+</body>
+</html>
