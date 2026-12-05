@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T14:23:44.771Z",
+  "updatedAt": "2026-12-05T15:15:20.301Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
-      "value": 23.68,
-      "date": "2026-12-01",
+      "value": 24.24,
+      "date": "2026-12-03",
       "source": "BCRA",
       "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/150?limit=1"
     },
     "BRL": {
       "name": "Selic",
       "value": 13.65,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "Banco Central do Brasil",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados/ultimos/1?formato=json"
     },
@@ -53,8 +53,8 @@
     },
     "ILS": {
       "name": "SHIR",
-      "value": 3.25,
-      "date": "2026-12-04",
+      "value": 0,
+      "date": "2026-12-05",
       "source": "Bank of Israel",
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/?format=csv&lastNObservations=1"
     },
