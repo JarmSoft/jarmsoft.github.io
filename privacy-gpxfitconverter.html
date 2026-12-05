@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - GPX to FIT Converter &amp; Editor</title>
+    <style>
+        :root {
+            --bg: #0B0F1A;
+            --surface: #141B2D;
+            --border: #24304F;
+            --accent: #2E5CFF;
+            --accent-light: #6E9BFF;
+            --text: #F4F6FB;
+            --subtext: #9BA3B5;
+        }
+        body {
+            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            background-color: var(--surface);
+            padding: 36px 20px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+        h1 { color: var(--accent-light); font-size: 2rem; margin: 0 0 8px; }
+        h2 { color: var(--accent-light); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 36px; }
+        p, li { color: var(--subtext); font-size: 1.02rem; }
+        a { color: var(--accent-light); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 22px;
+            margin-top: 18px;
+        }
+        .highlight { color: var(--text); font-weight: 600; }
+        .last-updated { font-size: 0.9rem; color: var(--subtext); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="highlight">GPX to FIT Converter &amp; Editor (com.jarmsoft.gpxfitconverter)</p>
+            <p class="last-updated">Last updated: December 5, 2026 &middot; Developer: JarmSoft</p>
+        </header>
+
+        <div class="card">
+            <p><span class="highlight">Your GPS files never leave your device.</span> All route parsing, pace calculation, elevation profiling and format conversion (GPX, FIT, TCX, KML, KMZ, GeoJSON and CSV) happen 100% locally on your Android device. We do not request location permissions, background GPS access, contacts or health permissions.</p>
+        </div>
+
+        <h2>1. Data Processed Locally Only</h2>
+        <ul>
+            <li><span class="highlight">Route files &amp; exported activities:</span> Processed exclusively in local memory and stored only in your device's local SQLite database if you choose to save them.</li>
+            <li><span class="highlight">App preferences:</span> Units, language, theme, height/weight (for step and calorie estimates) are stored locally via Android SharedPreferences.</li>
+        </ul>
+
+        <h2>2. Third-Party Services &amp; Data Collected</h2>
+        <p>To keep the app free to try, measure stability and process optional Pro unlocks, the app integrates the following SDKs:</p>
+        <ul>
+            <li><span class="highlight">Google AdMob (Advertising):</span> Displays banners, occasional interstitials and optional rewarded video ads (which unlock extra free exports). In the EEA, UK and Switzerland, Google's User Messaging Platform (UMP) requests your consent before showing ads. You can update your consent at any time in <em>Settings &gt; Ad privacy</em>.</li>
+            <li><span class="highlight">Firebase Analytics &amp; Crashlytics (Google):</span> Collects anonymous usage events (such as which export format was selected) and crash reports to improve app reliability. No route coordinates or personal files are ever sent.</li>
+            <li><span class="highlight">Cloud Firestore (Anti-abuse Export Quota):</span> To prevent free export quota abuse across app reinstalls or data resets, the app computes a one-way cryptographic SHA-256 hash of the Android app-scoped device identifier and stores only two integer counters (exports used and rewarded exports earned). No raw device ID, name, email or location is stored.</li>
+            <li><span class="highlight">RevenueCat &amp; Google Play Billing:</span> Processes optional one-time Pro purchases and allows restoring purchases across devices linked to your Google Play account.</li>
+        </ul>
+
+        <h2>3. Children's Privacy</h2>
+        <p>This app is intended for general outdoor and fitness users aged 13 and older. We do not knowingly collect personal information from children under 13.</p>
+
+        <h2>4. Data Deletion &amp; Your Rights</h2>
+        <p>You can delete all local saved routes and history directly inside the app or by uninstalling it. If you have questions about GDPR, CCPA or data practices, contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
+    </div>
+</body>
+</html>
