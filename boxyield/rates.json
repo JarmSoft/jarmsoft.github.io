@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-06T15:18:31.543Z",
+  "updatedAt": "2026-12-07T18:34:30.487Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
@@ -18,50 +18,50 @@
     },
     "CAD": {
       "name": "CORRA",
-      "value": 2.54,
-      "date": "2026-12-03",
+      "value": 2.51,
+      "date": "2026-12-04",
       "source": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=1"
     },
     "CHF": {
       "name": "SARON",
       "value": -0.04,
-      "date": "2026-11-27",
+      "date": "2026-12-04",
       "source": "SNB",
       "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid"
     },
     "EUR": {
       "name": "€STR",
-      "value": 2.4443,
-      "date": "2026-12-04",
+      "value": 2.4451,
+      "date": "2026-12-07",
       "source": "ECB",
       "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2QQF16.CR?format=jsondata&lastNObservations=1&detail=dataonly"
     },
     "GBP": {
       "name": "SONIA",
-      "value": 3.9859,
-      "date": "2026-12-02",
+      "value": 3.986,
+      "date": "2026-12-03",
       "source": "Bank of England",
       "url": "https://www.bankofengland.co.uk/markets/sonia-benchmark"
     },
     "HKD": {
       "name": "HIBOR O/N",
-      "value": 2.77,
-      "date": "2026-12-04",
+      "value": 2.66,
+      "date": "2026-12-07",
       "source": "HKMA",
       "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?pagesize=1"
     },
     "ILS": {
       "name": "SHIR",
-      "value": 0,
-      "date": "2026-12-06",
+      "value": 3.25,
+      "date": "2026-12-07",
       "source": "Bank of Israel",
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/?format=csv&lastNObservations=1"
     },
     "JPY": {
       "name": "TONA",
       "value": 1.227,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Bank of Japan",
       "url": "https://www.stat-search.boj.or.jp/index_en.html"
     },
@@ -74,15 +74,15 @@
     },
     "RUB": {
       "name": "RUONIA",
-      "value": 13.76,
-      "date": "2026-12-03",
+      "value": 13.94,
+      "date": "2026-12-04",
       "source": "Bank of Russia",
       "url": "https://www.cbr.ru/DailyInfoWebServ/DailyInfo.asmx"
     },
     "USD": {
       "name": "SOFR",
-      "value": 3.93,
-      "date": "2026-12-03",
+      "value": 3.91,
+      "date": "2026-12-04",
       "source": "NY Fed",
       "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
     }
