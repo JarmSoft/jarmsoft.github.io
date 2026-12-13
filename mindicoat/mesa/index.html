@@ -7,9 +7,10 @@
 <title>Mindi Coat</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; align-items: center;
          justify-content: center; background: #5a1424; color: #f7efe3;
-         font-family: system-ui, sans-serif; text-align: center; }
+         font-family: system-ui, sans-serif; text-align: center;
+         padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   main { padding: 24px; max-width: 420px; width: 100%; }
   .brand-symbol { font-size: 3rem; margin-bottom: 8px; line-height: 1; user-select: none; }
   h1 { font-size: 2.2rem; margin: 0 0 8px; }
@@ -23,6 +24,10 @@
   a.big:active { transform: scale(0.98); }
   a.big:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
   [hidden] { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    a.big { transition: none; }
+    a.big:active { transform: none; }
+  }
 </style>
 </head>
 <body>
@@ -32,6 +37,10 @@
   <p id="msg" aria-live="polite"></p>
   <div id="loader" class="loading" aria-live="polite" hidden></div>
   <a id="btn" class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.mindicoat" hidden></a>
+  <noscript>
+    <p>Mindi Coat, the Mendikot card game.</p>
+    <a class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.mindicoat">Download Mindi Coat</a>
+  </noscript>
 </main>
 <script>
 (function () {
@@ -165,7 +174,7 @@
   if (isIos) {
     msg.textContent = text.ios;
     btn.textContent = text.moreInfo;
-    btn.href = '/';
+    btn.href = PLAY;
     btn.hidden = false;
     return;
   }

@@ -7,7 +7,9 @@
 <title>Presi</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+  body { margin: 0; min-height: 100vh; min-height: 100dvh;
+         padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+         display: flex; align-items: center;
          justify-content: center; background: #123b2a; color: #f4f1e8;
          font-family: system-ui, sans-serif; text-align: center; }
   main { padding: 24px; max-width: 420px; width: 100%; }
@@ -22,6 +24,10 @@
   a.big:hover { background: #ffd066; }
   a.big:active { transform: scale(0.98); }
   a.big:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    a.big { transition: none; }
+    a.big:active { transform: none; }
+  }
   [hidden] { display: none; }
 </style>
 </head>
@@ -32,6 +38,10 @@
   <p id="msg" aria-live="polite"></p>
   <div id="loader" class="loading" aria-live="polite" hidden></div>
   <a id="btn" class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.president" hidden></a>
+  <noscript>
+    <p>Presi, el juego de cartas del presidente. Descárgalo en Google Play.</p>
+    <a class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.president">Descargar Presi</a>
+  </noscript>
 </main>
 <script>
 (function () {
@@ -197,7 +207,7 @@
   if (isIos) {
     msg.textContent = text.ios;
     btn.textContent = text.moreInfo;
-    btn.href = '/';
+    btn.href = PLAY;
     btn.hidden = false;
     return;
   }
