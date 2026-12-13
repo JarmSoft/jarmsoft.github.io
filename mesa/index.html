@@ -27,7 +27,7 @@
 </head>
 <body>
 <main>
-  <div class="brand-symbol" aria-hidden="true">🃏</div>
+  <div class="brand-symbol" aria-hidden="true"><svg width="64" height="58" viewBox="0 0 64 58" focusable="false"><g transform="rotate(-11 26 30)"><rect x="11" y="7" width="28" height="40" rx="4.5" fill="#ede4d2" stroke="#c89632" stroke-width="1.6"/><path d="M25 21 L29.5 27 L25 33 L20.5 27 Z" fill="#c8322b"/></g><g transform="rotate(10 39 30)"><rect x="25" y="7" width="28" height="40" rx="4.5" fill="#fcf9f2" stroke="#f2c14e" stroke-width="2"/><path d="M32 19 L34.5 25 L39 20.5 L43.5 25 L46 19 L44.8 29.5 L33.2 29.5 Z M33 31 L45 31 L45 34 L33 34 Z" fill="#c89632"/></g></svg></div>
   <h1>Presi</h1>
   <p id="msg" aria-live="polite"></p>
   <div id="loader" class="loading" aria-live="polite" hidden></div>
@@ -37,29 +37,21 @@
 (function () {
   var PLAY = 'https://play.google.com/store/apps/details?id=com.jarmsoft.president';
   var dict = {
-    es: {
-      invite: 'Te han invitado a una mesa de Presi. Instala el juego y se abrirá la mesa.',
-      generic: 'Presi, el juego de cartas del presidente.',
-      download: 'Descargar Presi',
-      redirecting: 'Abriendo Google Play Store...',
-      ios: 'El modo grupo de Presi es, de momento, solo para Android.',
-      moreInfo: 'Conocer más sobre Presi'
+    ca: {
+      invite: 'T\'han convidat a una taula de Presi. Instal·la el joc i s\'obrirà la taula.',
+      generic: 'Presi, el joc de cartes del president.',
+      download: 'Descarregar Presi',
+      redirecting: 'Obrint Google Play Store...',
+      ios: 'El mode grup de Presi és, de moment, només per a Android.',
+      moreInfo: 'Saber-ne més sobre Presi'
     },
-    en: {
-      invite: 'You have been invited to a Presi table. Install the game and the table will open.',
-      generic: 'Presi, the President card game.',
+    da: {
+      invite: 'Du er blevet inviteret til et Presi-bord. Installer spillet, så åbnes bordet.',
+      generic: 'Presi, kortspillet Præsident.',
       download: 'Download Presi',
-      redirecting: 'Opening Google Play Store...',
-      ios: 'Presi group mode is, for now, Android only.',
-      moreInfo: 'Learn more about Presi'
-    },
-    fr: {
-      invite: 'Vous avez été invité à une table de Presi. Installez le jeu et la table s\'ouvrira.',
-      generic: 'Presi, le jeu de cartes du président.',
-      download: 'Télécharger Presi',
-      redirecting: 'Ouverture du Google Play Store...',
-      ios: 'Le mode groupe de Presi est, pour l\'instant, uniquement sur Android.',
-      moreInfo: 'En savoir plus sur Presi'
+      redirecting: 'Åbner Google Play Store...',
+      ios: 'Presis gruppetilstand er indtil videre kun til Android.',
+      moreInfo: 'Læs mere om Presi'
     },
     de: {
       invite: 'Du wurdest an einen Presi-Tisch eingeladen. Installiere das Spiel und der Tisch öffnet sich.',
@@ -69,6 +61,62 @@
       ios: 'Der Gruppenmodus von Presi ist vorerst nur für Android verfügbar.',
       moreInfo: 'Mehr über Presi erfahren'
     },
+    en: {
+      invite: 'You have been invited to a Presi table. Install the game and the table will open.',
+      generic: 'Presi, the President card game.',
+      download: 'Download Presi',
+      redirecting: 'Opening Google Play Store...',
+      ios: 'Presi group mode is, for now, Android only.',
+      moreInfo: 'Learn more about Presi'
+    },
+    es: {
+      invite: 'Te han invitado a una mesa de Presi. Instala el juego y se abrirá la mesa.',
+      generic: 'Presi, el juego de cartas del presidente.',
+      download: 'Descargar Presi',
+      redirecting: 'Abriendo Google Play Store...',
+      ios: 'El modo grupo de Presi es, de momento, solo para Android.',
+      moreInfo: 'Conocer más sobre Presi'
+    },
+    eu: {
+      invite: 'Presi mahai batera gonbidatu zaituzte. Instalatu jokoa eta mahaia irekiko da.',
+      generic: 'Presi, presidentearen karta-jokoa.',
+      download: 'Deskargatu Presi',
+      redirecting: 'Google Play Store irekitzen...',
+      ios: 'Presiren talde modua, oraingoz, Android-erako bakarrik dago.',
+      moreInfo: 'Presiri buruz gehiago jakin'
+    },
+    fi: {
+      invite: 'Sinut on kutsuttu Presi-pöytään. Asenna peli, niin pöytä avautuu.',
+      generic: 'Presi, Presidentti-korttipeli.',
+      download: 'Lataa Presi',
+      redirecting: 'Avataan Google Play Kauppaa...',
+      ios: 'Presin ryhmätila on toistaiseksi saatavilla vain Androidille.',
+      moreInfo: 'Lue lisää Presistä'
+    },
+    fr: {
+      invite: 'Vous avez été invité à une table de Presi. Installez le jeu et la table s\'ouvrira.',
+      generic: 'Presi, le jeu de cartes du président.',
+      download: 'Télécharger Presi',
+      redirecting: 'Ouverture du Google Play Store...',
+      ios: 'Le mode groupe de Presi est, pour l\'instant, uniquement sur Android.',
+      moreInfo: 'En savoir plus sur Presi'
+    },
+    gl: {
+      invite: 'Convidáronte a unha mesa de Presi. Instala o xogo e abrirase a mesa.',
+      generic: 'Presi, o xogo de cartas do presidente.',
+      download: 'Descargar Presi',
+      redirecting: 'Abrindo Google Play Store...',
+      ios: 'O modo grupo de Presi é, de momento, só para Android.',
+      moreInfo: 'Coñecer máis sobre Presi'
+    },
+    hi: {
+      invite: 'आपको Presi की टेबल पर आमंत्रित किया गया है। गेम इंस्टॉल करें और टेबल खुल जाएगी।',
+      generic: 'Presi, प्रेसिडेंट कार्ड गेम।',
+      download: 'Presi डाउनलोड करें',
+      redirecting: 'Google Play Store खुल रहा है...',
+      ios: 'Presi का ग्रुप मोड फिलहाल केवल Android के लिए है।',
+      moreInfo: 'Presi के बारे में और जानें'
+    },
     it: {
       invite: 'Sei stato invitato a un tavolo di Presi. Installa il gioco e il tavolo si aprirà.',
       generic: 'Presi, il gioco di carte del presidente.',
@@ -77,6 +125,46 @@
       ios: 'La modalità gruppo di Presi è, al momento, solo per Android.',
       moreInfo: 'Scopri di più su Presi'
     },
+    ja: {
+      invite: 'Presiのテーブルに招待されました。ゲームをインストールするとテーブルが開きます。',
+      generic: 'Presi、大富豪カードゲーム。',
+      download: 'Presiをダウンロード',
+      redirecting: 'Google Play ストアを開いています...',
+      ios: 'Presiのグループモードは現在Android専用です。',
+      moreInfo: 'Presiについて詳しく見る'
+    },
+    ko: {
+      invite: 'Presi 테이블에 초대되었습니다. 게임을 설치하면 테이블이 열립니다.',
+      generic: 'Presi, 프레지던트 카드 게임.',
+      download: 'Presi 다운로드',
+      redirecting: 'Google Play 스토어를 여는 중...',
+      ios: 'Presi 그룹 모드는 현재 Android 전용입니다.',
+      moreInfo: 'Presi 자세히 알아보기'
+    },
+    nb: {
+      invite: 'Du er invitert til et Presi-bord. Installer spillet, så åpnes bordet.',
+      generic: 'Presi, kortspillet President.',
+      download: 'Last ned Presi',
+      redirecting: 'Åpner Google Play Butikk...',
+      ios: 'Gruppemodus i Presi er foreløpig kun tilgjengelig på Android.',
+      moreInfo: 'Les mer om Presi'
+    },
+    nl: {
+      invite: 'Je bent uitgenodigd voor een Presi-tafel. Installeer het spel en de tafel opent vanzelf.',
+      generic: 'Presi, het kaartspel Presidenten.',
+      download: 'Presi downloaden',
+      redirecting: 'Google Play Store openen...',
+      ios: 'De groepsmodus van Presi is voorlopig alleen voor Android.',
+      moreInfo: 'Meer over Presi'
+    },
+    pl: {
+      invite: 'Zaproszono Cię do stołu w Presi. Zainstaluj grę, a stół otworzy się automatycznie.',
+      generic: 'Presi, gra karciana Prezydent.',
+      download: 'Pobierz Presi',
+      redirecting: 'Otwieranie Google Play...',
+      ios: 'Tryb grupowy w Presi jest na razie dostępny tylko na Androida.',
+      moreInfo: 'Dowiedz się więcej o Presi'
+    },
     pt: {
       invite: 'Você foi convidado para uma mesa de Presi. Instale o jogo e a mesa será aberta.',
       generic: 'Presi, o jogo de cartas do presidente.',
@@ -84,9 +172,18 @@
       redirecting: 'Abrindo a Google Play Store...',
       ios: 'O modo de grupo do Presi é, por enquanto, apenas para Android.',
       moreInfo: 'Saiba mais sobre o Presi'
+    },
+    sv: {
+      invite: 'Du har blivit inbjuden till ett Presi-bord. Installera spelet så öppnas bordet.',
+      generic: 'Presi, kortspelet President.',
+      download: 'Ladda ner Presi',
+      redirecting: 'Öppnar Google Play Butik...',
+      ios: 'Gruppläget i Presi finns tills vidare bara för Android.',
+      moreInfo: 'Läs mer om Presi'
     }
   };
   var lang = (navigator.language || 'en').toLowerCase().split('-')[0];
+  if (lang === 'no' || lang === 'nn') lang = 'nb';
   var text = dict[lang] || dict.en;
   document.documentElement.lang = dict[lang] ? lang : 'en';
 
