@@ -27,7 +27,7 @@
 </head>
 <body>
 <main>
-  <div class="brand-symbol" aria-hidden="true">♠</div>
+  <div class="brand-symbol" aria-hidden="true"><svg width="68" height="68" viewBox="0 0 68 68" focusable="false"><rect x="14" y="13" width="40" height="50" rx="6.5" fill="#f7f2e6" stroke="#c89632" stroke-width="2.2"/><path d="M24 12 L27 5 L34 9.5 L41 5 L44 12 Z" fill="#f5c451" stroke="#b58124" stroke-width="1.1"/><path d="M22 20 C19.5 23.2 18 24.8 18 26.4 C18 27.8 19.1 28.8 20.4 28.8 C21.2 28.8 21.7 28.4 22 27.9 C22.3 28.4 22.8 28.8 23.6 28.8 C24.9 28.8 26 27.8 26 26.4 C26 24.8 24.5 23.2 22 20 Z M20.9 28.6 L20.1 31 L23.9 31 L23.1 28.6 Z" fill="#1c2226"/><path d="M46 47 L49.5 52 L46 57 L42.5 52 Z" fill="#c8322b"/><text x="34" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#1c2226">2</text></svg></div>
   <h1 id="name">Big Two</h1>
   <p id="msg" aria-live="polite"></p>
   <div id="loader" class="loading" aria-live="polite" hidden></div>
@@ -80,12 +80,40 @@
       redirecting: 'Apertura di Google Play Store...',
       androidOnly: 'La modalità gruppo, per ora, è disponibile solo su Android.'
     },
+    ja: {
+      invite: '{n} のテーブルに招待されました。ゲームをインストールするとテーブルが開きます。',
+      generic: '{n}、定番カードゲーム。',
+      download: '{n} をダウンロード',
+      redirecting: 'Google Play ストアを開いています...',
+      androidOnly: 'グループモードは現在 Android のみで利用できます。'
+    },
+    ko: {
+      invite: '{n} 테이블에 초대되었습니다. 게임을 설치하면 테이블이 열립니다.',
+      generic: '{n}, 카드 게임.',
+      download: '{n} 다운로드',
+      redirecting: 'Google Play 스토어 여는 중...',
+      androidOnly: '그룹 모드는 현재 Android에서만 이용할 수 있습니다.'
+    },
+    ms: {
+      invite: 'Anda dijemput ke meja {n}. Pasang permainan ini dan meja akan dibuka.',
+      generic: '{n}, permainan kad klasik.',
+      download: 'Muat turun {n}',
+      redirecting: 'Membuka Google Play Store...',
+      androidOnly: 'Mod kumpulan hanya tersedia di Android buat masa ini.'
+    },
     pt: {
       invite: 'Você foi convidado para uma mesa de {n}. Instale o jogo e a mesa vai abrir.',
       generic: '{n}, o jogo de cartas.',
       download: 'Baixar {n}',
       redirecting: 'Abrindo a Google Play Store...',
       androidOnly: 'O modo grupo está disponível apenas no Android por enquanto.'
+    },
+    pt_PT: {
+      invite: 'Foste convidado para uma mesa de {n}. Instala o jogo e a mesa vai abrir.',
+      generic: '{n}, o jogo de cartas.',
+      download: 'Descarregar {n}',
+      redirecting: 'A abrir a Google Play Store...',
+      androidOnly: 'O modo grupo está disponível apenas para Android por enquanto.'
     },
     nl: {
       invite: 'Je bent uitgenodigd voor een tafel van {n}. Installeer het spel en de tafel gaat open.',
@@ -143,6 +171,13 @@
       redirecting: '正在打开 Google Play 商店...',
       androidOnly: '群组模式目前仅支持 Android。'
     },
+    zh_HK: {
+      invite: '你獲邀加入 {n} 嘅牌桌。裝好遊戲之後就會自動打開牌桌。',
+      generic: '{n}，啤牌遊戲。',
+      download: '下載 {n}',
+      redirecting: '正在打開 Google Play 商店...',
+      androidOnly: '群組模式暫時只支援 Android。'
+    },
     zh_Hant: {
       invite: '你受邀加入 {n} 的牌桌。安裝遊戲後，牌桌就會開啟。',
       generic: '{n}，紙牌遊戲。',
@@ -151,28 +186,44 @@
       androidOnly: '群組模式目前僅支援 Android。'
     }
   };
-  // The game carries the same name as the app's title in each language.
+  // Local game name separated by region/language.
   var names = {
-    fil: 'Pusoy Dos · Big Two',
-    id: 'Capsa Banting · Big 2',
-    zh: 'Big Two · 大老二',
-    zh_Hant: 'Big Two · 鋤大D'
+    fil: 'Pusoy Dos',
+    id: 'Capsa Banting',
+    ja: 'ビッグツー',
+    ko: '빅투',
+    ms: 'Big Two',
+    zh: '锄大地',
+    zh_HK: '鋤大D',
+    zh_Hant: '大老二'
   };
-  var parts = (navigator.language || 'en').toLowerCase().split('-');
+  var parts = (navigator.language || 'en').toLowerCase().replace(/_/g, '-').split('-');
   var lang = parts[0];
+  var country = parts.length > 1 ? parts[parts.length - 1] : '';
   if (lang === 'no' || lang === 'nn') lang = 'nb';
   if (lang === 'tl') lang = 'fil';
   if (lang === 'in') lang = 'id';
+  if (lang === 'pt' && country === 'pt') lang = 'pt_PT';
   if (lang === 'zh') {
-    var traditional = parts.indexOf('hant') >= 0 ||
-      ['tw', 'hk', 'mo'].indexOf(parts[parts.length - 1]) >= 0;
-    lang = traditional ? 'zh_Hant' : 'zh';
+    if (country === 'hk' || country === 'mo') {
+      lang = 'zh_HK';
+    } else if (parts.indexOf('hant') >= 0 || country === 'tw') {
+      lang = 'zh_Hant';
+    } else {
+      lang = 'zh';
+    }
   }
   // Spanish from outside Spain (es-MX, es-AR, es-419...) has its own text.
-  if (lang === 'es' && parts.length > 1 && parts[parts.length - 1] !== 'es') lang = 'es_419';
+  if (lang === 'es' && parts.length > 1 && country !== 'es') lang = 'es_419';
   if (!dict[lang]) lang = 'en';
   var text = dict[lang];
   var name = names[lang] || 'Big Two';
+  if (lang === 'zh' && country === 'sg') name = '大老二';
+  if (lang === 'en') {
+    if (country === 'ph') name = 'Pusoy Dos';
+    else if (country === 'id') name = 'Capsa Banting';
+    else if (country === 'sg' || country === 'hk' || country === 'mo') name = 'Dai Di';
+  }
   function t(key) { return text[key].replace('{n}', name); }
   document.documentElement.lang = lang.replace('_', '-');
   document.title = name;
