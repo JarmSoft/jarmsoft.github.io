@@ -1,0 +1,81 @@
+{
+  "developer": {
+    "name": "JarmSoft",
+    "email": "jarmsoft@gmail.com",
+    "devId": "7895326224582492458"
+  },
+  "packages": {
+    "com.jarmsoft.mineanalyzer": {
+      "slug": "mineanalyzer",
+      "category": "guides",
+      "order": 1,
+      "privacy": "privacy-mineanalyzer.html",
+      "terms": "terms-mineanalyzer.html",
+      "accent": "#16A34A",
+      "aliases": ["minecraft", "mine"]
+    },
+    "com.jarmsoft.addmysteps": {
+      "slug": "addmysteps",
+      "category": "health",
+      "order": 2,
+      "privacy": "privacy-addmysteps.html",
+      "terms": "terms-addmysteps.html",
+      "accent": "#0D9488",
+      "aliases": ["steps"]
+    },
+    "com.jarmsoft.mindicoat": {
+      "slug": "mindicoat",
+      "category": "games",
+      "order": 3,
+      "privacy": "privacy-mindicoat.html",
+      "terms": null,
+      "accent": "#D97706",
+      "aliases": ["mendikot"]
+    },
+    "com.jarmsoft.walkingpadstepcounter": {
+      "slug": "walkingpad",
+      "category": "health",
+      "order": 4,
+      "privacy": "privacy-walkingpadstepcounter.html",
+      "terms": null,
+      "accent": "#0284C7",
+      "aliases": ["walkingpadstepcounter"]
+    },
+    "com.jarmsoft.president": {
+      "slug": "president",
+      "category": "games",
+      "order": 5,
+      "privacy": "privacy-presi.html",
+      "terms": null,
+      "accent": "#7C3AED",
+      "aliases": ["presi"]
+    },
+    "com.jarmsoft.loancalculator": {
+      "slug": "loancalculator",
+      "category": "finance",
+      "order": 6,
+      "privacy": "privacy-loancalculator.html",
+      "terms": null,
+      "accent": "#2563EB",
+      "aliases": ["loan_calculator", "loan"]
+    },
+    "com.jarmsoft.boxyield": {
+      "slug": "boxyield",
+      "category": "finance",
+      "order": 7,
+      "privacy": "privacy-boxyield.html",
+      "terms": "terms-boxyield.html",
+      "accent": "#059669",
+      "aliases": ["options"]
+    },
+    "com.jarmsoft.vinku": {
+      "slug": "vinku",
+      "category": "finance",
+      "order": 8,
+      "privacy": "privacy-vinku.html",
+      "terms": "terms-vinku.html",
+      "accent": "#EA580C",
+      "aliases": ["hipoteca"]
+    }
+  }
+}

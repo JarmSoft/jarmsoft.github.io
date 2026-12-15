@@ -1,112 +1,202 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JarmSoft | Mobile Development</title>
-    <meta name="description" content="Estudio de desarrollo de aplicaciones móviles profesionales.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@700&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --card-bg: rgba(30, 41, 59, 0.7);
-            --card-border: rgba(255, 255, 255, 0.1);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JarmSoft — Aplicaciones Android</title>
+  <meta name="description" content="Catálogo oficial de aplicaciones Android de JarmSoft: juegos de cartas, salud y deporte, finanzas y guías.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JarmSoft — Android Apps">
+  <meta property="og:description" content="Useful, fast & thoughtfully crafted Android apps on Google Play.">
+  <meta property="og:url" content="https://jarmsoft.github.io/">
+  <meta property="og:image" content="https://jarmsoft.github.io/assets/brand/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JarmSoft — Android Apps">
+  <meta name="twitter:description" content="Useful, fast & thoughtfully crafted Android apps on Google Play.">
+  <meta name="twitter:image" content="https://jarmsoft.github.io/assets/brand/og-cover.png">
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            background-image: 
-                radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(147, 51, 234, 0.15) 0px, transparent 50%);
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        .container {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            padding: 4rem 3rem;
-            border-radius: 20px;
-            backdrop-filter: blur(12px);
-            max-width: 600px;
-            width: 90%;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        h1 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 3.5rem;
-            background: linear-gradient(to right, #60a5fa, #c084fc);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 1rem;
-        }
-
-        p {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-            line-height: 1.6;
-            margin-bottom: 2.5rem;
-        }
-
-        .links-container {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            text-decoration: none;
-            padding: 0.8rem 1.5rem;
-            border-radius: 10px;
-            font-weight: 500;
-            transition: all 0.3s ease;
-        }
-
-        .btn-primary {
-            background: rgba(59, 130, 246, 0.2);
-            color: #60a5fa;
-            border: 1px solid rgba(59, 130, 246, 0.4);
-        }
-
-        .btn-primary:hover {
-            background: rgba(59, 130, 246, 0.4);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--text-secondary);
-            border: 1px solid var(--card-border);
-        }
-
-        .btn-secondary:hover {
-            color: var(--text-primary);
-            border-color: var(--text-secondary);
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>JarmSoft</h1>
-        <p>Estudio de desarrollo independiente especializado en la creación de aplicaciones móviles profesionales, herramientas financieras y soluciones de productividad para iOS y Android.</p>
-        
-        <div class="links-container">
-            <a href="mailto:jarmsoft@gmail.com" class="btn btn-primary">Contactar Soporte</a>
-            <a href="privacy.html" class="btn btn-secondary">Política de Privacidad</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" id="brand-tagline">Apps Android útiles, rápidas y cuidadas al detalle</span>
         </div>
+      </a>
+
+      <div class="header-actions">
+        <a class="btn-play-profile" id="play-profile-link" href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17a1.5 1.5 0 0 0 .6 1.2l.1.1 9.5-9.5v-.2L3.7 2.2l-.1.1Zm12.7 12.8-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1Zm-3.2 3.2-9.2 5.2c.4.1.9 0 1.4-.3l10.9-6.2-3.1 1.3Zm0-12.6 3.1 1.3L5.3.8C4.8.5 4.3.4 3.9.5l9.2 5.2Z"/>
+          </svg>
+          <span id="play-profile-label">Google Play</span>
+        </a>
+
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Idioma y región">
+            <option value="es-ES">ES · España</option>
+            <option value="es-419">ES · LatAm</option>
+            <option value="en-US">EN · US</option>
+            <option value="en-GB">EN · UK</option>
+            <option value="en-IN">EN · India</option>
+            <option value="fr-FR">FR</option>
+            <option value="de-DE">DE</option>
+            <option value="pt-BR">PT · Brasil</option>
+            <option value="pt-PT">PT · Portugal</option>
+            <option value="it-IT">IT</option>
+          </select>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="promo-banner" id="promo-banner" hidden>
+        <span class="promo-banner-text" id="promo-text"></span>
+        <button type="button" class="promo-reset" id="promo-reset"></button>
+      </div>
+
+      <div class="controls-row">
+        <div class="filters-bar" id="filters-bar" role="toolbar" aria-label="Categorías"></div>
+        <div class="search-wrap" id="search-wrap" hidden>
+          <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true">
+            <path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.47 9.76l3.64 3.63a1 1 0 0 0 1.42-1.41l-3.64-3.64A5.5 5.5 0 0 0 8.5 3ZM5 8.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0Z"/>
+          </svg>
+          <input type="search" id="search-input" class="search-input" autocomplete="off" spellcheck="false" placeholder="Buscar app...">
+        </div>
+      </div>
+
+      <section class="apps-grid" id="apps-grid" aria-live="polite"></section>
+
+      <noscript>
+        <div class="noscript-box">
+          <h1>JarmSoft — Android Apps</h1>
+          <p>Estudio de desarrollo independiente de aplicaciones Android disponibles en Google Play.</p>
+          <!-- NOSCRIPT_APPS_START -->
+          <ul>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.mineanalyzer">Wiki Minecraft guía y crafteos</a> — <a href="privacy-mineanalyzer.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.addmysteps">AddMySteps: Añadir Pasos</a> — <a href="privacy-addmysteps.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.mindicoat">Mindi Coat: Mendikot offline</a> — <a href="privacy-mindicoat.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.walkingpadstepcounter">Contador pasos cinta de andar</a> — <a href="privacy-walkingpadstepcounter.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.president">Presidente: juego de cartas</a> — <a href="privacy-presi.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.loancalculator">Simulador hipoteca y préstamos</a> — <a href="privacy-loancalculator.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.boxyield">Opciones Bolsa: Calculadora</a> — <a href="privacy-boxyield.html">Privacidad</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.jarmsoft.vinku">Calcular hipoteca: simulador</a> — <a href="privacy-vinku.html">Privacidad</a></li>
+          </ul>
+          <!-- NOSCRIPT_APPS_END -->
+          <p>
+            <a href="https://play.google.com/store/apps/dev?id=7895326224582492458">Perfil oficial en Google Play</a> ·
+            <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a> ·
+            <a href="privacy.html">Política de Privacidad</a>
+          </p>
+        </div>
+      </noscript>
+    </div>
+  </main>
+
+  <div class="sheet-backdrop" id="sheet-backdrop" aria-hidden="true">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <div class="sheet-app-head">
+          <img class="sheet-icon" id="sheet-icon" src="" alt="" width="68" height="68">
+          <div>
+            <h2 class="sheet-title" id="sheet-title"></h2>
+            <div class="card-meta" id="sheet-meta"></div>
+          </div>
+        </div>
+        <button type="button" class="sheet-close" id="sheet-close" aria-label="Cerrar">
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+            <path fill="currentColor" d="M5.3 4.3a1 1 0 0 0-1.4 1.4L8.6 10l-4.7 4.3a1 1 0 1 0 1.4 1.4L10 11.4l4.7 4.3a1 1 0 0 0 1.4-1.4L11.4 10l4.7-4.3a1 1 0 0 0-1.4-1.4L10 8.6 5.3 4.3Z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sheet-body">
+        <div class="gallery-wrap">
+          <div class="gallery-track" id="sheet-gallery"></div>
+        </div>
+        <p class="sheet-summary" id="sheet-summary"></p>
+        <ul class="highlights-list" id="sheet-highlights"></ul>
+      </div>
+
+      <div class="sheet-footer">
+        <div class="sheet-legal-links" id="sheet-legal-links"></div>
+        <a class="btn btn-primary sheet-cta" id="sheet-cta" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+        <path fill="currentColor" d="M5.3 4.3a1 1 0 0 0-1.4 1.4L8.6 10l-4.7 4.3a1 1 0 1 0 1.4 1.4L10 11.4l4.7 4.3a1 1 0 0 0 1.4-1.4L11.4 10l4.7-4.3a1 1 0 0 0-1.4-1.4L10 8.6 5.3 4.3Z"/>
+      </svg>
+    </button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal y soporte">
+          <a id="footer-support" href="mailto:jarmsoft@gmail.com">Soporte</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a id="footer-privacy" href="privacy.html">Política de privacidad general</a>
+        </nav>
+      </div>
+
+      <details class="legal-directory">
+        <summary>
+          <span id="legal-directory-summary">Políticas de privacidad y términos por app</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+          </svg>
+        </summary>
+        <div class="legal-directory-grid" id="legal-directory-grid"></div>
+      </details>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

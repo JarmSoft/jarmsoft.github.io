@@ -1,0 +1,46 @@
+name: Sync JarmSoft portfolio
+
+# Cada día a las 07:00 UTC descubre las apps públicas de JarmSoft en Google Play,
+# actualiza data/apps.json, iconos/capturas .webp, og-cover.png y <noscript> en index.html.
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-portfolio
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install --quiet pillow==11.1.0
+
+      - name: Sync portfolio from Google Play
+        run: python tools/sync-portfolio/sync.py --source play
+
+      - name: Verify portfolio integrity
+        run: python tools/sync-portfolio/verify.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain data/apps.json assets/apps assets/brand/og-cover.png index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A data/apps.json assets/apps assets/brand/og-cover.png index.html
+            git commit -m "chore(portfolio): sync apps from Google Play"
+            git push
+          else
+            echo "Portfolio already up to date"
+          fi

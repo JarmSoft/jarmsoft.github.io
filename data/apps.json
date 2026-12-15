@@ -1,0 +1,1628 @@
+{
+  "developer": {
+    "name": "JarmSoft",
+    "email": "jarmsoft@gmail.com",
+    "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
+  },
+  "generatedAt": "2026-12-15T17:17:26Z",
+  "apps": [
+    {
+      "slug": "mineanalyzer",
+      "package": "com.jarmsoft.mineanalyzer",
+      "category": "guides",
+      "order": 1,
+      "accent": "#16A34A",
+      "rating": 4.5,
+      "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+      "screenshots": [
+        "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+        "assets/apps/mineanalyzer/shot-35164ab956.webp",
+        "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+        "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+      ],
+      "privacy": "privacy-mineanalyzer.html",
+      "terms": "terms-mineanalyzer.html",
+      "aliases": [
+        "minecraft",
+        "mine"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Wiki Minecraft guía y crafteos",
+          "short": "Mobs, pociones, encantamientos y portal al Nether. No incluye el juego.",
+          "summary": "Esta wiki de Minecraft reúne en el móvil lo que más consultas mientras juegas: recetas de crafteo, mobs y sus drops, pociones y calculadoras para el yunque, las granjas y los portales al Nether.",
+          "highlights": [
+            "Abre la app y entra en la sección que necesites, sin crear cuenta.",
+            "Busca un objeto o un mob y consulta sus datos al momento.",
+            "Usa las calculadoras con tus propios números y copia el resultado.",
+            "Guarda en el apartado de mundos las coordenadas y notas de cada partida."
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Wiki Minecraft: guía crafteo",
+          "short": "Recetas, pociones, drops de mobs y calculadora de yunque. No es el juego.",
+          "summary": "Wiki Minecraft en español para consultar recetas de crafteo, pociones, drops de mobs y encantamientos desde tu celular mientras juegas. Es una guía no oficial: no incluye el juego ni sirve para descargarlo.",
+          "highlights": [
+            "Elige una sección: mobs, crafteo, pociones o calculadoras.",
+            "Busca un objeto o una criatura por su nombre y ve sus datos al instante.",
+            "Usa las calculadoras de yunque, portal al Nether o granja.",
+            "Anota coordenadas, spawns y notas de cada uno de tus mundos."
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Wiki Minecraft: Mob Calculator",
+          "short": "Mob drop rates, anvil and Nether portal calculators. Not the game or a mod.",
+          "summary": "Wiki Minecraft is an unofficial companion app with mob drop rates, spawn info and calculators for farms, anvil enchanting and Nether portals, based on Java Edition 1.21.",
+          "highlights": [
+            "Pick a mob, or type an item like Bone or Gunpowder to see which mobs drop it.",
+            "Check drop chances with Looting off or at level I, II or III.",
+            "Open a calculator, enter your farm rate, enchantments or coordinates, and get the answer instantly.",
+            "Every Java Edition 1.21 mob, sorted into Hostile, Passive, Nether, End and Bosses"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Wiki Minecraft Mobs and Drops",
+          "short": "Anvil enchanting order, Nether portal and farm calculators for Java Edition",
+          "summary": "Wiki Minecraft is a companion for Minecraft Java Edition players: check any mob's drops with exact Looting odds, plan cheaper anvil enchanting and convert Nether portal coordinates in seconds.",
+          "highlights": [
+            "Open the mob database and browse Hostile, Passive, Nether, End and Bosses.",
+            "Or type an item, such as Gunpowder or Ender Pearl, to see which mobs drop it.",
+            "Check drop chances and amounts with Looting off or at I, II and III.",
+            "Mobs from Java Edition 1.21 with spawn information: where and how each one appears"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Wiki Minecraft: Guide & Mobs",
+          "short": "Mob drops, enchantment and nether portal calculators for Java. Not the game.",
+          "summary": "Wiki Minecraft: Guide & Mobs is a pocket Minecraft wiki and calculator app for Java Edition 1.21: mob drops, spawn info, anvil enchanting costs and nether portal coordinates.",
+          "highlights": [
+            "Pick a mob category or type an item name such as Bone, Gunpowder or Ender Pearl",
+            "See which mobs drop it, with exact chance and amount for Looting off, I, II or III",
+            "Open the anvil, farm or portal calculator when you need a quick number mid-game",
+            "Every mob in Java Edition 1.21, grouped as Hostile, Passive, Nether, End and Bosses"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Wiki Minecraft guide des mobs",
+          "short": "Drops, calculateur d'enclume, portail du Nether. Appli compagnon, pas le jeu",
+          "summary": "Ce wiki Minecraft pour la Java Edition vous indique quel mob lâche quel objet, combien de temps tournera votre farm et dans quel ordre passer vos enchantements à l'enclume.",
+          "highlights": [
+            "Ouvrez la base de données des mobs et choisissez une catégorie : hostiles, passifs, Nether, End ou boss.",
+            "Tapez un objet dans la recherche, par exemple « os », « poudre à canon » ou « perle », pour voir quels mobs le lâchent.",
+            "Ou passez directement aux calculateurs de farm, d'enclume et de portail.",
+            "Tous les mobs de Minecraft Java Edition 1.21, classés par catégorie"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Wiki Minecraft: Amboss-Rechner",
+          "short": "Verzauberungen, Mob-Drops und Nether-Portale für Java Edition – kein Spiel",
+          "summary": "Diese Minecraft Wiki App bündelt Mob-Drops mit genauen Wahrscheinlichkeiten, einen Amboss-Rechner für Verzauberungen und einen Portal-Rechner für die Java Edition 1.21. Wichtig: Sie ist kein Spiel und enthält Minecraft nicht.",
+          "highlights": [
+            "Wähle einen Bereich: Mobs, Farm-Rechner, Amboss-Rechner oder Portal-Rechner.",
+            "Suche einen Mob oder einen Gegenstand, etwa Knochen oder Schwarzpulver.",
+            "Gib deine Werte ein und lies das Ergebnis sofort ab.",
+            "Alle Mobs der Java Edition 1.21, sortiert nach Feindlich, Passiv, Nether, End und Bosse"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Wiki Minecraft: guia de craft",
+          "short": "Receitas de crafting, poções, mobs e encantamentos. Não é o jogo, é um guia.",
+          "summary": "Wiki Minecraft é um guia de consulta para quem joga Minecraft: receitas de crafting, poções, mobs e drops, encantamentos e calculadoras em um só app. Não é o jogo nem um app oficial, e não instala mods, skins ou mapas.",
+          "highlights": [
+            "Use a busca global para achar um item, mob, poção ou bioma.",
+            "Veja a receita na bancada 3x3 e os ingredientes com a quantidade.",
+            "Abra uma calculadora, informe os dados do seu mundo e veja o resultado na hora.",
+            "Receitas de crafting da bancada de trabalho, fornalha, mesa de ferraria e cortador de pedras."
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Wiki Minecraft: Guia Crafting",
+          "short": "Receitas, poções, mobs e encantamentos do Minecraft. É um guia, não o jogo.",
+          "summary": "Wiki Minecraft reúne num só sítio o que mais se pesquisa durante uma partida: receitas de crafting, poções, mobs com drops e calculadoras para encantamentos, portais do Nether e quintas de mobs.",
+          "highlights": [
+            "Escreve na pesquisa um item, um mob ou uma poção.",
+            "Vê a receita, os ingredientes ou os drops com as probabilidades.",
+            "Para encantar, escolhe o objeto e os encantamentos na calculadora da bigorna e segue a ordem indicada.",
+            "Receitas de crafting da bancada de trabalho 3×3, fornalha, mesa de ferraria e cortador de pedra, organizadas por categorias."
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Wiki Minecraft: guida crafting",
+          "short": "Ricette, mob e drop, calcolatori di incantesimi e portali. Non è il gioco.",
+          "summary": "Wiki Minecraft per consultare mob, drop, ricette di crafting e incantesimi dal telefono mentre giochi. È una guida con calcolatori, non il gioco: Minecraft va installato a parte e i dati si riferiscono alla Java Edition 1.21.",
+          "highlights": [
+            "Scegli una sezione: enciclopedia dei mob, ricerca oggetti o uno dei calcolatori.",
+            "Cerca un mob o un oggetto, oppure inserisci coordinate, incantesimi o quantità.",
+            "Ottieni subito il risultato e, se serve, copialo o condividilo.",
+            "Tutti i mob della Java Edition 1.21: ostili, passivi, del Nether, dell'End e boss"
+          ],
+          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "screenshots": [
+            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
+            "assets/apps/mineanalyzer/shot-35164ab956.webp",
+            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
+            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "addmysteps",
+      "package": "com.jarmsoft.addmysteps",
+      "category": "health",
+      "order": 2,
+      "accent": "#0D9488",
+      "rating": 4.4,
+      "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+      "screenshots": [
+        "assets/apps/addmysteps/shot-fdfddade69.webp",
+        "assets/apps/addmysteps/shot-4c6f4ad0b5.webp",
+        "assets/apps/addmysteps/shot-1ab4772ce2.webp",
+        "assets/apps/addmysteps/shot-76c7974024.webp"
+      ],
+      "privacy": "privacy-addmysteps.html",
+      "terms": "terms-addmysteps.html",
+      "aliases": [
+        "steps"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "AddMySteps: Añadir Pasos",
+          "short": "Añade y recupera pasos en Health Connect y Google Fit. Rápido, fácil y seguro.",
+          "summary": "¿Has caminado en la cinta de andar, se te ha apagado el móvil o lo has dejado cargando y tus pasos no se han registrado?",
+          "highlights": [
+            "Caminatas en cinta de correr o walking pad en casa o el gimnasio (al no bracear, los sensores no cuentan los pasos).",
+            "Entornos laborales donde no puedes llevar el móvil encima (hospitales, fábricas o comercios).",
+            "Paseos con las manos ocupadas: empujando el carrito del bebé o las bolsas de la compra.",
+            "Batería agotada a mitad de paseo o teléfono olvidado en la taquilla."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-a7e1861d23.webp",
+            "assets/apps/addmysteps/shot-a7e1861d23.webp",
+            "assets/apps/addmysteps/shot-02fd225f47.webp",
+            "assets/apps/addmysteps/shot-1b427b9d02.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Agregar pasos manualmente",
+          "short": "Registra tus pasos en Health Connect y Google Fit. Sin conteo automático.",
+          "summary": "AddMySteps te permite agregar pasos manualmente a Health Connect y Google Fit para recuperar caminatas que tu celular o reloj no registró.",
+          "highlights": [
+            "Abre AddMySteps (sin crear cuenta) y concede los permisos de Health Connect.",
+            "En «Agregar pasos», usa un botón rápido o escribe la cifra en «Ingresa el número de pasos».",
+            "Elige fecha y horario de inicio y fin, incluso de días pasados.",
+            "Confirma para guardar tus pasos en Health Connect y verlos en Google Fit."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-9625fb3ec7.webp",
+            "assets/apps/addmysteps/shot-e6ce42f8ea.webp",
+            "assets/apps/addmysteps/shot-80fecfe023.webp",
+            "assets/apps/addmysteps/shot-e37094974d.webp"
+          ]
+        },
+        "en-US": {
+          "title": "AddMySteps: Add Steps Manually",
+          "short": "Log steps you really walked to Health Connect. Works with apps that read it.",
+          "summary": "Did your fitness tracker miss your walking pad session? Did your phone battery die during a walk, or did you leave your device at home?",
+          "highlights": [
+            "Dead Battery: Phone died on an evening walk or commute before hitting your daily 10,000 steps goal.",
+            "Phone-Free Workouts: Walked or ran without carrying a bulky phone in your pocket.",
+            "Phone-Restricted Workplaces: Hospital, school, or job site where carrying a phone is restricted.",
+            "Tracker Sync Errors: Your fitness wearable disconnected or failed to sync with your device."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-fdfddade69.webp",
+            "assets/apps/addmysteps/shot-4c6f4ad0b5.webp",
+            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
+            "assets/apps/addmysteps/shot-76c7974024.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "AddMySteps: Add Steps Manually",
+          "short": "Log steps you really walked to Health Connect. Works with apps that read it.",
+          "summary": "Did your walking pad session go unrecorded? Did your mobile battery die during your evening walk, or does workplace policy prevent you from wearing a fitness tracker?",
+          "highlights": [
+            "Flat Battery on the Commute: Your mobile battery gave up on the train or walk home before registering your daily target.",
+            "Phone-Free Exercise: Played football or went for a run without carrying a heavy mobile in your pocket.",
+            "Wearable Sync Errors: Your pedometer disconnected, leaving an annoying gap in your step history.",
+            "Fast Quick Add: Tap 1K, 2K, 5K, or 10K step presets or type an exact custom number from your treadmill display."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-4bced6c8a8.webp",
+            "assets/apps/addmysteps/shot-7933051c55.webp",
+            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
+            "assets/apps/addmysteps/shot-76c7974024.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "AddMySteps: Add Steps Manually",
+          "short": "Walked without your phone? Add the missing steps so Google Fit can show them.",
+          "summary": "Walked without your phone, left it on charge, or used a treadmill with your phone kept aside? AddMySteps lets you add those missing steps manually to Health Connect, so Google Fit and other apps that read it can include them in your…",
+          "highlights": [
+            "Morning or evening walk when your phone stayed at home",
+            "Treadmill or walking pad session with your phone on the console or in your gym bag",
+            "Fitness band or smartwatch out of battery",
+            "Sports and activities where carrying a phone is not practical"
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-c312d5ec1a.webp",
+            "assets/apps/addmysteps/shot-7933051c55.webp",
+            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
+            "assets/apps/addmysteps/shot-4c187ea803.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "AddMySteps - Ajouter des Pas",
+          "short": "Ajoutez vos pas manquants dans Health Connect. Rapide, simple et sécurisé.",
+          "summary": "AddMySteps est un podomètre manuel simple pour ajouter vos pas directement dans Health Connect. Si votre montre connectée n'a pas enregistré votre activité, si votre téléphone était déchargé ou si vous avez simplement oublié votre…",
+          "highlights": [
+            "Ajout rapide de pas — Saisissez le nombre de pas et la durée en quelques touches. C'est tout.",
+            "Compteur de pas manuel — Idéal quand votre bracelet d'activité, votre smartwatch ou votre podomètre habituel ne fonctionne pas.",
+            "Historique complet — Consultez tous vos ajouts passés pour garder un suivi précis de votre activité de marche.",
+            "Interface intuitive — Pas de menus compliqués. Ouvrez l'application, ajoutez vos pas, c'est terminé."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-39dc2f73af.webp",
+            "assets/apps/addmysteps/shot-f0d81e2d5c.webp",
+            "assets/apps/addmysteps/shot-853790269a.webp",
+            "assets/apps/addmysteps/shot-f9928b1eb8.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Schritte manuell nachtragen",
+          "short": "Schritte über Health Connect für Google Fit eintragen. Zählt nicht selbst.",
+          "summary": "Mit AddMySteps kannst du gelaufene Schritte manuell nachtragen und direkt in Android Health Connect speichern.",
+          "highlights": [
+            "Erteile beim Start die Health-Connect-Berechtigung zum Lesen und Schreiben von Schritten.",
+            "Tippe auf Schritte hinzufügen und wähle eine Schnelleingabe oder Anzahl der Schritte eingeben.",
+            "Wähle Datum und Startzeit deiner Einheit.",
+            "Bestätige den Eintrag für Health Connect samt geschätzter Distanz."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-a4efc5c762.webp",
+            "assets/apps/addmysteps/shot-fa52b2f559.webp",
+            "assets/apps/addmysteps/shot-772af5ccc8.webp",
+            "assets/apps/addmysteps/shot-3726720cf2.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Adicionar passos manualmente",
+          "short": "Registre caminhadas e esteira no Health Connect. Não conta passos sozinho.",
+          "summary": "O AddMySteps permite adicionar passos manualmente ao Health Connect (Conexão Saúde) quando o celular ou relógio não registrou sua caminhada.",
+          "highlights": [
+            "Conceda as permissões de leitura e gravação de passos no Health Connect.",
+            "Toque em Adicionar passos e insira o número de passos ou escolha um atalho (1.000, 2.000, 5.000 ou 10.000).",
+            "Escolha a data e o horário da caminhada e confirme para salvar no Health Connect.",
+            "Verificação inteligente de cadência: receba alertas para manter a proporção entre passos e tempo realista e evitar duplicatas."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-36eb08d180.webp",
+            "assets/apps/addmysteps/shot-9cc408ed4b.webp",
+            "assets/apps/addmysteps/shot-20eaf6d11f.webp",
+            "assets/apps/addmysteps/shot-eca8f058b6.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "AddMySteps: Adicionar Passos",
+          "short": "Adiciona passos ao Health Connect e Google Fit. Recupera os teus passos!",
+          "summary": "O AddMySteps permite adicionar passos manualmente ao Health Connect e Google Fit de forma rápida, simples e segura.",
+          "highlights": [
+            "PRINCIPAIS BENEFÍCIOS ★",
+            "Adicionar passos ao Health Connect: Sincronização direta e nativa com a plataforma de saúde do Android.",
+            "Compatível com Google Fit: Os teus passos manuais aparecem instantaneamente no Google Fit e aplicações vinculadas.",
+            "Registo ultrarrápido: Adiciona os teus passos em menos de 10 segundos com valores predefinidos ou personalizados."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-eee904a522.webp",
+            "assets/apps/addmysteps/shot-4917a24c51.webp",
+            "assets/apps/addmysteps/shot-13042a1f2e.webp",
+            "assets/apps/addmysteps/shot-bc1b470172.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "AddMySteps: Aggiungi Passi",
+          "short": "Aggiungi passi manualmente a Health Connect e Google Fit. Recupera i passi persi",
+          "summary": "AddMySteps ti permette di aggiungere passi manualmente a Health Connect e Google Fit. Se il tuo dispositivo non ha registrato la tua attività fisica, con il nostro contapassi manuale puoi recuperare ogni passo perso e sincronizzarlo…",
+          "highlights": [
+            "CARATTERISTICHE PRINCIPALI ★",
+            "Aggiungi passi a Health Connect — Sincronizzazione diretta e immediata con la piattaforma di Android per i dati di salute.",
+            "Sincronizza con Google Fit — Tutti i tuoi passi manuali appariranno anche su Google Fit e sulle app collegate.",
+            "Inserimento rapido — Registra i passi in meno di 10 secondi. Nessuna configurazione complicata."
+          ],
+          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "screenshots": [
+            "assets/apps/addmysteps/shot-565c2028ac.webp",
+            "assets/apps/addmysteps/shot-0cf06ded44.webp",
+            "assets/apps/addmysteps/shot-c4f7d59504.webp",
+            "assets/apps/addmysteps/shot-0b9eb6ed4f.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "mindicoat",
+      "package": "com.jarmsoft.mindicoat",
+      "category": "games",
+      "order": 3,
+      "accent": "#D97706",
+      "rating": 4.9,
+      "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+      "screenshots": [
+        "assets/apps/mindicoat/shot-0b318ccff7.webp",
+        "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+        "assets/apps/mindicoat/shot-2547e9cb06.webp",
+        "assets/apps/mindicoat/shot-0f36f56333.webp"
+      ],
+      "privacy": "privacy-mindicoat.html",
+      "terms": null,
+      "aliases": [
+        "mendikot"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Mindi Coat: Mendikot offline",
+          "short": "Juego de cartas indio de los dieces: tú y tu compañero contra la máquina",
+          "summary": "Mindi Coat es el Mendikot, el juego de cartas indio de los dieces, para jugar offline contra la máquina con una pareja que juega para el equipo.",
+          "highlights": [
+            "Priya se sienta enfrente como tu pareja; Ravi y Kabir son los rivales.",
+            "Se reparten 13 cartas a cada uno (5, 4 y 4) y se juega en sentido contrario a las agujas del reloj.",
+            "Gana la mano el equipo que capture 3 o 4 de los cuatro dieces. Con dos dieces por equipo, gana quien haga 7 bazas o más.",
+            "Si te llevas los cuatro dieces haces mendikot, y también puedes ir a por las 13 bazas."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Mindi Coat: Mendikot offline",
+          "short": "Cartas de la India: gana los dieces con tu compañero contra la computadora",
+          "summary": "Mindi Coat es el clásico juego de cartas de la India en el que todo gira en torno a los dieces. Juegas sin internet y en pareja con la computadora contra dos rivales de la computadora: no tiene modo online ni multijugador.",
+          "highlights": [
+            "Cuatro jugadores, dos equipos y una baraja francesa de 52 cartas.",
+            "Gana la mano el equipo que se lleva 3 o 4 de los cuatro dieces. Con dos y dos, gana el equipo con 7 bazas o más.",
+            "Llévate los cuatro dieces para hacer mendikot, o las 13 bazas para una barrida (whitewash).",
+            "Tres niveles: Fácil, Normal y Difícil. En Difícil, los rivales recuerdan cada carta que sale y planean con anticipación."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Mindi Coat: Mendikot Card Game",
+          "short": "Classic Indian trick-taking card game offline. Smart AI team and custom rules.",
+          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with an AI partner who plays for the team, pick band hukum or cut hukum, and enjoy a traditional trick-taking match anytime with no internet and…",
+          "highlights": [
+            "Three skill levels: Easy, Normal, and Hard.",
+            "On Hard, opponents track every card played and anticipate moves.",
+            "Computer players never peek at your hand; cards are shuffled fairly and at random.",
+            "Your AI partner supports you: passing a ten when your trick is secure and protecting their own tens."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Mindi Coat: Mendikot Offline",
+          "short": "Classic Mendikot card game vs computer. Band hukum and cut hukum modes offline.",
+          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with a partner who plays for the team, pick band hukum or cut hukum, and deal a hand whenever you like, with no internet and no sign-up required.",
+          "highlights": [
+            "Three levels: Easy, Normal and Hard.",
+            "On Hard, opponents remember every card played and plan ahead.",
+            "No computer player ever sees your cards, and deals are shuffled at random.",
+            "Your partner plays for the team: it gives you a ten when your trick is safe and keeps its own tens out of danger."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Mindi Coat: Mendikot Offline",
+          "short": "Mendikot card game vs computer with a smart partner. Band hukum and cut hukum",
+          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with a partner who plays for the team, pick band hukum or cut hukum, and deal a hand whenever you like, with no internet and no sign-up.",
+          "highlights": [
+            "Three levels: Easy, Normal and Hard.",
+            "On Hard, opponents remember every card played and plan ahead.",
+            "No computer player ever sees your cards, and regular deals are shuffled at random.",
+            "Your partner plays for the team: it gives you a ten when your trick is safe and keeps its own tens out of danger."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Mindi Coat : Mendikot offline",
+          "short": "Jeu de cartes indien en équipe contre l'ordinateur, sans mode en ligne",
+          "summary": "Mindi Coat vous fait jouer au Mendikot, le jeu de cartes indien où l'on se dispute les dix, hors ligne contre l'ordinateur.",
+          "highlights": [
+            "Trois niveaux : Easy, Normal et Hard. En Hard, les adversaires retiennent chaque carte jouée et anticipent.",
+            "Aucun joueur virtuel ne voit vos cartes et les donnes classiques sont mélangées au hasard.",
+            "Votre partenaire joue pour l'équipe : un dix vous est donné quand le pli est sûr, ses propres dix restent à l'abri.",
+            "Atout caché (band hukum) en deux versions, cut hukum ou atout aléatoire."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Mindi Coat: Mendikot Offline",
+          "short": "Indisches Kartenspiel mit Computerpartner und Band Hukum. Kein Online-Modus.",
+          "summary": "Mindi Coat bringt das indische Stichspiel Mendikot offline auf dein Gerät: Du spielst im 2-gegen-2-Team mit Computerpartnerin gegen zwei Computergegner, ohne Konto und Internet.",
+          "highlights": [
+            "Wähle Trumpfart (Band Hukum in zwei Varianten, Cut Hukum oder Zufallstrumpf) sowie 3, 5, 7 Runden oder freies Spiel.",
+            "Starte auf Easy, Normal oder Hard oder nutze die geführte Hand (Guided Hand) mit Trainer-Erklärung zu jedem Zug.",
+            "App-Sprache: Englisch und Hindi (nicht Deutsch).",
+            "Reines Einzelspieler-Kartenspiel ohne Konto; Internet nur für Werbung, Käufe und Feedback."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Mindi Coat offline: Mendikot",
+          "short": "Jogo de cartas indiano em dupla contra o computador. Band hukum e cut hukum.",
+          "summary": "Mindi Coat é o jogo de cartas indiano dos dez, também chamado de Mendikot, para jogar offline contra o computador.",
+          "highlights": [
+            "Comece uma mão na hora, sem cadastro e sem internet.",
+            "Escolha o trunfo: band hukum (trunfo oculto), cut hukum ou aleatório.",
+            "Você e a Priya, sentados frente a frente, jogam contra Ravi e Kabir.",
+            "Capture 3 ou 4 dos quatro dez para vencer a mão. Com dois dez para cada dupla, vence quem fizer 7 vazas ou mais."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Mindi Coat: Mendikot offline",
+          "short": "Jogo de cartas indiano dos dez, a pares contra o computador, com band hukum",
+          "summary": "Mindi Coat é o Mendikot, o jogo de cartas indiano dos dez, para jogar offline contra o computador: tu e o teu parceiro contra dois adversários, sem internet e sem registo.",
+          "highlights": [
+            "Escolhe o nível (Easy, Normal ou Hard) e a forma de escolher o trunfo.",
+            "Joga em equipa com a Priya, à tua frente, contra o Ravi e o Kabir.",
+            "Ganha a mão a equipa que apanhar 3 ou 4 dos quatro dez. Com dois para cada lado, ganha quem fizer 7 ou mais vazas.",
+            "Os quatro dez são um mendikot; as 13 vazas, um whitewash."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Mindi Coat: Mendikot offline",
+          "short": "Gioco di carte indiano in coppia contro il computer: band hukum e cut hukum",
+          "summary": "Mindi Coat è il Mendikot, il gioco di carte indiano dei dieci, da giocare offline contro il computer in coppia con un compagno virtuale.",
+          "highlights": [
+            "Giochi in quattro con un mazzo da 52 carte: tu e Priya, seduti di fronte, contro Ravi e Kabir.",
+            "Prendi 3 o 4 dei quattro dieci per vincere la mano. Con due dieci a testa vince chi fa almeno 7 prese.",
+            "Tutti e quattro i dieci valgono un mendikot; tutte e 13 le prese, un cappotto.",
+            "Tre livelli (Easy, Normal e Hard): in Hard gli avversari ricordano ogni carta giocata e pianificano le mosse."
+          ],
+          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "screenshots": [
+            "assets/apps/mindicoat/shot-0b318ccff7.webp",
+            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
+            "assets/apps/mindicoat/shot-2547e9cb06.webp",
+            "assets/apps/mindicoat/shot-0f36f56333.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "walkingpad",
+      "package": "com.jarmsoft.walkingpadstepcounter",
+      "category": "health",
+      "order": 4,
+      "accent": "#0284C7",
+      "rating": 4.1,
+      "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+      "screenshots": [
+        "assets/apps/walkingpad/shot-f541b4661d.webp",
+        "assets/apps/walkingpad/shot-015431d185.webp",
+        "assets/apps/walkingpad/shot-1c42fc1189.webp",
+        "assets/apps/walkingpad/shot-0f01431f8f.webp"
+      ],
+      "privacy": "privacy-walkingpadstepcounter.html",
+      "terms": null,
+      "aliases": [
+        "walkingpadstepcounter"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Contador pasos cinta de andar",
+          "short": "Pasos en tu walking pad según la velocidad, sin Bluetooth y con Health Connect",
+          "summary": "Cuenta pasos, distancia y calorías mientras caminas en una cinta de andar o walking pad bajo la mesa.",
+          "highlights": [
+            "Conecta Health Connect o sáltalo por ahora.",
+            "Pon la velocidad que marca tu cinta, en km/h o mph.",
+            "Pulsa Finalizar para guardar la caminata y sincronizarla.",
+            "Burbuja flotante con pasos, velocidad y controles rápidos encima del navegador, documentos o videollamadas."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Walking Pad: pasos caminadora",
+          "short": "Ingresa la velocidad y calcula tus pasos bajo el escritorio. Sin Bluetooth",
+          "summary": "Walking Pad Step Counter calcula tus pasos, distancia y calorías cuando caminas en una caminadora de escritorio o walking pad, para que lo que caminas mientras trabajas cuente.",
+          "highlights": [
+            "Conecta Health Connect o déjalo para después.",
+            "Ingresa la velocidad de la caminadora en km/h o mph.",
+            "Al terminar, guarda la caminata y sincronízala.",
+            "Burbuja flotante con pasos, velocidad y controles encima de otras apps, incluso en videollamadas."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Walking Pad: Desk Step Counter",
+          "short": "Treadmill steps from the speed you enter. No Bluetooth. Health Connect sync",
+          "summary": "Walking Pad Step Counter turns time on a walking pad or under-desk treadmill into steps, distance and calories, and saves each walk to Health Connect.",
+          "highlights": [
+            "Connect Health Connect, or skip it for now.",
+            "Set your treadmill speed in mph or km/h.",
+            "Tap Start work walk and keep working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
+            "Tap Finish to save the walk and sync it."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Walking Pad: Desk Step Counter",
+          "short": "Under desk treadmill steps from the speed you enter. Syncs to Health Connect",
+          "summary": "Walking Pad Step Counter works out your steps, distance and calories on a walking pad or under desk treadmill while you work, then saves each walk to Health Connect.",
+          "highlights": [
+            "Connect Health Connect, or skip it for now.",
+            "Enter your treadmill speed in km/h or mph.",
+            "Tap Start work walk and carry on working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
+            "Tap Finish to save the walk and sync it to Health Connect."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Walking Pad Step Counter Desk",
+          "short": "Desk treadmill steps from your speed, no Bluetooth. Saves to Health Connect",
+          "summary": "Walking Pad Step Counter counts your steps, distance and calories while you walk on a walking pad or under-desk treadmill during work-from-home hours.",
+          "highlights": [
+            "Connect Health Connect, or skip it for now.",
+            "Set your treadmill speed in km/h or mph.",
+            "Tap Start work walk and carry on working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
+            "Tap Finish to save the walk and sync it to Health Connect."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Walking Pad : podomètre bureau",
+          "short": "Compteur de pas pour tapis de marche, sans Bluetooth, synchro Health Connect",
+          "summary": "Walking Pad Step Counter est un podomètre pour walking pad et tapis de marche sous le bureau : il calcule vos pas, la distance et les calories selon la vitesse, la durée et votre foulée.",
+          "highlights": [
+            "Connectez Health Connect (Santé Connect), ou passez cette étape.",
+            "Réglez la vitesse affichée sur votre tapis, en km/h ou mph.",
+            "Lancez la marche et travaillez : pas, distance, calories et cadence s'affichent en direct. Pause pour un appel, puis Reprendre.",
+            "Touchez Terminer pour enregistrer la séance et la synchroniser."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Laufband Schrittzähler Büro",
+          "short": "Walking Pad: Schritte aus Tempo und Zeit berechnen, Sync mit Health Connect",
+          "summary": "Laufband Schrittzähler fürs Walking Pad: Die App berechnet Schritte, Distanz und Kalorien aus der Geschwindigkeit deines Laufbands, deiner Gehzeit und deiner Schrittlänge, während du im Büro oder Homeoffice am Schreibtisch gehst.",
+          "highlights": [
+            "Verbinde Health Connect oder überspringe den Schritt vorerst.",
+            "Gib die Geschwindigkeit ein, die dein Laufband anzeigt, in km/h oder mph.",
+            "Starte die Einheit und arbeite weiter. Schritte, Distanz, Kalorien und Kadenz laufen live mit. Pausieren geht jederzeit.",
+            "Beende die Einheit, um sie zu speichern und zu synchronisieren."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Contador de passos na esteira",
+          "short": "Para walking pad e esteira de mesa: sem Bluetooth, envia ao Health Connect",
+          "summary": "O Walking Pad Step Counter é um contador de passos para walking pad e esteira de mesa: calcula passos, distância e calorias pela velocidade, pelo tempo e pela sua passada, e salva cada caminhada no Health Connect.",
+          "highlights": [
+            "Conecte o Health Connect ou pule por enquanto.",
+            "Informe a velocidade da esteira, em km/h ou mph.",
+            "Toque em Terminar para salvar a caminhada e sincronizar.",
+            "Bolha flutuante: passos, velocidade e controles rápidos sobre o navegador, documentos ou videochamadas."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Contador de passos Walking Pad",
+          "short": "Passos na passadeira de secretária, sem Bluetooth e com Health Connect",
+          "summary": "Walking Pad Step Counter conta passos, distância e calorias enquanto caminha numa passadeira de secretária ou walking pad, para que os passos do dia de trabalho fiquem registados.",
+          "highlights": [
+            "Ligue o Health Connect ou deixe para mais tarde.",
+            "Defina a velocidade que aparece na passadeira, em km/h ou mph.",
+            "Termine para guardar a sessão e sincronizá-la.",
+            "Bolha flutuante: passos, velocidade e controlos rápidos sobre o navegador ou videochamadas."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Contapassi per tapis roulant",
+          "short": "Passi sul walking pad da scrivania calcolati dalla velocità, senza Bluetooth",
+          "summary": "Contapassi per tapis roulant da scrivania e walking pad: calcola passi, distanza e calorie dalla velocità del nastro, dal tempo e dalla tua falcata, e salva ogni camminata su Health Connect.",
+          "highlights": [
+            "Collega Health Connect oppure salta per ora.",
+            "Imposta la velocità del tapis roulant, in km/h o mph.",
+            "Tocca Termina per salvare e sincronizzare.",
+            "Bolla mobile con passi, velocità e comandi rapidi sopra browser, documenti e videochiamate."
+          ],
+          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "screenshots": [
+            "assets/apps/walkingpad/shot-f541b4661d.webp",
+            "assets/apps/walkingpad/shot-015431d185.webp",
+            "assets/apps/walkingpad/shot-1c42fc1189.webp",
+            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "president",
+      "package": "com.jarmsoft.president",
+      "category": "games",
+      "order": 5,
+      "accent": "#7C3AED",
+      "rating": null,
+      "icon": "assets/apps/president/icon-9741abb90f.webp",
+      "screenshots": [
+        "assets/apps/president/shot-febf1600af.webp",
+        "assets/apps/president/shot-bf7f077ebe.webp",
+        "assets/apps/president/shot-f6817e78bd.webp",
+        "assets/apps/president/shot-41a147c7df.webp"
+      ],
+      "privacy": "privacy-presi.html",
+      "terms": null,
+      "aliases": [
+        "presi"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Presidente: juego de cartas",
+          "short": "Con baraja española, contra la máquina o con amigos en persona sin internet",
+          "summary": "Presi es el juego de cartas del Presidente con baraja española, para jugar contra la máquina o con amigos en la misma mesa sin internet. No tiene partidas en línea contra desconocidos ni chat: se juega en solitario o en persona.",
+          "highlights": [
+            "Al abrir Presi por primera vez, el tutorial de Cómo jugar te guía con una mano de práctica.",
+            "En Partida nueva eliges de 3 a 6 jugadores, dificultad (Fácil, Normal o Difícil) y duración.",
+            "En cada turno juegas o pulsas Pasar hasta vaciar tu mano.",
+            "Preajuste España (40 cartas): elige si manda el 2 o el as y si usas el 2 o el 5 de oros como carta especial."
+          ],
+          "icon": "assets/apps/president/icon-3f8dca606d.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Presidente: juego de cartas",
+          "short": "Clásico de naipes sin internet contra la máquina o en persona con amigos.",
+          "summary": "Presi es el clásico juego de cartas Presidente para jugar sin internet contra la máquina o en persona con tus amigos, cada uno desde su celular. No incluye partidas en línea contra desconocidos ni chat.",
+          "highlights": [
+            "Al abrir Presi, un tutorial interactivo te enseña a jugar con una mano de práctica.",
+            "Eliges de 3 a 6 jugadores, dificultad de los bots (Fácil, Normal o Difícil) y duración de la partida.",
+            "Desde la segunda ronda, las cartas se intercambian según el puesto en la mesa.",
+            "Baraja francesa de 52 cartas (preajuste Clásico en Ajustes), con comodines y la regla de que el 2 limpia la mesa."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "en-US": {
+          "title": "President: Scum Card Game",
+          "short": "Offline Capitalism against fair AI. Single-player only, with 8 house rules.",
+          "summary": "Presi brings the classic President card game, also known as Scum or Capitalism, to your phone for fast, fair matches against smart AI.",
+          "highlights": [
+            "Choose your table size, difficulty, and house rules in Settings, then tap New match to deal immediately with no account required.",
+            "Tap Play to shed higher cards, use Pass when holding back, or tap Hint if you want a quick suggestion during your turn.",
+            "Check Statistics between rounds to follow your win streaks, total matches, and time spent as President.",
+            "Flexible tables for 3 to 6 players: switch between quick small-table rounds and full six-player sessions."
+          ],
+          "icon": "assets/apps/president/icon-9741abb90f.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "President: Offline Card Game",
+          "short": "Classic Scum and Capitalism solo card play against fair AI. 8 house rules.",
+          "summary": "Play the classic President card game (also known as Scum or Capitalism) in a clean, fast offline card game against smart computer opponents.",
+          "highlights": [
+            "Tap New match to start a table of 3 to 6 players, or visit Settings to choose your difficulty and house rules.",
+            "Check Statistics after each session to track your win streaks, match history, and percentage of rounds finished as President.",
+            "Completely offline: play anywhere without an internet connection or waiting for other players.",
+            "3 to 6 players: customise the table size for quick hands or full-table matches."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "President Card Game Offline",
+          "short": "Single-player President and Capitalism vs AI. Custom house rules, fair play.",
+          "summary": "Enjoy the classic President card game offline against smart AI opponents, also known as Capitalism. Designed for solo players who want fast, fair card-shedding rounds without an internet connection, this is a single-player game with…",
+          "highlights": [
+            "Clear your hand first to claim the President seat, exchange cards before the next round, and defend your rank across matches.",
+            "Flexible table and difficulty: play with 3 to 6 players across three balanced AI levels (Easy, Normal, and Expert).",
+            "Match Statistics: track your win streaks, total games played, and how often you hold the President rank.",
+            "Clean tabletop feel: classic felt themes, crisp animations, smooth touch controls, and haptic feedback."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Président : jeu de cartes",
+          "short": "Parties solo hors ligne contre l'IA : 8 règles maison et donnes équitables.",
+          "summary": "Presi est une adaptation du jeu de cartes classique du Président conçue pour jouer en solo hors ligne contre l'IA, sans compte ni connexion internet.",
+          "highlights": [
+            "Réglez le nombre de joueurs (3 à 6), le niveau (Facile, Normal ou Expert) et vos règles maison dans Paramètres.",
+            "Jouez à votre rythme avec les boutons Passer et Indice, puis suivez votre progression dans Statistiques.",
+            "Jeu équitable : la distribution est aléatoire et l'IA ne voit jamais vos cartes.",
+            "De 3 à 6 joueurs et 3 niveaux de difficulté équilibrés (Facile, Normal et Expert)."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Präsident Kartenspiel: Presi",
+          "short": "Präsidenten offline gegen faire KI mit 8 Hausregeln. Reines Solo-Spiel.",
+          "summary": "Presi bringt das klassische Präsident Kartenspiel als flüssige Offline-Version auf dein Smartphone. Du spielst jederzeit gegen faire Computergegner und kletterst Runde für Runde in der Tisch-Rangordnung nach oben.",
+          "highlights": [
+            "Tippe auf Spielen oder Neues Spiel, um direkt ohne Konto am Filztisch zu starten.",
+            "Wähle in den Einstellungen Spielerzahl (3 bis 6), Schwierigkeitsstufe und Hausregeln.",
+            "Nutze bei Bedarf das Schritt-für-Schritt-Tutorial unter Spielregeln sowie Passen und Tipp im Spiel.",
+            "Komplett offline spielbar: Spiele Präsidenten überall und jederzeit ohne Internetverbindung und ohne Wartezeiten auf Mitspieler."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Presidente: jogo de cartas",
+          "short": "Baralho sem internet contra o computador: só um jogador, sem modo online.",
+          "summary": "Presi traz o jogo de cartas Presidente para o seu celular, com partidas rápidas e justas contra o computador. É um jogo offline só para um jogador: não tem modo multijogador online nem chat, e não precisa de conta.",
+          "highlights": [
+            "Em Configurações, escolha o número de jogadores, a dificuldade e as regras da casa.",
+            "Toque em Nova partida e as cartas são distribuídas na hora, sem cadastro.",
+            "Na sua vez, escolha as cartas e toque em Jogar, use Passar para segurar a mão ou peça uma Dica.",
+            "As cartas são embaralhadas de forma aleatória a cada rodada."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Presidente: jogo de cartas",
+          "short": "Partidas offline contra o computador, sem internet, justas e configuráveis.",
+          "summary": "Presi traz-te o clássico jogo de cartas Presidente para jogares sem internet contra o computador, em partidas rápidas e justas.",
+          "highlights": [
+            "Toca em Jogar ou inicia uma Nova partida escolhendo o número de jogadores e a dificuldade em Configurações.",
+            "No final de cada ronda, consulta o teu progresso em Estatísticas e defende o teu lugar na ronda seguinte.",
+            "Partidas totalmente sem internet: joga cartas offline em qualquer lugar, sem esperas nem falhas de ligação.",
+            "Mesa de 3 a 6 jogadores: adapta o ritmo da partida entre duelos rápidos e mesas cheias."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Presidente: Gioco di Carte",
+          "short": "Classico gioco di carte Presidente o Culo offline contro i bot. Veloce ed equo.",
+          "summary": "Divertiti con il classico gioco di carte Presidente (noto popolarmente anche come Culo) in una versione curata nei dettagli, fluida e progettata per giocare offline contro il computer.",
+          "highlights": [
+            "Completamente offline: gioca in ogni momento e ovunque, senza attese né problemi di connessione.",
+            "Da 3 a 6 giocatori: partite dinamiche e configurabili in base alle tue preferenze.",
+            "3 livelli di difficoltà equilibrati (Facile, Normale ed Esperto) che mettono alla prova la tua abilità in modo leale.",
+            "Statistiche dettagliate: serie di vittorie, percentuale di mani chiuse da Presidente e andamento delle partite."
+          ],
+          "icon": "assets/apps/president/icon-4c14990240.webp",
+          "screenshots": [
+            "assets/apps/president/shot-febf1600af.webp",
+            "assets/apps/president/shot-bf7f077ebe.webp",
+            "assets/apps/president/shot-f6817e78bd.webp",
+            "assets/apps/president/shot-41a147c7df.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "loancalculator",
+      "package": "com.jarmsoft.loancalculator",
+      "category": "finance",
+      "order": 6,
+      "accent": "#2563EB",
+      "rating": 5.0,
+      "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+      "screenshots": [
+        "assets/apps/loancalculator/shot-4847312408.webp",
+        "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+        "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+        "assets/apps/loancalculator/shot-6f76c21eae.webp"
+      ],
+      "privacy": "privacy-loancalculator.html",
+      "terms": null,
+      "aliases": [
+        "loan_calculator",
+        "loan"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Simulador hipoteca y préstamos",
+          "short": "Calculadora de cuota, TAE y amortización anticipada. No concede préstamos.",
+          "summary": "Simulador de hipoteca y préstamos para calcular la cuota mensual, los intereses totales y el coste real de tu financiación antes de firmar.",
+          "highlights": [
+            "Introduce el importe, el tipo de interés y el plazo en años o meses.",
+            "Elige el sistema de amortización: francés, alemán o americano.",
+            "Consulta al momento la cuota, los intereses y el cuadro de amortización.",
+            "Si quieres, guarda o comparte el resultado en PDF."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Simulador de crédito y cuotas",
+          "short": "Calcula intereses de tu préstamo y tabla de amortización. No presta dinero.",
+          "summary": "Simulador de crédito para saber cuánto pagarás antes de firmar: ingresa monto, tasa de interés y plazo, y ve tu cuota, los intereses totales y la tabla de amortización.",
+          "highlights": [
+            "Escribe el monto, la tasa de interés anual y el plazo en meses o años.",
+            "Revisa tu cuota mensual, el total de intereses y el costo total del crédito.",
+            "Agrega abonos a capital o compara dos ofertas.",
+            "Exporta la tabla de amortización en PDF para guardarla, imprimirla o compartirla."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Loan & Mortgage Calculator Pro",
+          "short": "Amortization schedule, payoff date and extra payment savings. Not a lender.",
+          "summary": "Loan & Mortgage Calculator Pro shows your monthly payment, total interest, and full amortization schedule for a mortgage, auto loan, or personal loan, then shows how extra payments can move up your payoff date.",
+          "highlights": [
+            "Enter the loan amount, interest rate (APR), and term in years or months.",
+            "See your monthly payment, total interest, and total cost right away.",
+            "Add an extra monthly payment to see your new payoff date and the interest you save.",
+            "Open the full schedule or export it as a PDF."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Mortgage Overpayment Calc UK",
+          "short": "Loan and mortgage repayment calculator. Compare remortgage deals, export PDF",
+          "summary": "Work out your monthly mortgage repayments, see what overpaying could save and compare two deals side by side.",
+          "highlights": [
+            "Enter the amount you want to borrow, the interest rate and the term in years or months.",
+            "See your monthly repayment, total interest and total cost straight away.",
+            "Add a regular overpayment to see your new end date and the interest saved.",
+            "Save the full schedule as a PDF or share a summary."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "EMI Calculator for Home Loan",
+          "short": "Prepayment savings, car and personal loan EMI, PDF schedule. Not a lender.",
+          "summary": "Work out your home loan EMI, total interest and full repayment schedule in seconds, and see how much a part-payment could save you. This is an EMI calculator only.",
+          "highlights": [
+            "Enter the loan amount, annual interest rate and tenure in years or months.",
+            "See your monthly EMI, total interest payable and total amount payable straight away.",
+            "Add a prepayment and choose whether to reduce your tenure or your EMI.",
+            "Save the repayment schedule as a PDF to keep or share."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Simulateur prêt immobilier",
+          "short": "Calcul de crédit : mensualités, TAEG, tableau d'amortissement et export PDF",
+          "summary": "Ce simulateur de prêt immobilier calcule la mensualité, le coût total et le tableau d'amortissement de votre crédit à partir du montant, du taux et de la durée que vous saisissez.",
+          "highlights": [
+            "Saisissez le montant emprunté, le taux annuel et la durée en années ou en mois.",
+            "La mensualité, le total des intérêts et le coût du crédit s'affichent aussitôt.",
+            "Ajoutez un remboursement anticipé pour voir les mois et les intérêts que vous économisez.",
+            "Parcourez le tableau d'amortissement mois par mois ou exportez-le en PDF."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Kreditrechner & Sondertilgung",
+          "short": "Monatsrate & Tilgungsplan für Baufinanzierung berechnen – kein Kreditangebot",
+          "summary": "Kreditrechner für Baufinanzierung, Ratenkredit und Autokredit: Geben Sie Darlehensbetrag, Zinssatz und Laufzeit ein und sehen Sie sofort Monatsrate, Gesamtzinsen und den vollständigen Tilgungsplan.",
+          "highlights": [
+            "Darlehensbetrag, Sollzins und Laufzeit in Jahren oder Monaten eingeben.",
+            "Monatsrate, Zinskosten und Gesamtbetrag direkt ablesen.",
+            "Sondertilgung hinzufügen und sehen, wie viel Zinsen Sie sparen und wann der Kredit abbezahlt ist.",
+            "Tilgungsplan als PDF speichern oder teilen."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Simulador financiamento SAC",
+          "short": "Calculadora de juros e tabela Price do empréstimo. Não oferece crédito.",
+          "summary": "Simulador de financiamento para calcular parcelas, juros e saldo devedor de empréstimos, financiamento imobiliário ou de veículo, pelos sistemas SAC, Price ou americano.",
+          "highlights": [
+            "Informe o valor, a taxa de juros e o prazo em meses ou anos.",
+            "Escolha o sistema de amortização: SAC, tabela Price ou americano.",
+            "Veja na hora a parcela, o total de juros e a tabela mês a mês.",
+            "Se quiser, simule um pagamento extra ou compare duas propostas."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Simulador de crédito habitação",
+          "short": "Calcule a prestação do empréstimo e a poupança da amortização antecipada.",
+          "summary": "Simulador de crédito habitação para calcular a prestação mensal, os juros totais e quanto poupa com amortizações antecipadas, antes de falar com o banco. Serve também para crédito automóvel e crédito pessoal.",
+          "highlights": [
+            "Introduza o montante, a taxa de juro anual e o prazo, em anos ou meses.",
+            "Veja logo a prestação, os juros totais e o custo total do empréstimo.",
+            "Acrescente uma amortização antecipada e compare reduzir o prazo ou baixar a prestação.",
+            "Exporte o plano em PDF para guardar ou partilhar."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Calcolo rata mutuo e prestito",
+          "short": "Piano di ammortamento in PDF ed estinzione anticipata. Non eroga prestiti.",
+          "summary": "Calcolo mutuo e prestito in pochi secondi: inserisci importo, tasso e durata e vedi subito rata mensile, interessi totali e piano di ammortamento.",
+          "highlights": [
+            "Scegli il tipo di calcolo: mutuo casa, auto o prestito personale.",
+            "Inserisci importo, tasso di interesse e durata in anni o in mesi.",
+            "Leggi rata, interessi e costo totale, poi apri il piano di ammortamento.",
+            "Aggiungi un rimborso extra mensile e guarda quanto risparmi."
+          ],
+          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "screenshots": [
+            "assets/apps/loancalculator/shot-4847312408.webp",
+            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
+            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
+            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "boxyield",
+      "package": "com.jarmsoft.boxyield",
+      "category": "finance",
+      "order": 7,
+      "accent": "#059669",
+      "rating": 4.3,
+      "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+      "screenshots": [
+        "assets/apps/boxyield/shot-94acde3972.webp",
+        "assets/apps/boxyield/shot-eb14aab18c.webp",
+        "assets/apps/boxyield/shot-034d2ef69f.webp",
+        "assets/apps/boxyield/shot-9ff64fff1d.webp"
+      ],
+      "privacy": "privacy-boxyield.html",
+      "terms": "terms-boxyield.html",
+      "aliases": [
+        "options"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Opciones Bolsa: Calculadora",
+          "short": "Calcula la rentabilidad real de tus opciones en bolsa. Gratis y sin registro.",
+          "summary": "¿Operas con opciones en bolsa y quieres saber exactamente cuánto puedes ganar antes de abrir una posición?",
+          "highlights": [
+            "Cash-Secured Put (CSP): calcula la prima, el ROI anualizado y el breakeven por vender puts respaldadas con efectivo.",
+            "Covered Call (CC): mide la rentabilidad de vender calls cubiertas sobre acciones que ya tienes en cartera.",
+            "Naked Put y Naked Call: analiza el rendimiento y el riesgo de vender opciones sin cobertura.",
+            "Bull Put Spread y Bear Call Spread: rentabilidad con pérdida máxima limitada. Ideal para gestionar el riesgo en bolsa."
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Opciones Bolsa: Calculadora",
+          "short": "Calcula rendimiento, punto de equilibrio y riesgo en opciones financieras.",
+          "summary": "¿Operas con opciones financieras y quieres evaluar tus escenarios antes de abrir posición? Esta calculadora de opciones te muestra el rendimiento anualizado, el beneficio neto estimado y el punto de equilibrio en segundos…",
+          "highlights": [
+            "Covered Call (CC): evalúa el retorno de vender calls cubiertas sobre acciones de tu portafolio.",
+            "Naked Put y Naked Call: proyecta el rendimiento y los niveles de exposición al vender opciones sin cobertura.",
+            "Bull Put Spread y Bear Call Spread: calcula escenarios con riesgo y pérdida máxima acotados para proteger tu capital.",
+            "Iron Condor: determina beneficio máximo teórico, pérdida potencial y puntos de equilibrio en rangos neutrales."
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Options Calc: Profit & Risk",
+          "short": "Covered call, wheel, iron condor & spreads — calculate yield in seconds.",
+          "summary": "Selling a covered call on AAPL and want to know your annualized yield before you place the trade? Need to check if rolling your short put to the next expiry is worth the extra days?",
+          "highlights": [
+            "Covered Call (CC)",
+            "Cash-Secured Put (CSP)",
+            "Naked Put / Naked Call",
+            "Bull Put Spread (BPS)"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Options Profit Calculator",
+          "short": "Free options calculator: profit, risk, annualised return & break-even instantly",
+          "summary": "The most complete free options calculator for traders who sell options for income. Calculate profit, risk, annualised return and break-even for 8 strategies — including Covered Call, Cash-Secured Put, Iron Condor, Bull Put Spread…",
+          "highlights": [
+            "OPTIONS PROFIT CALCULATOR",
+            "CREDIT SPREAD & IRON CONDOR CALCULATOR",
+            "BOX SPREAD CALCULATOR",
+            "POSITION SIZING & RISK MANAGEMENT"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Options Trading Calculator",
+          "short": "Calculate options profit, annualized yield, breakeven and strategy risk fast.",
+          "summary": "Calculate options profit, annualized yield, and breakeven before opening any trade. This options trading calculator helps options traders analyse premiums, payoff graphs, and risk management in seconds — without complex spreadsheets…",
+          "highlights": [
+            "Cash-Secured Put (CSP): Determine premium received, annualized ROI, and downside breakeven price.",
+            "Covered Call (CC): Calculate yield on holding shares, strike protection, and assignment profit.",
+            "Naked Put and Naked Call: Evaluate upfront credit, margin exposure, and return on capital.",
+            "Bull Put Spread and Bear Call Spread: Define defined-risk credit spreads with exact maximum loss and maximum gain."
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Calcul Options Bourse: Primes",
+          "short": "Calculez rendement, P&L et risque de vos options. Covered Call, Put, Spreads.",
+          "summary": "Calculez le rendement réel de vos options en quelques secondes. Primes, P&L net, rendement annualisé, point mort et gestion du risque : tout ce dont un trader a besoin pour prendre de meilleures décisions en bourse, dans une seule…",
+          "highlights": [
+            "Rendement annualisé et rendement de la période",
+            "P&L net après commissions",
+            "Point mort (break-even) exact",
+            "Graphique de risque P&L à l'échelle réelle"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Optionsrechner: Rendite & P&L",
+          "short": "Kostenloser Optionsrechner: Rendite, P&L & Break-Even sofort berechnen.",
+          "summary": "Optionsrechner für Covered Calls, Short Puts, Spreads, Iron Condor, Wheel und Box Spread – berechne Rendite, P&L und Break-Even für jede Optionsstrategie in Sekunden.",
+          "highlights": [
+            "DEINE VORTEILE AUF EINEN BLICK",
+            "TIR bei 50%-Schließung — Berechne die annualisierte Rendite, wenn du die Position bei 50% Gewinn zur Hälfte der Laufzeit schließt.",
+            "WELCHES PROBLEM LÖST DIESER OPTIONSRECHNER?",
+            "Gib Strike, Prämie, Kontrakte und Laufzeit ein"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Calculadora de Opções e Lucro",
+          "short": "Calcule o rendimento real das suas opções. Venda coberta, put, spreads e mais.",
+          "summary": "Calculadora de opções completa para investidores que querem saber o rendimento real antes de operar. Simule lucro, risco, ponto de equilíbrio e rendimento anualizado para qualquer estratégia com opções de ações — da venda coberta ao…",
+          "highlights": [
+            "Venda Coberta (Covered Call) — rendimento anualizado + break-even",
+            "Venda de Put (Cash-Secured Put / Naked Put) — lucro líquido + margem necessária",
+            "Credit Spreads (Bull Put / Bear Call) — risco definido + lucro máximo",
+            "Iron Condor — break-even superior e inferior + perfil de risco"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Calculadora de Opções: Bolsa",
+          "short": "Calcule o rendimento de opções: venda coberta, put, spreads e rolagem.",
+          "summary": "Esta calculadora de opções na bolsa permite saber o rendimento real, o lucro líquido e o ponto de equilíbrio de cada operação antes de abrir posição.",
+          "highlights": [
+            "Escolha a estratégia que pretende analisar.",
+            "Introduza o strike, o prémio, os contratos e os dias até ao vencimento.",
+            "Veja de imediato o rendimento anualizado, o ponto de equilíbrio e o gráfico de risco.",
+            "Venda Coberta (Covered Call): rendimento anualizado e ponto de equilíbrio sobre ações em carteira."
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Opzioni: Calcola Rendimento",
+          "short": "Calcola rendimento, rischio e premi delle tue opzioni in pochi secondi.",
+          "summary": "Calcola il rendimento reale delle tue opzioni in pochi secondi. Che tu venda covered call, cash secured put o strategie avanzate come iron condor e box spread, questa app ti mostra il rendimento annualizzato, il break-even e il P&L…",
+          "highlights": [
+            "Rendimento annualizzato e rendimento del periodo",
+            "Break-even esatto della posizione",
+            "P&L netto al centesimo (commissioni incluse)",
+            "Profilo di rischio visivo con grafico P&L"
+          ],
+          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "screenshots": [
+            "assets/apps/boxyield/shot-94acde3972.webp",
+            "assets/apps/boxyield/shot-eb14aab18c.webp",
+            "assets/apps/boxyield/shot-034d2ef69f.webp",
+            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "vinku",
+      "package": "com.jarmsoft.vinku",
+      "category": "finance",
+      "order": 8,
+      "accent": "#EA580C",
+      "rating": 4.5,
+      "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+      "screenshots": [
+        "assets/apps/vinku/shot-c9062abbe9.webp",
+        "assets/apps/vinku/shot-dc56d08e41.webp",
+        "assets/apps/vinku/shot-b80899ab2f.webp",
+        "assets/apps/vinku/shot-106c6b5521.webp"
+      ],
+      "privacy": "privacy-vinku.html",
+      "terms": "terms-vinku.html",
+      "aliases": [
+        "hipoteca"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Calcular hipoteca: simulador",
+          "short": "Compara ofertas con seguros y gastos: ¿te compensa cada bonificación?",
+          "summary": "Calcula tu hipoteca con su coste real: cuota, seguros vinculados, comisiones y gastos de compraventa en España.",
+          "highlights": [
+            "Introduce la oferta del banco: fija, variable o mixta, con sus seguros y productos vinculados.",
+            "Añade otras ofertas y compáralas lado a lado.",
+            "Revisa la cuota mensual, la TAE real con seguros y el total que pagarás en toda la vida del préstamo.",
+            "Exporta un informe en PDF y llévalo al banco para negociar."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Calculadora hipoteca España",
+          "short": "Simulador de crédito hipotecario solo para España: cuota, seguros y Euríbor",
+          "summary": "Calculadora de hipoteca para comprar vivienda en España: suma cuota, seguros vinculados, comisiones e impuestos para mostrarte el costo real de cada oferta del banco.",
+          "highlights": [
+            "Ingresa los datos de una oferta: monto, plazo, tasa y los seguros o productos que te pide el banco.",
+            "Agrega otras ofertas para compararlas lado a lado.",
+            "Revisa la cuota mensual, la TAE real con seguros incluidos y el total que pagarás durante todo el préstamo.",
+            "Simulador de Euríbor: prueba escenarios de subida o bajada y encuentra el punto de equilibrio entre hipoteca fija y variable."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Mortgage Calculator for Spain",
+          "short": "Compare Spanish bank offers: true APR with bundled insurance, fees and Euribor",
+          "summary": "Mortgage calculator for Spain, made for English speakers buying a home, vacation property or rental in Spain.",
+          "highlights": [
+            "Enter the figures from a Spanish bank's mortgage quote, including any insurance or products the bank links to the rate.",
+            "Add other offers and compare them side by side.",
+            "See which mortgage really costs less once insurance and fees are counted.",
+            "Export a PDF report and take the numbers to your bank or broker."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Spanish Mortgage Calculator",
+          "short": "Property in Spain? Compare bank offers, tied insurance, Euribor and taxes",
+          "summary": "Vinku is a Spanish mortgage calculator that shows what a home loan in Spain really costs: the monthly repayment plus the bank's tied insurance, fees and purchase taxes.",
+          "highlights": [
+            "Enter each offer you've been given by a Spanish bank: fixed, variable or mixed rate.",
+            "Add the insurance and other products the bank asks you to take out for a lower rate.",
+            "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
+            "Export the comparison as a PDF to share with your bank, broker or lawyer."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Spanish Mortgage Calculator",
+          "short": "Property in Spain? Compare bank offers, tied insurance, Euribor and taxes",
+          "summary": "Vinku is a Spanish mortgage calculator that shows what a home loan in Spain really costs: the monthly repayment plus the bank's tied insurance, fees and purchase taxes.",
+          "highlights": [
+            "Enter each offer you've been given by a Spanish bank: fixed, variable or mixed rate.",
+            "Add the insurance and other products the bank asks you to take out for a lower rate.",
+            "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
+            "Export the comparison as a PDF to share with your bank, broker or lawyer."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Simulateur prêt immo Espagne",
+          "short": "Crédit immobilier espagnol : coût réel avec assurances et frais d'achat",
+          "summary": "Simulateur de prêt immobilier pour acheter en Espagne : calculez le coût réel d'une offre de banque espagnole, mensualité, assurances liées, commissions et frais d'achat compris.",
+          "highlights": [
+            "Ajoutez les offres des autres banques pour les comparer côte à côte.",
+            "Lisez la mensualité, la TAE réelle et le coût total, puis exportez le tout en PDF.",
+            "Mensualité, TAE réelle (l'équivalent espagnol du TAEG, ici avec le coût des assurances) et total payé sur toute la durée du prêt",
+            "Taux fixe, variable ou mixte"
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Hypothekenrechner Spanien",
+          "short": "Spanische Hypothek: Bankangebote, Versicherungen und Kaufnebenkosten prüfen",
+          "summary": "Dieser Hypothekenrechner für Spanien zeigt, was Ihre spanische Hypothek wirklich kostet: Rate plus gekoppelte Versicherungen, Gebühren und Kaufnebenkosten.",
+          "highlights": [
+            "Darlehensbetrag, Laufzeit, Zinssatz und Kosten der Zusatzprodukte aus dem Bankangebot eintragen.",
+            "Weitere Angebote anlegen und Monatsrate, effektiven Jahreszins (TAE) und Gesamtkosten nebeneinander vergleichen.",
+            "In Grafiken sehen, ob sich ein Zinsrabatt lohnt, und das Ergebnis als PDF exportieren.",
+            "Angebote vergleichen: feste, variable und gemischte Hypotheken mit allen Kosten statt nur der Rate."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Crédito habitação em Espanha",
+          "short": "Simulador de hipoteca espanhola: TAEG real com seguros e bonificações",
+          "summary": "Vai comprar casa em Espanha? Este simulador de crédito habitação calcula o custo real de cada proposta de um banco espanhol: prestação, seguros associados, comissões e despesas de compra, com a TAEG real.",
+          "highlights": [
+            "Introduza cada proposta do banco: taxa fixa, variável ou mista, seguros e bonificações.",
+            "Veja a prestação mensal, a TAEG com o custo dos seguros e o total a pagar em todo o empréstimo.",
+            "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
+            "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Crédito habitação em Espanha",
+          "short": "Simulador de hipoteca espanhola: TAEG real com seguros e bonificações",
+          "summary": "Vai comprar casa em Espanha? Este simulador de crédito habitação calcula o custo real de cada proposta de um banco espanhol: prestação, seguros associados, comissões e despesas de compra, com a TAEG real.",
+          "highlights": [
+            "Introduza cada proposta do banco: taxa fixa, variável ou mista, seguros e bonificações.",
+            "Veja a prestação mensal, a TAEG com o custo dos seguros e o total a pagar em todo o empréstimo.",
+            "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
+            "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Mutuo in Spagna: calcolo rata",
+          "short": "TAEG reale con polizze, imposte e spese per comprare casa in Spagna",
+          "summary": "Calcola quanto ti costa davvero un mutuo in Spagna: rata mensile, TAEG con le polizze abbinate e spese d'acquisto in base alla Comunità autonoma.",
+          "highlights": [
+            "Inserisci importo, durata e tasso di ogni offerta ricevuta: fisso, variabile o misto.",
+            "Aggiungi le polizze e i prodotti che la banca chiede in cambio dello sconto sul tasso.",
+            "Confronta le offerte affiancate: rata, TAEG reale e costo totale fino all'ultima rata.",
+            "Simula diversi scenari dell'Euribor e trova il punto di pareggio tra tasso fisso e variabile."
+          ],
+          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "screenshots": [
+            "assets/apps/vinku/shot-c9062abbe9.webp",
+            "assets/apps/vinku/shot-dc56d08e41.webp",
+            "assets/apps/vinku/shot-b80899ab2f.webp",
+            "assets/apps/vinku/shot-106c6b5521.webp"
+          ]
+        }
+      }
+    }
+  ]
+}
