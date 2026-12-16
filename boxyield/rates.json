@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T01:56:48.541Z",
+  "updatedAt": "2026-12-16T16:44:52.691Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
@@ -19,7 +19,7 @@
     "CAD": {
       "name": "CORRA",
       "value": 2.75,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=1"
     },
@@ -32,22 +32,22 @@
     },
     "EUR": {
       "name": "€STR",
-      "value": 2.4436,
-      "date": "2026-12-15",
+      "value": 2.4431,
+      "date": "2026-12-16",
       "source": "ECB",
       "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2QQF16.CR?format=jsondata&lastNObservations=1&detail=dataonly"
     },
     "GBP": {
       "name": "SONIA",
-      "value": 3.9863,
-      "date": "2026-12-11",
+      "value": 3.9862,
+      "date": "2026-12-14",
       "source": "Bank of England",
       "url": "https://www.bankofengland.co.uk/markets/sonia-benchmark"
     },
     "HKD": {
       "name": "HIBOR O/N",
-      "value": 2.89,
-      "date": "2026-12-15",
+      "value": 2.97,
+      "date": "2026-12-16",
       "source": "HKMA",
       "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?pagesize=1"
     },
@@ -74,15 +74,15 @@
     },
     "RUB": {
       "name": "RUONIA",
-      "value": 14.14,
-      "date": "2026-12-14",
+      "value": 14.16,
+      "date": "2026-12-15",
       "source": "Bank of Russia",
       "url": "https://www.cbr.ru/DailyInfoWebServ/DailyInfo.asmx"
     },
     "USD": {
       "name": "SOFR",
-      "value": 4.14,
-      "date": "2026-12-14",
+      "value": 4.2,
+      "date": "2026-12-15",
       "source": "NY Fed",
       "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
     }
