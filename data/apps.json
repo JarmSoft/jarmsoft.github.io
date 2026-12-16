@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-15T17:17:26Z",
+  "generatedAt": "2026-12-16T17:43:09Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -12,13 +12,13 @@
       "category": "guides",
       "order": 1,
       "accent": "#16A34A",
-      "rating": 4.5,
-      "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+      "rating": 5.0,
+      "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
       "screenshots": [
-        "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-        "assets/apps/mineanalyzer/shot-35164ab956.webp",
-        "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-        "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+        "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+        "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+        "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+        "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
       ],
       "privacy": "privacy-mineanalyzer.html",
       "terms": "terms-mineanalyzer.html",
@@ -37,12 +37,12 @@
             "Usa las calculadoras con tus propios números y copia el resultado.",
             "Guarda en el apartado de mundos las coordenadas y notas de cada partida."
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "es-419": {
@@ -55,12 +55,12 @@
             "Usa las calculadoras de yunque, portal al Nether o granja.",
             "Anota coordenadas, spawns y notas de cada uno de tus mundos."
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "en-US": {
@@ -73,12 +73,12 @@
             "Open a calculator, enter your farm rate, enchantments or coordinates, and get the answer instantly.",
             "Every Java Edition 1.21 mob, sorted into Hostile, Passive, Nether, End and Bosses"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "en-GB": {
@@ -91,12 +91,12 @@
             "Check drop chances and amounts with Looting off or at I, II and III.",
             "Mobs from Java Edition 1.21 with spawn information: where and how each one appears"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "en-IN": {
@@ -109,12 +109,12 @@
             "Open the anvil, farm or portal calculator when you need a quick number mid-game",
             "Every mob in Java Edition 1.21, grouped as Hostile, Passive, Nether, End and Bosses"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "fr-FR": {
@@ -127,12 +127,12 @@
             "Ou passez directement aux calculateurs de farm, d'enclume et de portail.",
             "Tous les mobs de Minecraft Java Edition 1.21, classés par catégorie"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "de-DE": {
@@ -145,12 +145,12 @@
             "Gib deine Werte ein und lies das Ergebnis sofort ab.",
             "Alle Mobs der Java Edition 1.21, sortiert nach Feindlich, Passiv, Nether, End und Bosse"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         },
         "pt-BR": {
@@ -163,12 +163,12 @@
             "Abra uma calculadora, informe os dados do seu mundo e veja o resultado na hora.",
             "Receitas de crafting da bancada de trabalho, fornalha, mesa de ferraria e cortador de pedras."
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-f62296f94e.webp",
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp"
           ]
         },
         "pt-PT": {
@@ -181,12 +181,12 @@
             "Para encantar, escolhe o objeto e os encantamentos na calculadora da bigorna e segue a ordem indicada.",
             "Receitas de crafting da bancada de trabalho 3×3, fornalha, mesa de ferraria e cortador de pedra, organizadas por categorias."
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-f62296f94e.webp",
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp"
           ]
         },
         "it-IT": {
@@ -199,12 +199,12 @@
             "Ottieni subito il risultato e, se serve, copialo o condividilo.",
             "Tutti i mob della Java Edition 1.21: ostili, passivi, del Nether, dell'End e boss"
           ],
-          "icon": "assets/apps/mineanalyzer/icon-7845456100.webp",
+          "icon": "assets/apps/mineanalyzer/icon-003e3657c6.webp",
           "screenshots": [
-            "assets/apps/mineanalyzer/shot-8d0c9c6b22.webp",
-            "assets/apps/mineanalyzer/shot-35164ab956.webp",
-            "assets/apps/mineanalyzer/shot-4fe1cf831c.webp",
-            "assets/apps/mineanalyzer/shot-67ec89d104.webp"
+            "assets/apps/mineanalyzer/shot-32bb17b896.webp",
+            "assets/apps/mineanalyzer/shot-7746621ffa.webp",
+            "assets/apps/mineanalyzer/shot-57b8d6d330.webp",
+            "assets/apps/mineanalyzer/shot-76aa2343a1.webp"
           ]
         }
       }
@@ -215,13 +215,13 @@
       "category": "health",
       "order": 2,
       "accent": "#0D9488",
-      "rating": 4.4,
-      "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+      "rating": 4.7,
+      "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
       "screenshots": [
-        "assets/apps/addmysteps/shot-fdfddade69.webp",
-        "assets/apps/addmysteps/shot-4c6f4ad0b5.webp",
-        "assets/apps/addmysteps/shot-1ab4772ce2.webp",
-        "assets/apps/addmysteps/shot-76c7974024.webp"
+        "assets/apps/addmysteps/shot-1a42007cd9.webp",
+        "assets/apps/addmysteps/shot-b2aeb1dfe6.webp",
+        "assets/apps/addmysteps/shot-36fd428cec.webp",
+        "assets/apps/addmysteps/shot-634eb438d3.webp"
       ],
       "privacy": "privacy-addmysteps.html",
       "terms": "terms-addmysteps.html",
@@ -239,12 +239,12 @@
             "Paseos con las manos ocupadas: empujando el carrito del bebé o las bolsas de la compra.",
             "Batería agotada a mitad de paseo o teléfono olvidado en la taquilla."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-a7e1861d23.webp",
-            "assets/apps/addmysteps/shot-a7e1861d23.webp",
-            "assets/apps/addmysteps/shot-02fd225f47.webp",
-            "assets/apps/addmysteps/shot-1b427b9d02.webp"
+            "assets/apps/addmysteps/shot-81beddfd10.webp",
+            "assets/apps/addmysteps/shot-142c9dc916.webp",
+            "assets/apps/addmysteps/shot-27f6eb39cc.webp",
+            "assets/apps/addmysteps/shot-c1cf638b46.webp"
           ]
         },
         "es-419": {
@@ -257,12 +257,12 @@
             "Elige fecha y horario de inicio y fin, incluso de días pasados.",
             "Confirma para guardar tus pasos en Health Connect y verlos en Google Fit."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-9625fb3ec7.webp",
-            "assets/apps/addmysteps/shot-e6ce42f8ea.webp",
-            "assets/apps/addmysteps/shot-80fecfe023.webp",
-            "assets/apps/addmysteps/shot-e37094974d.webp"
+            "assets/apps/addmysteps/shot-c43798b4ba.webp",
+            "assets/apps/addmysteps/shot-2a3c9dc02a.webp",
+            "assets/apps/addmysteps/shot-af3b1b6d98.webp",
+            "assets/apps/addmysteps/shot-ed712084f8.webp"
           ]
         },
         "en-US": {
@@ -275,12 +275,12 @@
             "Phone-Restricted Workplaces: Hospital, school, or job site where carrying a phone is restricted.",
             "Tracker Sync Errors: Your fitness wearable disconnected or failed to sync with your device."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-fdfddade69.webp",
-            "assets/apps/addmysteps/shot-4c6f4ad0b5.webp",
-            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
-            "assets/apps/addmysteps/shot-76c7974024.webp"
+            "assets/apps/addmysteps/shot-1a42007cd9.webp",
+            "assets/apps/addmysteps/shot-b2aeb1dfe6.webp",
+            "assets/apps/addmysteps/shot-36fd428cec.webp",
+            "assets/apps/addmysteps/shot-634eb438d3.webp"
           ]
         },
         "en-GB": {
@@ -293,12 +293,12 @@
             "Wearable Sync Errors: Your pedometer disconnected, leaving an annoying gap in your step history.",
             "Fast Quick Add: Tap 1K, 2K, 5K, or 10K step presets or type an exact custom number from your treadmill display."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-4bced6c8a8.webp",
-            "assets/apps/addmysteps/shot-7933051c55.webp",
-            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
-            "assets/apps/addmysteps/shot-76c7974024.webp"
+            "assets/apps/addmysteps/shot-b9e70712e5.webp",
+            "assets/apps/addmysteps/shot-e641defff0.webp",
+            "assets/apps/addmysteps/shot-36fd428cec.webp",
+            "assets/apps/addmysteps/shot-634eb438d3.webp"
           ]
         },
         "en-IN": {
@@ -311,12 +311,12 @@
             "Fitness band or smartwatch out of battery",
             "Sports and activities where carrying a phone is not practical"
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-c312d5ec1a.webp",
-            "assets/apps/addmysteps/shot-7933051c55.webp",
-            "assets/apps/addmysteps/shot-1ab4772ce2.webp",
-            "assets/apps/addmysteps/shot-4c187ea803.webp"
+            "assets/apps/addmysteps/shot-c9270690c4.webp",
+            "assets/apps/addmysteps/shot-e641defff0.webp",
+            "assets/apps/addmysteps/shot-36fd428cec.webp",
+            "assets/apps/addmysteps/shot-e4ad470c32.webp"
           ]
         },
         "fr-FR": {
@@ -329,12 +329,12 @@
             "Historique complet — Consultez tous vos ajouts passés pour garder un suivi précis de votre activité de marche.",
             "Interface intuitive — Pas de menus compliqués. Ouvrez l'application, ajoutez vos pas, c'est terminé."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-39dc2f73af.webp",
-            "assets/apps/addmysteps/shot-f0d81e2d5c.webp",
-            "assets/apps/addmysteps/shot-853790269a.webp",
-            "assets/apps/addmysteps/shot-f9928b1eb8.webp"
+            "assets/apps/addmysteps/shot-7fc36a3d55.webp",
+            "assets/apps/addmysteps/shot-6637d115ca.webp",
+            "assets/apps/addmysteps/shot-52790db4d5.webp",
+            "assets/apps/addmysteps/shot-4d55118a5e.webp"
           ]
         },
         "de-DE": {
@@ -347,12 +347,12 @@
             "Wähle Datum und Startzeit deiner Einheit.",
             "Bestätige den Eintrag für Health Connect samt geschätzter Distanz."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-a4efc5c762.webp",
-            "assets/apps/addmysteps/shot-fa52b2f559.webp",
-            "assets/apps/addmysteps/shot-772af5ccc8.webp",
-            "assets/apps/addmysteps/shot-3726720cf2.webp"
+            "assets/apps/addmysteps/shot-f7b28f1c8a.webp",
+            "assets/apps/addmysteps/shot-447eb3c6e7.webp",
+            "assets/apps/addmysteps/shot-3f75bcbb0f.webp",
+            "assets/apps/addmysteps/shot-aef95b995c.webp"
           ]
         },
         "pt-BR": {
@@ -365,12 +365,12 @@
             "Escolha a data e o horário da caminhada e confirme para salvar no Health Connect.",
             "Verificação inteligente de cadência: receba alertas para manter a proporção entre passos e tempo realista e evitar duplicatas."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-36eb08d180.webp",
-            "assets/apps/addmysteps/shot-9cc408ed4b.webp",
-            "assets/apps/addmysteps/shot-20eaf6d11f.webp",
-            "assets/apps/addmysteps/shot-eca8f058b6.webp"
+            "assets/apps/addmysteps/shot-a12ce44301.webp",
+            "assets/apps/addmysteps/shot-a1d7cc0717.webp",
+            "assets/apps/addmysteps/shot-2d82f3a2fc.webp",
+            "assets/apps/addmysteps/shot-01cc9077a8.webp"
           ]
         },
         "pt-PT": {
@@ -383,12 +383,12 @@
             "Compatível com Google Fit: Os teus passos manuais aparecem instantaneamente no Google Fit e aplicações vinculadas.",
             "Registo ultrarrápido: Adiciona os teus passos em menos de 10 segundos com valores predefinidos ou personalizados."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-eee904a522.webp",
-            "assets/apps/addmysteps/shot-4917a24c51.webp",
-            "assets/apps/addmysteps/shot-13042a1f2e.webp",
-            "assets/apps/addmysteps/shot-bc1b470172.webp"
+            "assets/apps/addmysteps/shot-a12ce44301.webp",
+            "assets/apps/addmysteps/shot-9315e1a6f0.webp",
+            "assets/apps/addmysteps/shot-3c9be435f0.webp",
+            "assets/apps/addmysteps/shot-6652d64c57.webp"
           ]
         },
         "it-IT": {
@@ -401,12 +401,12 @@
             "Sincronizza con Google Fit — Tutti i tuoi passi manuali appariranno anche su Google Fit e sulle app collegate.",
             "Inserimento rapido — Registra i passi in meno di 10 secondi. Nessuna configurazione complicata."
           ],
-          "icon": "assets/apps/addmysteps/icon-184890cc50.webp",
+          "icon": "assets/apps/addmysteps/icon-0b67fd6dca.webp",
           "screenshots": [
-            "assets/apps/addmysteps/shot-565c2028ac.webp",
-            "assets/apps/addmysteps/shot-0cf06ded44.webp",
-            "assets/apps/addmysteps/shot-c4f7d59504.webp",
-            "assets/apps/addmysteps/shot-0b9eb6ed4f.webp"
+            "assets/apps/addmysteps/shot-9c0901dd99.webp",
+            "assets/apps/addmysteps/shot-5930e70a79.webp",
+            "assets/apps/addmysteps/shot-95626fd3c0.webp",
+            "assets/apps/addmysteps/shot-9393a92a1c.webp"
           ]
         }
       }
@@ -418,12 +418,12 @@
       "order": 3,
       "accent": "#D97706",
       "rating": 4.9,
-      "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+      "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
       "screenshots": [
-        "assets/apps/mindicoat/shot-0b318ccff7.webp",
-        "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-        "assets/apps/mindicoat/shot-2547e9cb06.webp",
-        "assets/apps/mindicoat/shot-0f36f56333.webp"
+        "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+        "assets/apps/mindicoat/shot-62cfa8c576.webp",
+        "assets/apps/mindicoat/shot-8c93dc9355.webp",
+        "assets/apps/mindicoat/shot-913d9a08b8.webp"
       ],
       "privacy": "privacy-mindicoat.html",
       "terms": null,
@@ -432,98 +432,97 @@
       ],
       "locales": {
         "es-ES": {
-          "title": "Mindi Coat: Mendikot offline",
-          "short": "Juego de cartas indio de los dieces: tú y tu compañero contra la máquina",
-          "summary": "Mindi Coat es el Mendikot, el juego de cartas indio de los dieces, para jugar offline contra la máquina con una pareja que juega para el equipo.",
+          "title": "Mindi Coat: Mendikot y cartas",
+          "short": "Mendikot, Mindi y Dehla Pakad offline vs IA, por Wi-Fi local u online.",
+          "summary": "Juega a Mindi Coat (Mendikot, Mindi y Dehla Pakad), el clásico juego de cartas de bazas con baraja francesa de 52 cartas donde el objetivo es capturar los cuatro dieces.",
           "highlights": [
-            "Priya se sienta enfrente como tu pareja; Ravi y Kabir son los rivales.",
-            "Se reparten 13 cartas a cada uno (5, 4 y 4) y se juega en sentido contrario a las agujas del reloj.",
-            "Gana la mano el equipo que capture 3 o 4 de los cuatro dieces. Con dos dieces por equipo, gana quien haga 7 bazas o más.",
-            "Si te llevas los cuatro dieces haces mendikot, y también puedes ir a por las 13 bazas."
+            "Sin internet contra la máquina (Fácil, Normal y Difícil): reparto 100 % aleatorio y rivales que nunca ven tus cartas.",
+            "Wi-Fi local sin internet con amigos mediante código QR o enlace.",
+            "Modo Online: salas privadas con amigos y partida rápida.",
+            "Formato en parejas 2 contra 2 o Individual, y 6 modos de elegir triunfo."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "es-419": {
-          "title": "Mindi Coat: Mendikot offline",
-          "short": "Cartas de la India: gana los dieces con tu compañero contra la computadora",
-          "summary": "Mindi Coat es el clásico juego de cartas de la India en el que todo gira en torno a los dieces. Juegas sin internet y en pareja con la computadora contra dos rivales de la computadora: no tiene modo online ni multijugador.",
+          "title": "Mindi Coat: Mendikot y cartas",
+          "short": "Mendikot, Mindi y Dehla Pakad sin internet vs IA, Wi-Fi local u online.",
+          "summary": "Juega a Mindi Coat (Mendikot, Mindi y Dehla Pakad), el clásico juego de cartas de bazas con baraja inglesa de 52 cartas para capturar los cuatro dieces.",
           "highlights": [
-            "Cuatro jugadores, dos equipos y una baraja francesa de 52 cartas.",
-            "Gana la mano el equipo que se lleva 3 o 4 de los cuatro dieces. Con dos y dos, gana el equipo con 7 bazas o más.",
-            "Llévate los cuatro dieces para hacer mendikot, o las 13 bazas para una barrida (whitewash).",
-            "Tres niveles: Fácil, Normal y Difícil. En Difícil, los rivales recuerdan cada carta que sale y planean con anticipación."
+            "Sin internet contra la computadora (Fácil, Normal y Difícil): reparto 100 % aleatorio y rivales que nunca ven tus cartas.",
+            "Wi-Fi local sin internet con amigos mediante código QR o enlace.",
+            "Modo Online: salas privadas con amigos y partida rápida.",
+            "Estilos regionales: Mindi, Mendikot, Dehla Pakad (montón central a dos bazas seguidas y Kots) y Clásico."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "en-US": {
           "title": "Mindi Coat: Mendikot Card Game",
-          "short": "Classic Indian trick-taking card game offline. Smart AI team and custom rules.",
-          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with an AI partner who plays for the team, pick band hukum or cut hukum, and enjoy a traditional trick-taking match anytime with no internet and…",
+          "short": "Mendikot, Mindi & Dehla Pakad offline vs AI, local Wi-Fi or online.",
+          "summary": "Play Mindi Coat — the classic South Asian trick-taking card game known as Mendikot, Mindi or Dehla Pakad — offline against smart AI, over local Wi-Fi without internet, or online in private rooms and quick match.",
           "highlights": [
-            "Three skill levels: Easy, Normal, and Hard.",
-            "On Hard, opponents track every card played and anticipate moves.",
-            "Computer players never peek at your hand; cards are shuffled fairly and at random.",
-            "Your AI partner supports you: passing a ten when your trick is secure and protecting their own tens."
+            "Team up in 2v2 pairs or play Individual mode with a standard 52-card deck to capture the four 10s.",
+            "Choose from 6 trump modes: Band Hukum (A & B), Cut Hukum, Cut on 5, Called and Random.",
+            "Automatic regional presets for Mindi (Gujarat), Mendikot (Maharashtra), Dehla Pakad (two-in-a-row pile & Kots) and Classic.",
+            "Fair local AI (Easy, Normal, Hard) with truly random deals — bots never see your cards."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "en-GB": {
-          "title": "Mindi Coat: Mendikot Offline",
-          "short": "Classic Mendikot card game vs computer. Band hukum and cut hukum modes offline.",
-          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with a partner who plays for the team, pick band hukum or cut hukum, and deal a hand whenever you like, with no internet and no sign-up required.",
+          "title": "Mindi Coat: Mindi & Mendikot",
+          "short": "Classic Mindi & Mendikot offline vs AI, local Wi-Fi or online with friends.",
+          "summary": "Play Mindi Coat (Mendikot, Mindi and Dehla Pakad) offline against smart computer rivals, with friends nearby over local Wi-Fi without internet, or online in private rooms and quick match.",
           "highlights": [
-            "Three levels: Easy, Normal and Hard.",
-            "On Hard, opponents remember every card played and plan ahead.",
-            "No computer player ever sees your cards, and deals are shuffled at random.",
-            "Your partner plays for the team: it gives you a ten when your trick is safe and keeps its own tens out of danger."
+            "Fair AI across Easy, Normal and Hard levels — bots never peek at your hand and deals are truly random.",
+            "Guided Hand tutorial, hints, Daily Challenge, monthly Club League and 14 in-app languages.",
+            "Free with ads only between hands; one-time Pro purchase removes ads forever. Entertainment only, with no real money or betting."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "en-IN": {
-          "title": "Mindi Coat: Mendikot Offline",
-          "short": "Mendikot card game vs computer with a smart partner. Band hukum and cut hukum",
-          "summary": "Play Mindi, the classic Indian card game of tens, offline against the computer. Team up with a partner who plays for the team, pick band hukum or cut hukum, and deal a hand whenever you like, with no internet and no sign-up.",
+          "title": "Mindi Coat: Mendikot & Dehla",
+          "short": "Mindi, Mendikot & Dehla Pakad offline vs AI, local Wi-Fi or online rooms.",
+          "summary": "Play Mindi Coat (Mendikot, Mindi and Dehla Pakad) the way it is played at home — offline against smart AI, with friends nearby over local Wi-Fi without internet, or online in private rooms and quick match.",
           "highlights": [
-            "Three levels: Easy, Normal and Hard.",
-            "On Hard, opponents remember every card played and plan ahead.",
-            "No computer player ever sees your cards, and regular deals are shuffled at random.",
-            "Your partner plays for the team: it gives you a ten when your trick is safe and keeps its own tens out of danger."
+            "Gujarat (Mindi): Hide & Katte hukum with regional player names.",
+            "Maharashtra & Goa (Mendikot): Band hukum & Cut hukum.",
+            "North India & Pakistan (Dehla Pakad): Cut on 5, two-in-a-row centre pile collection, Kot scoring and non-dealer tie-break.",
+            "Classic & custom rules: switch styles in one tap or fine-tune every rule, in 2v2 pairs or Individual mode."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "fr-FR": {
           "title": "Mindi Coat : Mendikot offline",
-          "short": "Jeu de cartes indien en équipe contre l'ordinateur, sans mode en ligne",
+          "short": "Mendikot, Mindi et Dehla Pakad : hors ligne vs IA, Wi-Fi local ou en ligne.",
           "summary": "Mindi Coat vous fait jouer au Mendikot, le jeu de cartes indien où l'on se dispute les dix, hors ligne contre l'ordinateur.",
           "highlights": [
             "Trois niveaux : Easy, Normal et Hard. En Hard, les adversaires retiennent chaque carte jouée et anticipent.",
@@ -531,17 +530,17 @@
             "Votre partenaire joue pour l'équipe : un dix vous est donné quand le pli est sûr, ses propres dix restent à l'abri.",
             "Atout caché (band hukum) en deux versions, cut hukum ou atout aléatoire."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "de-DE": {
           "title": "Mindi Coat: Mendikot Offline",
-          "short": "Indisches Kartenspiel mit Computerpartner und Band Hukum. Kein Online-Modus.",
+          "short": "Mendikot, Mindi & Dehla Pakad: offline gegen KI, lokales WLAN oder online.",
           "summary": "Mindi Coat bringt das indische Stichspiel Mendikot offline auf dein Gerät: Du spielst im 2-gegen-2-Team mit Computerpartnerin gegen zwei Computergegner, ohne Konto und Internet.",
           "highlights": [
             "Wähle Trumpfart (Band Hukum in zwei Varianten, Cut Hukum oder Zufallstrumpf) sowie 3, 5, 7 Runden oder freies Spiel.",
@@ -549,12 +548,12 @@
             "App-Sprache: Englisch und Hindi (nicht Deutsch).",
             "Reines Einzelspieler-Kartenspiel ohne Konto; Internet nur für Werbung, Käufe und Feedback."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         },
         "pt-BR": {
@@ -567,12 +566,12 @@
             "Você e a Priya, sentados frente a frente, jogam contra Ravi e Kabir.",
             "Capture 3 ou 4 dos quatro dez para vencer a mão. Com dois dez para cada dupla, vence quem fizer 7 vazas ou mais."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-c0fc97bef7.webp",
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp"
           ]
         },
         "pt-PT": {
@@ -585,12 +584,12 @@
             "Ganha a mão a equipa que apanhar 3 ou 4 dos quatro dez. Com dois para cada lado, ganha quem fizer 7 ou mais vazas.",
             "Os quatro dez são um mendikot; as 13 vazas, um whitewash."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-c0fc97bef7.webp",
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp"
           ]
         },
         "it-IT": {
@@ -603,12 +602,12 @@
             "Tutti e quattro i dieci valgono un mendikot; tutte e 13 le prese, un cappotto.",
             "Tre livelli (Easy, Normal e Hard): in Hard gli avversari ricordano ogni carta giocata e pianificano le mosse."
           ],
-          "icon": "assets/apps/mindicoat/icon-da751208d6.webp",
+          "icon": "assets/apps/mindicoat/icon-114075fd9e.webp",
           "screenshots": [
-            "assets/apps/mindicoat/shot-0b318ccff7.webp",
-            "assets/apps/mindicoat/shot-f6fc1e0992.webp",
-            "assets/apps/mindicoat/shot-2547e9cb06.webp",
-            "assets/apps/mindicoat/shot-0f36f56333.webp"
+            "assets/apps/mindicoat/shot-7df6c2eb38.webp",
+            "assets/apps/mindicoat/shot-62cfa8c576.webp",
+            "assets/apps/mindicoat/shot-8c93dc9355.webp",
+            "assets/apps/mindicoat/shot-913d9a08b8.webp"
           ]
         }
       }
@@ -620,12 +619,12 @@
       "order": 4,
       "accent": "#0284C7",
       "rating": 4.1,
-      "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+      "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
       "screenshots": [
-        "assets/apps/walkingpad/shot-f541b4661d.webp",
-        "assets/apps/walkingpad/shot-015431d185.webp",
-        "assets/apps/walkingpad/shot-1c42fc1189.webp",
-        "assets/apps/walkingpad/shot-0f01431f8f.webp"
+        "assets/apps/walkingpad/shot-5fef973fee.webp",
+        "assets/apps/walkingpad/shot-395426d161.webp",
+        "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+        "assets/apps/walkingpad/shot-f8deab8a02.webp"
       ],
       "privacy": "privacy-walkingpadstepcounter.html",
       "terms": null,
@@ -643,12 +642,12 @@
             "Pulsa Finalizar para guardar la caminata y sincronizarla.",
             "Burbuja flotante con pasos, velocidad y controles rápidos encima del navegador, documentos o videollamadas."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "es-419": {
@@ -661,12 +660,12 @@
             "Al terminar, guarda la caminata y sincronízala.",
             "Burbuja flotante con pasos, velocidad y controles encima de otras apps, incluso en videollamadas."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "en-US": {
@@ -679,12 +678,12 @@
             "Tap Start work walk and keep working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
             "Tap Finish to save the walk and sync it."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "en-GB": {
@@ -697,12 +696,12 @@
             "Tap Start work walk and carry on working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
             "Tap Finish to save the walk and sync it to Health Connect."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "en-IN": {
@@ -715,12 +714,12 @@
             "Tap Start work walk and carry on working. Steps, distance, calories and cadence update live. Pause for a call, then resume.",
             "Tap Finish to save the walk and sync it to Health Connect."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "fr-FR": {
@@ -733,12 +732,12 @@
             "Lancez la marche et travaillez : pas, distance, calories et cadence s'affichent en direct. Pause pour un appel, puis Reprendre.",
             "Touchez Terminer pour enregistrer la séance et la synchroniser."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "de-DE": {
@@ -751,12 +750,12 @@
             "Starte die Einheit und arbeite weiter. Schritte, Distanz, Kalorien und Kadenz laufen live mit. Pausieren geht jederzeit.",
             "Beende die Einheit, um sie zu speichern und zu synchronisieren."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         },
         "pt-BR": {
@@ -769,12 +768,12 @@
             "Toque em Terminar para salvar a caminhada e sincronizar.",
             "Bolha flutuante: passos, velocidade e controles rápidos sobre o navegador, documentos ou videochamadas."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-2da63577b1.webp",
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp"
           ]
         },
         "pt-PT": {
@@ -787,12 +786,12 @@
             "Termine para guardar a sessão e sincronizá-la.",
             "Bolha flutuante: passos, velocidade e controlos rápidos sobre o navegador ou videochamadas."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-2da63577b1.webp",
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp"
           ]
         },
         "it-IT": {
@@ -805,12 +804,12 @@
             "Tocca Termina per salvare e sincronizzare.",
             "Bolla mobile con passi, velocità e comandi rapidi sopra browser, documenti e videochiamate."
           ],
-          "icon": "assets/apps/walkingpad/icon-6bf46398b8.webp",
+          "icon": "assets/apps/walkingpad/icon-17dcac45ce.webp",
           "screenshots": [
-            "assets/apps/walkingpad/shot-f541b4661d.webp",
-            "assets/apps/walkingpad/shot-015431d185.webp",
-            "assets/apps/walkingpad/shot-1c42fc1189.webp",
-            "assets/apps/walkingpad/shot-0f01431f8f.webp"
+            "assets/apps/walkingpad/shot-5fef973fee.webp",
+            "assets/apps/walkingpad/shot-395426d161.webp",
+            "assets/apps/walkingpad/shot-13ef93fb3e.webp",
+            "assets/apps/walkingpad/shot-f8deab8a02.webp"
           ]
         }
       }
@@ -822,12 +821,12 @@
       "order": 5,
       "accent": "#7C3AED",
       "rating": null,
-      "icon": "assets/apps/president/icon-9741abb90f.webp",
+      "icon": "assets/apps/president/icon-4584256dd8.webp",
       "screenshots": [
-        "assets/apps/president/shot-febf1600af.webp",
-        "assets/apps/president/shot-bf7f077ebe.webp",
-        "assets/apps/president/shot-f6817e78bd.webp",
-        "assets/apps/president/shot-41a147c7df.webp"
+        "assets/apps/president/shot-1f7f63e1a8.webp",
+        "assets/apps/president/shot-f7cca0038f.webp",
+        "assets/apps/president/shot-a85a5682f0.webp",
+        "assets/apps/president/shot-d423645ff8.webp"
       ],
       "privacy": "privacy-presi.html",
       "terms": null,
@@ -845,12 +844,12 @@
             "En cada turno juegas o pulsas Pasar hasta vaciar tu mano.",
             "Preajuste España (40 cartas): elige si manda el 2 o el as y si usas el 2 o el 5 de oros como carta especial."
           ],
-          "icon": "assets/apps/president/icon-3f8dca606d.webp",
+          "icon": "assets/apps/president/icon-b698a410aa.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "es-419": {
@@ -865,10 +864,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "en-US": {
@@ -881,12 +880,12 @@
             "Check Statistics between rounds to follow your win streaks, total matches, and time spent as President.",
             "Flexible tables for 3 to 6 players: switch between quick small-table rounds and full six-player sessions."
           ],
-          "icon": "assets/apps/president/icon-9741abb90f.webp",
+          "icon": "assets/apps/president/icon-4584256dd8.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "en-GB": {
@@ -901,10 +900,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "en-IN": {
@@ -919,10 +918,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "fr-FR": {
@@ -937,10 +936,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "de-DE": {
@@ -955,10 +954,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         },
         "pt-BR": {
@@ -973,10 +972,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-3ac6370f71.webp",
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp"
           ]
         },
         "pt-PT": {
@@ -991,10 +990,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-3ac6370f71.webp",
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp"
           ]
         },
         "it-IT": {
@@ -1009,10 +1008,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-febf1600af.webp",
-            "assets/apps/president/shot-bf7f077ebe.webp",
-            "assets/apps/president/shot-f6817e78bd.webp",
-            "assets/apps/president/shot-41a147c7df.webp"
+            "assets/apps/president/shot-1f7f63e1a8.webp",
+            "assets/apps/president/shot-f7cca0038f.webp",
+            "assets/apps/president/shot-a85a5682f0.webp",
+            "assets/apps/president/shot-d423645ff8.webp"
           ]
         }
       }
@@ -1024,12 +1023,12 @@
       "order": 6,
       "accent": "#2563EB",
       "rating": 5.0,
-      "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+      "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
       "screenshots": [
-        "assets/apps/loancalculator/shot-4847312408.webp",
-        "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-        "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-        "assets/apps/loancalculator/shot-6f76c21eae.webp"
+        "assets/apps/loancalculator/shot-865f72c55d.webp",
+        "assets/apps/loancalculator/shot-0a189b35be.webp",
+        "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+        "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
       ],
       "privacy": "privacy-loancalculator.html",
       "terms": null,
@@ -1048,12 +1047,12 @@
             "Consulta al momento la cuota, los intereses y el cuadro de amortización.",
             "Si quieres, guarda o comparte el resultado en PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "es-419": {
@@ -1066,12 +1065,12 @@
             "Agrega abonos a capital o compara dos ofertas.",
             "Exporta la tabla de amortización en PDF para guardarla, imprimirla o compartirla."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "en-US": {
@@ -1084,12 +1083,12 @@
             "Add an extra monthly payment to see your new payoff date and the interest you save.",
             "Open the full schedule or export it as a PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "en-GB": {
@@ -1102,12 +1101,12 @@
             "Add a regular overpayment to see your new end date and the interest saved.",
             "Save the full schedule as a PDF or share a summary."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "en-IN": {
@@ -1120,12 +1119,12 @@
             "Add a prepayment and choose whether to reduce your tenure or your EMI.",
             "Save the repayment schedule as a PDF to keep or share."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "fr-FR": {
@@ -1138,12 +1137,12 @@
             "Ajoutez un remboursement anticipé pour voir les mois et les intérêts que vous économisez.",
             "Parcourez le tableau d'amortissement mois par mois ou exportez-le en PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "de-DE": {
@@ -1156,12 +1155,12 @@
             "Sondertilgung hinzufügen und sehen, wie viel Zinsen Sie sparen und wann der Kredit abbezahlt ist.",
             "Tilgungsplan als PDF speichern oder teilen."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         },
         "pt-BR": {
@@ -1174,12 +1173,12 @@
             "Veja na hora a parcela, o total de juros e a tabela mês a mês.",
             "Se quiser, simule um pagamento extra ou compare duas propostas."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-f82d97b570.webp",
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp"
           ]
         },
         "pt-PT": {
@@ -1192,12 +1191,12 @@
             "Acrescente uma amortização antecipada e compare reduzir o prazo ou baixar a prestação.",
             "Exporte o plano em PDF para guardar ou partilhar."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-f82d97b570.webp",
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp"
           ]
         },
         "it-IT": {
@@ -1210,12 +1209,12 @@
             "Leggi rata, interessi e costo totale, poi apri il piano di ammortamento.",
             "Aggiungi un rimborso extra mensile e guarda quanto risparmi."
           ],
-          "icon": "assets/apps/loancalculator/icon-c8a4ba9ca1.webp",
+          "icon": "assets/apps/loancalculator/icon-3f4ad9a277.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-4847312408.webp",
-            "assets/apps/loancalculator/shot-ce69e4f0b2.webp",
-            "assets/apps/loancalculator/shot-ea6dfc9a71.webp",
-            "assets/apps/loancalculator/shot-6f76c21eae.webp"
+            "assets/apps/loancalculator/shot-865f72c55d.webp",
+            "assets/apps/loancalculator/shot-0a189b35be.webp",
+            "assets/apps/loancalculator/shot-e0ddb0d1ec.webp",
+            "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
           ]
         }
       }
@@ -1227,12 +1226,12 @@
       "order": 7,
       "accent": "#059669",
       "rating": 4.3,
-      "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+      "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
       "screenshots": [
-        "assets/apps/boxyield/shot-94acde3972.webp",
-        "assets/apps/boxyield/shot-eb14aab18c.webp",
-        "assets/apps/boxyield/shot-034d2ef69f.webp",
-        "assets/apps/boxyield/shot-9ff64fff1d.webp"
+        "assets/apps/boxyield/shot-cf31db3ed2.webp",
+        "assets/apps/boxyield/shot-5f9fd579ff.webp",
+        "assets/apps/boxyield/shot-1af873ec71.webp",
+        "assets/apps/boxyield/shot-bbf7767b0c.webp"
       ],
       "privacy": "privacy-boxyield.html",
       "terms": "terms-boxyield.html",
@@ -1250,12 +1249,12 @@
             "Naked Put y Naked Call: analiza el rendimiento y el riesgo de vender opciones sin cobertura.",
             "Bull Put Spread y Bear Call Spread: rentabilidad con pérdida máxima limitada. Ideal para gestionar el riesgo en bolsa."
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "es-419": {
@@ -1268,12 +1267,12 @@
             "Bull Put Spread y Bear Call Spread: calcula escenarios con riesgo y pérdida máxima acotados para proteger tu capital.",
             "Iron Condor: determina beneficio máximo teórico, pérdida potencial y puntos de equilibrio en rangos neutrales."
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "en-US": {
@@ -1286,12 +1285,12 @@
             "Naked Put / Naked Call",
             "Bull Put Spread (BPS)"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "en-GB": {
@@ -1304,12 +1303,12 @@
             "BOX SPREAD CALCULATOR",
             "POSITION SIZING & RISK MANAGEMENT"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "en-IN": {
@@ -1322,12 +1321,12 @@
             "Naked Put and Naked Call: Evaluate upfront credit, margin exposure, and return on capital.",
             "Bull Put Spread and Bear Call Spread: Define defined-risk credit spreads with exact maximum loss and maximum gain."
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "fr-FR": {
@@ -1340,12 +1339,12 @@
             "Point mort (break-even) exact",
             "Graphique de risque P&L à l'échelle réelle"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "de-DE": {
@@ -1358,12 +1357,12 @@
             "WELCHES PROBLEM LÖST DIESER OPTIONSRECHNER?",
             "Gib Strike, Prämie, Kontrakte und Laufzeit ein"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         },
         "pt-BR": {
@@ -1376,12 +1375,12 @@
             "Credit Spreads (Bull Put / Bear Call) — risco definido + lucro máximo",
             "Iron Condor — break-even superior e inferior + perfil de risco"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-96019f3333.webp",
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp"
           ]
         },
         "pt-PT": {
@@ -1394,12 +1393,12 @@
             "Veja de imediato o rendimento anualizado, o ponto de equilíbrio e o gráfico de risco.",
             "Venda Coberta (Covered Call): rendimento anualizado e ponto de equilíbrio sobre ações em carteira."
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-96019f3333.webp",
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp"
           ]
         },
         "it-IT": {
@@ -1412,12 +1411,12 @@
             "P&L netto al centesimo (commissioni incluse)",
             "Profilo di rischio visivo con grafico P&L"
           ],
-          "icon": "assets/apps/boxyield/icon-be63be66f9.webp",
+          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
           "screenshots": [
-            "assets/apps/boxyield/shot-94acde3972.webp",
-            "assets/apps/boxyield/shot-eb14aab18c.webp",
-            "assets/apps/boxyield/shot-034d2ef69f.webp",
-            "assets/apps/boxyield/shot-9ff64fff1d.webp"
+            "assets/apps/boxyield/shot-cf31db3ed2.webp",
+            "assets/apps/boxyield/shot-5f9fd579ff.webp",
+            "assets/apps/boxyield/shot-1af873ec71.webp",
+            "assets/apps/boxyield/shot-bbf7767b0c.webp"
           ]
         }
       }
@@ -1429,12 +1428,12 @@
       "order": 8,
       "accent": "#EA580C",
       "rating": 4.5,
-      "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+      "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
       "screenshots": [
-        "assets/apps/vinku/shot-c9062abbe9.webp",
-        "assets/apps/vinku/shot-dc56d08e41.webp",
-        "assets/apps/vinku/shot-b80899ab2f.webp",
-        "assets/apps/vinku/shot-106c6b5521.webp"
+        "assets/apps/vinku/shot-a152257cd7.webp",
+        "assets/apps/vinku/shot-88faeaddad.webp",
+        "assets/apps/vinku/shot-14dab3070b.webp",
+        "assets/apps/vinku/shot-e2715d300f.webp"
       ],
       "privacy": "privacy-vinku.html",
       "terms": "terms-vinku.html",
@@ -1452,12 +1451,12 @@
             "Revisa la cuota mensual, la TAE real con seguros y el total que pagarás en toda la vida del préstamo.",
             "Exporta un informe en PDF y llévalo al banco para negociar."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "es-419": {
@@ -1470,12 +1469,12 @@
             "Revisa la cuota mensual, la TAE real con seguros incluidos y el total que pagarás durante todo el préstamo.",
             "Simulador de Euríbor: prueba escenarios de subida o bajada y encuentra el punto de equilibrio entre hipoteca fija y variable."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "en-US": {
@@ -1488,12 +1487,12 @@
             "See which mortgage really costs less once insurance and fees are counted.",
             "Export a PDF report and take the numbers to your bank or broker."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "en-GB": {
@@ -1506,12 +1505,12 @@
             "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
             "Export the comparison as a PDF to share with your bank, broker or lawyer."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "en-IN": {
@@ -1524,12 +1523,12 @@
             "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
             "Export the comparison as a PDF to share with your bank, broker or lawyer."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "fr-FR": {
@@ -1542,12 +1541,12 @@
             "Mensualité, TAE réelle (l'équivalent espagnol du TAEG, ici avec le coût des assurances) et total payé sur toute la durée du prêt",
             "Taux fixe, variable ou mixte"
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "de-DE": {
@@ -1560,12 +1559,12 @@
             "In Grafiken sehen, ob sich ein Zinsrabatt lohnt, und das Ergebnis als PDF exportieren.",
             "Angebote vergleichen: feste, variable und gemischte Hypotheken mit allen Kosten statt nur der Rate."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         },
         "pt-BR": {
@@ -1578,12 +1577,12 @@
             "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
             "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-e523cc2a0c.webp",
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp"
           ]
         },
         "pt-PT": {
@@ -1596,12 +1595,12 @@
             "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
             "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-e523cc2a0c.webp",
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp"
           ]
         },
         "it-IT": {
@@ -1614,12 +1613,12 @@
             "Confronta le offerte affiancate: rata, TAEG reale e costo totale fino all'ultima rata.",
             "Simula diversi scenari dell'Euribor e trova il punto di pareggio tra tasso fisso e variabile."
           ],
-          "icon": "assets/apps/vinku/icon-42dff62bd2.webp",
+          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-c9062abbe9.webp",
-            "assets/apps/vinku/shot-dc56d08e41.webp",
-            "assets/apps/vinku/shot-b80899ab2f.webp",
-            "assets/apps/vinku/shot-106c6b5521.webp"
+            "assets/apps/vinku/shot-a152257cd7.webp",
+            "assets/apps/vinku/shot-88faeaddad.webp",
+            "assets/apps/vinku/shot-14dab3070b.webp",
+            "assets/apps/vinku/shot-e2715d300f.webp"
           ]
         }
       }
