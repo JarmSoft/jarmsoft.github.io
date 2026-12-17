@@ -121,6 +121,15 @@
       "terms": "terms-terrakit.html",
       "accent": "#0B7B54",
       "aliases": ["terraria", "terra"]
+    },
+    "com.jarmsoft.digiroll": {
+      "slug": "digiroll",
+      "category": "utilities",
+      "order": 14,
+      "privacy": "privacy-digiroll.html",
+      "terms": "terms-digiroll.html",
+      "accent": "#C2410C",
+      "aliases": ["camera", "retro", "film"]
     }
   }
 }
