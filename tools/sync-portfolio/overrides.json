@@ -130,6 +130,15 @@
       "terms": "terms-digiroll.html",
       "accent": "#C2410C",
       "aliases": ["camera", "retro", "film"]
+    },
+    "com.jarmsoft.myvetlog": {
+      "slug": "myvetlog",
+      "category": "health",
+      "order": 15,
+      "privacy": "myvetlog/privacy/index.html",
+      "terms": "myvetlog/terms/index.html",
+      "accent": "#B84A27",
+      "aliases": ["pawvitals", "vet"]
     }
   }
 }
