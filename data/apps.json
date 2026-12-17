@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-16T17:43:09Z",
+  "generatedAt": "2026-12-17T13:55:31Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -821,12 +821,12 @@
       "order": 5,
       "accent": "#7C3AED",
       "rating": null,
-      "icon": "assets/apps/president/icon-4584256dd8.webp",
+      "icon": "assets/apps/president/icon-ffa34ab00f.webp",
       "screenshots": [
-        "assets/apps/president/shot-1f7f63e1a8.webp",
-        "assets/apps/president/shot-f7cca0038f.webp",
-        "assets/apps/president/shot-a85a5682f0.webp",
-        "assets/apps/president/shot-d423645ff8.webp"
+        "assets/apps/president/shot-bc8556d833.webp",
+        "assets/apps/president/shot-49ede9c02e.webp",
+        "assets/apps/president/shot-fe7f01b7f3.webp",
+        "assets/apps/president/shot-491454e5b9.webp"
       ],
       "privacy": "privacy-presi.html",
       "terms": null,
@@ -835,183 +835,183 @@
       ],
       "locales": {
         "es-ES": {
-          "title": "Presidente: juego de cartas",
-          "short": "Con baraja española, contra la máquina o con amigos en persona sin internet",
-          "summary": "Presi es el juego de cartas del Presidente con baraja española, para jugar contra la máquina o con amigos en la misma mesa sin internet. No tiene partidas en línea contra desconocidos ni chat: se juega en solitario o en persona.",
+          "title": "Presidente: Juego de cartas",
+          "short": "Con baraja española: contra la máquina sin internet, por wifi local u online",
+          "summary": "Presi es el juego de cartas del Presidente con baraja española de 40 cartas: juegas en solitario contra la máquina sin internet, con amigos en la misma mesa por wifi local o en el Modo Online.",
           "highlights": [
-            "Al abrir Presi por primera vez, el tutorial de Cómo jugar te guía con una mano de práctica.",
-            "En Partida nueva eliges de 3 a 6 jugadores, dificultad (Fácil, Normal o Difícil) y duración.",
-            "En cada turno juegas o pulsas Pasar hasta vaciar tu mano.",
-            "Preajuste España (40 cartas): elige si manda el 2 o el as y si usas el 2 o el 5 de oros como carta especial."
+            "La primera vez, el tutorial de Cómo jugar te guía con una mano de práctica.",
+            "En Nueva partida eliges de 3 a 6 jugadores, la dificultad (Fácil, Normal o Difícil) y la duración.",
+            "En cada turno echas cartas más altas o pulsas Pasar hasta vaciar la mano.",
+            "En solitario sin conexión: contra bots, sin crear cuenta."
           ],
           "icon": "assets/apps/president/icon-b698a410aa.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-a9ba1da1be.webp",
+            "assets/apps/president/shot-313d9898e3.webp",
+            "assets/apps/president/shot-16c886d41a.webp",
+            "assets/apps/president/shot-5e25d2f2e5.webp"
           ]
         },
         "es-419": {
           "title": "Presidente: juego de cartas",
-          "short": "Clásico de naipes sin internet contra la máquina o en persona con amigos.",
-          "summary": "Presi es el clásico juego de cartas Presidente para jugar sin internet contra la máquina o en persona con tus amigos, cada uno desde su celular. No incluye partidas en línea contra desconocidos ni chat.",
+          "short": "Clásico Presidente o Culo: juega sin internet, en Wi-Fi local u online.",
+          "summary": "Presidente (también conocido como Culo o As) trae el clásico juego de naipes con baraja francesa de 52 cartas a tu celular, rápido, limpio y justo desde la primera mano.",
           "highlights": [
-            "Al abrir Presi, un tutorial interactivo te enseña a jugar con una mano de práctica.",
-            "Eliges de 3 a 6 jugadores, dificultad de los bots (Fácil, Normal o Difícil) y duración de la partida.",
-            "Desde la segunda ronda, las cartas se intercambian según el puesto en la mesa.",
-            "Baraja francesa de 52 cartas (preajuste Clásico en Ajustes), con comodines y la regla de que el 2 limpia la mesa."
+            "Gana quien se queda primero sin cartas y se corona Presidente; el último entrega sus dos mejores cartas en la siguiente ronda.",
+            "Tutorial interactivo paso a paso y pistas en tiempo real para aprender al instante.",
+            "Solitario sin internet: mesas de 3 a 6 jugadores contra 3 niveles de IA justa. Reparto totalmente aleatorio sin trampas.",
+            "Modo Online: salas privadas con código o enlace, partida rápida con emparejamiento y lista de amigos con código propio."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-0e1d7c5462.webp",
+            "assets/apps/president/shot-c8741c21e2.webp",
+            "assets/apps/president/shot-899ced0a4e.webp",
+            "assets/apps/president/shot-bba1059618.webp"
           ]
         },
         "en-US": {
           "title": "President: Scum Card Game",
-          "short": "Offline Capitalism against fair AI. Single-player only, with 8 house rules.",
-          "summary": "Presi brings the classic President card game, also known as Scum or Capitalism, to your phone for fast, fair matches against smart AI.",
+          "short": "Classic President / Scum: play offline vs AI, with friends locally or online.",
+          "summary": "President (also known as Scum or Capitalism) brings the classic climbing card game to your phone with authentic regional rules from the very first hand.",
           "highlights": [
-            "Choose your table size, difficulty, and house rules in Settings, then tap New match to deal immediately with no account required.",
-            "Tap Play to shed higher cards, use Pass when holding back, or tap Hint if you want a quick suggestion during your turn.",
-            "Check Statistics between rounds to follow your win streaks, total matches, and time spent as President.",
-            "Flexible tables for 3 to 6 players: switch between quick small-table rounds and full six-player sessions."
+            "Be the first to empty your hand to become President; finish last as Scum and pass your two best cards next round.",
+            "Interactive step-by-step tutorial and optional live hints help beginners learn fast.",
+            "Solo Offline: 3 to 6 players against 3 fair AI levels. Random dealing with zero cheating.",
+            "Online Mode: Private rooms by code or link, quick matchmaking, friends list with 8-character friend codes, and block/report tools."
           ],
-          "icon": "assets/apps/president/icon-4584256dd8.webp",
+          "icon": "assets/apps/president/icon-ffa34ab00f.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-bc8556d833.webp",
+            "assets/apps/president/shot-49ede9c02e.webp",
+            "assets/apps/president/shot-fe7f01b7f3.webp",
+            "assets/apps/president/shot-491454e5b9.webp"
           ]
         },
         "en-GB": {
-          "title": "President: Offline Card Game",
-          "short": "Classic Scum and Capitalism solo card play against fair AI. 8 house rules.",
-          "summary": "Play the classic President card game (also known as Scum or Capitalism) in a clean, fast offline card game against smart computer opponents.",
+          "title": "President: Card Game Offline",
+          "short": "Classic President / Scum card game: offline vs AI, local Wi-Fi or online.",
+          "summary": "President (also known as Scum or Capitalism) brings the classic climbing card game to your phone, ready to play in seconds with clean controls and fair rules.",
           "highlights": [
-            "Tap New match to start a table of 3 to 6 players, or visit Settings to choose your difficulty and house rules.",
-            "Check Statistics after each session to track your win streaks, match history, and percentage of rounds finished as President.",
-            "Completely offline: play anywhere without an internet connection or waiting for other players.",
-            "3 to 6 players: customise the table size for quick hands or full-table matches."
+            "Empty your hand first to claim President; finish last as Scum and hand over your two strongest cards in the next round.",
+            "Interactive tutorial and optional hints make it easy to pick up.",
+            "Solo Offline: 3 to 6 players against 3 AI difficulty levels with strictly random dealing.",
+            "Online Mode: Private rooms with code or link, quick matchmaking, and a friends list."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-bc8556d833.webp",
+            "assets/apps/president/shot-49ede9c02e.webp",
+            "assets/apps/president/shot-fe7f01b7f3.webp",
+            "assets/apps/president/shot-491454e5b9.webp"
           ]
         },
         "en-IN": {
           "title": "President Card Game Offline",
-          "short": "Single-player President and Capitalism vs AI. Custom house rules, fair play.",
-          "summary": "Enjoy the classic President card game offline against smart AI opponents, also known as Capitalism. Designed for solo players who want fast, fair card-shedding rounds without an internet connection, this is a single-player game with…",
+          "short": "Classic President & Scum cards: offline vs AI, online rooms & local Wi-Fi.",
+          "summary": "President (Scum / Capitalism) lets you play fast, fair matches anytime — solo offline against smart AI, online with friends, or together on local Wi-Fi.",
           "highlights": [
-            "Clear your hand first to claim the President seat, exchange cards before the next round, and defend your rank across matches.",
-            "Flexible table and difficulty: play with 3 to 6 players across three balanced AI levels (Easy, Normal, and Expert).",
-            "Match Statistics: track your win streaks, total games played, and how often you hold the President rank.",
-            "Clean tabletop feel: classic felt themes, crisp animations, smooth touch controls, and haptic feedback."
+            "Empty your hand first to become President; finish last as Scum and exchange cards next round.",
+            "Step-by-step interactive tutorial and optional hints.",
+            "15 country presets and custom house rules (Revolution, Equalize, Clear on 2 or 4-of-a-kind, Jokers, Ace high).",
+            "Solo Offline: 3 to 6 players against 3 fair AI levels."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-bc8556d833.webp",
+            "assets/apps/president/shot-49ede9c02e.webp",
+            "assets/apps/president/shot-fe7f01b7f3.webp",
+            "assets/apps/president/shot-491454e5b9.webp"
           ]
         },
         "fr-FR": {
           "title": "Président : jeu de cartes",
-          "short": "Parties solo hors ligne contre l'IA : 8 règles maison et donnes équitables.",
-          "summary": "Presi est une adaptation du jeu de cartes classique du Président conçue pour jouer en solo hors ligne contre l'IA, sans compte ni connexion internet.",
+          "short": "Jeu du Président : hors ligne, Wi-Fi local et en ligne.",
+          "summary": "Président adapte le grand classique des jeux de cartes avec les vraies règles françaises dès la première donne : Dame de cœur pour ouvrir, Révolution avec quatre cartes identiques et interdiction de finir sur un 2.",
           "highlights": [
-            "Réglez le nombre de joueurs (3 à 6), le niveau (Facile, Normal ou Expert) et vos règles maison dans Paramètres.",
-            "Jouez à votre rythme avec les boutons Passer et Indice, puis suivez votre progression dans Statistiques.",
-            "Jeu équitable : la distribution est aléatoire et l'IA ne voit jamais vos cartes.",
-            "De 3 à 6 joueurs et 3 niveaux de difficulté équilibrés (Facile, Normal et Expert)."
+            "Jeu de 52 cartes avec Révolution, égalisation et passage obligatoire après avoir passé.",
+            "Tutoriel interactif et indices tactiques en option.",
+            "15 variantes régionales et règles maison personnalisables (As fort, jokers, 2 qui coupe, etc.).",
+            "Solo hors ligne : de 3 à 6 joueurs contre 3 niveaux d'IA. Distribution 100 % aléatoire, l'ordinateur ne voit jamais votre jeu."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-a98a207c93.webp",
+            "assets/apps/president/shot-faecf4245a.webp",
+            "assets/apps/president/shot-bcba1ae175.webp",
+            "assets/apps/president/shot-d9a88f8820.webp"
           ]
         },
         "de-DE": {
-          "title": "Präsident Kartenspiel: Presi",
-          "short": "Präsidenten offline gegen faire KI mit 8 Hausregeln. Reines Solo-Spiel.",
-          "summary": "Presi bringt das klassische Präsident Kartenspiel als flüssige Offline-Version auf dein Smartphone. Du spielst jederzeit gegen faire Computergegner und kletterst Runde für Runde in der Tisch-Rangordnung nach oben.",
+          "title": "Präsident: Kartenspiel",
+          "short": "Klassisches Präsident / Bettler mit 32er Skat-Blatt: offline & online.",
+          "summary": "Präsident (bekannt als Bettler oder Kapitalismus) startet in Deutschland direkt mit den vertrauten Regeln und dem klassischen 32er Skat-Blatt (7 bis Ass, Ass als höchste Karte) — ohne langes Einrichten vor der ersten Runde.",
           "highlights": [
-            "Tippe auf Spielen oder Neues Spiel, um direkt ohne Konto am Filztisch zu starten.",
-            "Wähle in den Einstellungen Spielerzahl (3 bis 6), Schwierigkeitsstufe und Hausregeln.",
-            "Nutze bei Bedarf das Schritt-für-Schritt-Tutorial unter Spielregeln sowie Passen und Tipp im Spiel.",
-            "Komplett offline spielbar: Spiele Präsidenten überall und jederzeit ohne Internetverbindung und ohne Wartezeiten auf Mitspieler."
+            "32er Skat-Blatt (7 bis Ass) mit Ass als höchster Karte; vier gleiche Karten räumen den Stich ab.",
+            "Wer passt, setzt für diesen Stich aus; der letzte Verlierer gibt seine besten Karten ab.",
+            "Jederzeit wechselbar auf 52er Blatt, 15 Länder-Profile oder eigene Hausregeln (Revolution, Gleichlegen, 2 räumt ab, Joker).",
+            "Solo offline: 3 bis 6 Spieler gegen 3 faire KI-Stufen — rein zufälliges Mischen ohne Tricks."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-b5c2fc2788.webp",
+            "assets/apps/president/shot-a479b7e999.webp",
+            "assets/apps/president/shot-ba6a587689.webp",
+            "assets/apps/president/shot-2ee1f3aad1.webp"
           ]
         },
         "pt-BR": {
           "title": "Presidente: jogo de cartas",
-          "short": "Baralho sem internet contra o computador: só um jogador, sem modo online.",
-          "summary": "Presi traz o jogo de cartas Presidente para o seu celular, com partidas rápidas e justas contra o computador. É um jogo offline só para um jogador: não tem modo multijogador online nem chat, e não precisa de conta.",
+          "short": "Jogo do Presidente: offline contra IA, Wi-Fi local ou partidas online.",
+          "summary": "Presidente (também conhecido como Hierarquia) traz o clássico jogo de cartas para o seu celular, já adaptado com as regras jogadas no Brasil desde a primeira rodada.",
           "highlights": [
-            "Em Configurações, escolha o número de jogadores, a dificuldade e as regras da casa.",
-            "Toque em Nova partida e as cartas são distribuídas na hora, sem cadastro.",
-            "Na sua vez, escolha as cartas e toque em Jogar, use Passar para segurar a mão ou peça uma Dica.",
-            "As cartas são embaralhadas de forma aleatória a cada rodada."
+            "O 2 limpa a mesa e não pode ser a última carta; quem vence abre a rodada seguinte e você pode igualar cartas na mesa.",
+            "Tutorial interativo passo a passo e dicas opcionais em tempo real.",
+            "15 perfis regionais e regras da casa personalizáveis (Revolução, Curingas, Ás alto e mais).",
+            "Solo sem internet: mesas de 3 a 6 jogadores contra 3 níveis de IA justa, com embaralhamento 100% aleatório."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-3ac6370f71.webp",
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp"
+            "assets/apps/president/shot-5f841a89b3.webp",
+            "assets/apps/president/shot-3bd5793c5e.webp",
+            "assets/apps/president/shot-10ddc5a22f.webp",
+            "assets/apps/president/shot-3445d6d805.webp"
           ]
         },
         "pt-PT": {
           "title": "Presidente: jogo de cartas",
-          "short": "Partidas offline contra o computador, sem internet, justas e configuráveis.",
-          "summary": "Presi traz-te o clássico jogo de cartas Presidente para jogares sem internet contra o computador, em partidas rápidas e justas.",
+          "short": "Presidente clássico: joga offline contra IA, em Wi-Fi local ou online.",
+          "summary": "Presidente (também conhecido como Hierarquia) traz o clássico jogo de cartas para o teu telemóvel, pronto a jogar com partidas rápidas, justas e intuitivas.",
           "highlights": [
-            "Toca em Jogar ou inicia uma Nova partida escolhendo o número de jogadores e a dificuldade em Configurações.",
-            "No final de cada ronda, consulta o teu progresso em Estatísticas e defende o teu lugar na ronda seguinte.",
-            "Partidas totalmente sem internet: joga cartas offline em qualquer lugar, sem esperas nem falhas de ligação.",
-            "Mesa de 3 a 6 jogadores: adapta o ritmo da partida entre duelos rápidos e mesas cheias."
+            "Fica sem cartas primeiro para seres Presidente; o último entrega as duas melhores cartas na ronda seguinte.",
+            "Tutorial interativo, dicas opcionais, 15 perfis de regras por país e regras personalizadas.",
+            "A solo sem internet: 3 a 6 jogadores contra 3 níveis de IA com baralhamento totalmente aleatório.",
+            "Modo Online: salas privadas por código ou ligação, partida rápida e lista de amigos."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-3ac6370f71.webp",
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp"
+            "assets/apps/president/shot-5f841a89b3.webp",
+            "assets/apps/president/shot-cebc564a79.webp",
+            "assets/apps/president/shot-37eea473ef.webp",
+            "assets/apps/president/shot-abc64d86bc.webp"
           ]
         },
         "it-IT": {
           "title": "Presidente: Gioco di Carte",
-          "short": "Classico gioco di carte Presidente o Culo offline contro i bot. Veloce ed equo.",
-          "summary": "Divertiti con il classico gioco di carte Presidente (noto popolarmente anche come Culo) in una versione curata nei dettagli, fluida e progettata per giocare offline contro il computer.",
+          "short": "Gioco di carte Presidente: offline contro IA, Wi-Fi locale o online.",
+          "summary": "Presidente (noto anche come Gerarchia) porta sul tuo telefono il classico gioco di carte a scale, fluido, equo e pronto subito dalla prima mano.",
           "highlights": [
-            "Completamente offline: gioca in ogni momento e ovunque, senza attese né problemi di connessione.",
-            "Da 3 a 6 giocatori: partite dinamiche e configurabili in base alle tue preferenze.",
-            "3 livelli di difficoltà equilibrati (Facile, Normale ed Esperto) che mettono alla prova la tua abilità in modo leale.",
-            "Statistiche dettagliate: serie di vittorie, percentuale di mani chiuse da Presidente e andamento delle partite."
+            "Scarta tutte le carte per primo per diventare Presidente; chi arriva ultimo cede le due carte migliori nel turno successivo.",
+            "Solo offline: da 3 a 6 giocatori contro 3 livelli di IA con mescolamento puramente casuale.",
+            "Modalità Online: stanze private con codice o link, partita rapida e lista amici.",
+            "Modalità Gruppo locale (senza internet): collega i telefoni vicini via Wi-Fi locale e codice QR."
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-1f7f63e1a8.webp",
-            "assets/apps/president/shot-f7cca0038f.webp",
-            "assets/apps/president/shot-a85a5682f0.webp",
-            "assets/apps/president/shot-d423645ff8.webp"
+            "assets/apps/president/shot-462917800b.webp",
+            "assets/apps/president/shot-094af3edda.webp",
+            "assets/apps/president/shot-d77efc1282.webp",
+            "assets/apps/president/shot-aebcbcc90c.webp"
           ]
         }
       }
@@ -1430,10 +1430,10 @@
       "rating": 4.5,
       "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
       "screenshots": [
-        "assets/apps/vinku/shot-a152257cd7.webp",
-        "assets/apps/vinku/shot-88faeaddad.webp",
-        "assets/apps/vinku/shot-14dab3070b.webp",
-        "assets/apps/vinku/shot-e2715d300f.webp"
+        "assets/apps/vinku/shot-8873cdafa3.webp",
+        "assets/apps/vinku/shot-4704619695.webp",
+        "assets/apps/vinku/shot-6529bc7acd.webp",
+        "assets/apps/vinku/shot-967659a845.webp"
       ],
       "privacy": "privacy-vinku.html",
       "terms": "terms-vinku.html",
@@ -1442,183 +1442,183 @@
       ],
       "locales": {
         "es-ES": {
-          "title": "Calcular hipoteca: simulador",
-          "short": "Compara ofertas con seguros y gastos: ¿te compensa cada bonificación?",
-          "summary": "Calcula tu hipoteca con su coste real: cuota, seguros vinculados, comisiones y gastos de compraventa en España.",
+          "title": "Calcular hipotecas: simulador",
+          "short": "Compara ofertas con seguros y gastos: descubre si compensa cada bonificación",
+          "summary": "Calcula tu hipoteca con su coste real en España: cuota mensual, seguros vinculados, bonificaciones, comisiones y gastos de compraventa.",
           "highlights": [
-            "Introduce la oferta del banco: fija, variable o mixta, con sus seguros y productos vinculados.",
-            "Añade otras ofertas y compáralas lado a lado.",
-            "Revisa la cuota mensual, la TAE real con seguros y el total que pagarás en toda la vida del préstamo.",
-            "Exporta un informe en PDF y llévalo al banco para negociar."
+            "Añade otras ofertas para compararlas lado a lado en una misma tabla.",
+            "Revisa la cuota mensual, el coste real mensual con seguros, la TAE real y el total acumulado en toda la vida del préstamo.",
+            "Exporta un informe detallado en PDF y llévalo al banco para negociar con datos.",
+            "Calculadora rápida de préstamos con cuadro de amortización mensual completo y glosario financiero integrado."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "es-419": {
-          "title": "Calculadora hipoteca España",
-          "short": "Simulador de crédito hipotecario solo para España: cuota, seguros y Euríbor",
-          "summary": "Calculadora de hipoteca para comprar vivienda en España: suma cuota, seguros vinculados, comisiones e impuestos para mostrarte el costo real de cada oferta del banco.",
+          "title": "Hipotecas en España: simulador",
+          "short": "Crédito hipotecario solo para España: compara bancos, seguros y gastos reales",
+          "summary": "Calcula el costo real de comprar casa o departamento en España antes de firmar. Este simulador compara hasta 6 ofertas de bancos españoles lado a lado, sumando cuota mensual, seguros vinculados, comisión de apertura e impuestos…",
           "highlights": [
-            "Ingresa los datos de una oferta: monto, plazo, tasa y los seguros o productos que te pide el banco.",
-            "Agrega otras ofertas para compararlas lado a lado.",
-            "Revisa la cuota mensual, la TAE real con seguros incluidos y el total que pagarás durante todo el préstamo.",
-            "Simulador de Euríbor: prueba escenarios de subida o bajada y encuentra el punto de equilibrio entre hipoteca fija y variable."
+            "Suma otras ofertas para compararlas lado a lado bajo el mismo criterio.",
+            "Revisa la cuota mensual, el costo mensual real con seguros, la TAE real y el total que pagarás a lo largo del préstamo.",
+            "Exporta un informe en PDF para negociar con el banco o compartir con tu asesor.",
+            "Amortización anticipada: compara bajar la cuota o acortar el plazo al hacer un abono a capital, con la comisión bancaria incluida."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "en-US": {
-          "title": "Mortgage Calculator for Spain",
-          "short": "Compare Spanish bank offers: true APR with bundled insurance, fees and Euribor",
-          "summary": "Mortgage calculator for Spain, made for English speakers buying a home, vacation property or rental in Spain.",
+          "title": "Spain Mortgages: True Cost",
+          "short": "Compare Spanish bank offers: real APR with bundled insurance, Euribor and fees",
+          "summary": "Calculate the true cost of buying a home in Spain before you sign. This mortgage calculator for Spain lets you compare up to 6 Spanish bank offers side by side, including monthly payments, tied life and home insurance, opening fees…",
           "highlights": [
-            "Enter the figures from a Spanish bank's mortgage quote, including any insurance or products the bank links to the rate.",
-            "Add other offers and compare them side by side.",
-            "See which mortgage really costs less once insurance and fees are counted.",
-            "Export a PDF report and take the numbers to your bank or broker."
+            "Add multiple quotes to compare them side by side.",
+            "Check the monthly payment, real monthly cost with insurance included, true APR (Spanish TAE), and total cumulative cost.",
+            "Export a detailed PDF comparison report to take to your bank or mortgage broker.",
+            "Early repayment simulator: compare lowering your monthly payment versus shortening your term, including early payoff fees."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "en-GB": {
-          "title": "Spanish Mortgage Calculator",
-          "short": "Property in Spain? Compare bank offers, tied insurance, Euribor and taxes",
-          "summary": "Vinku is a Spanish mortgage calculator that shows what a home loan in Spain really costs: the monthly repayment plus the bank's tied insurance, fees and purchase taxes.",
+          "title": "Mortgages in Spain: Calculator",
+          "short": "Buying property in Spain? Compare bank quotes, tied insurance, taxes & Euribor",
+          "summary": "Work out what a Spanish mortgage really costs before you commit. Built for buyers and homeowners dealing with banks in Spain, this calculator compares up to 6 mortgage offers side by side, factoring in monthly repayments, tied…",
           "highlights": [
-            "Enter each offer you've been given by a Spanish bank: fixed, variable or mixed rate.",
-            "Add the insurance and other products the bank asks you to take out for a lower rate.",
-            "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
-            "Export the comparison as a PDF to share with your bank, broker or lawyer."
+            "Add competing quotes to compare them side by side.",
+            "Export a PDF comparison report to share with your bank, broker, or solicitor.",
+            "Early repayment simulator: compare reducing your monthly repayment against shortening the term, after early repayment charges.",
+            "Quick loan calculator with a full monthly amortisation table and a glossary of Spanish mortgage terms."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "en-IN": {
-          "title": "Spanish Mortgage Calculator",
-          "short": "Property in Spain? Compare bank offers, tied insurance, Euribor and taxes",
-          "summary": "Vinku is a Spanish mortgage calculator that shows what a home loan in Spain really costs: the monthly repayment plus the bank's tied insurance, fees and purchase taxes.",
+          "title": "Spain Mortgages: Home Loan EMI",
+          "short": "Compare Spanish bank EMIs, bundled insurance, processing fees & Euribor.",
+          "summary": "Estimate the real cost of buying property or reviewing a mortgage in Spain in euros before signing. This app is an informational calculator only: it is not a bank, does not grant or process home loans, does not link to bank accounts…",
           "highlights": [
-            "Enter each offer you've been given by a Spanish bank: fixed, variable or mixed rate.",
-            "Add the insurance and other products the bank asks you to take out for a lower rate.",
-            "See the monthly repayment, the real APR (TAE) including insurance and the total cost over the full term, side by side.",
-            "Export the comparison as a PDF to share with your bank, broker or lawyer."
+            "Compare up to 6 bank offers side by side.",
+            "Check monthly EMI, true monthly cost with insurance, real APR (TAE), and cumulative total.",
+            "Export a detailed PDF comparison report and share it easily.",
+            "Euribor simulator: test favourable and adverse paths, refresh the reference rate, and find the fixed vs variable break-even point."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "fr-FR": {
-          "title": "Simulateur prêt immo Espagne",
-          "short": "Crédit immobilier espagnol : coût réel avec assurances et frais d'achat",
-          "summary": "Simulateur de prêt immobilier pour acheter en Espagne : calculez le coût réel d'une offre de banque espagnole, mensualité, assurances liées, commissions et frais d'achat compris.",
+          "title": "Hypothèques Espagne: prêt immo",
+          "short": "Crédit immobilier espagnol : comparez coût réel, assurances liées et frais",
+          "summary": "Calculez le coût réel de votre achat immobilier en Espagne avant de signer chez le notaire. Ce simulateur compare jusqu'à 6 offres de banques espagnoles côte à côte, en incluant la mensualité, les assurances liées, les commissions…",
           "highlights": [
-            "Ajoutez les offres des autres banques pour les comparer côte à côte.",
-            "Lisez la mensualité, la TAE réelle et le coût total, puis exportez le tout en PDF.",
-            "Mensualité, TAE réelle (l'équivalent espagnol du TAEG, ici avec le coût des assurances) et total payé sur toute la durée du prêt",
-            "Taux fixe, variable ou mixte"
+            "Ajoutez d'autres propositions bancaires pour les comparer sur un pied d'égalité.",
+            "Consultez la mensualité, le coût réel par mois assurances comprises, le TAEG espagnol (TAE) réel et le coût total cumulé.",
+            "Exportez un rapport détaillé en PDF à présenter à la banque ou à votre courtier.",
+            "Remboursement anticipé : comparez la baisse de mensualité ou la réduction de durée, indemnité incluse."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "de-DE": {
-          "title": "Hypothekenrechner Spanien",
-          "short": "Spanische Hypothek: Bankangebote, Versicherungen und Kaufnebenkosten prüfen",
-          "summary": "Dieser Hypothekenrechner für Spanien zeigt, was Ihre spanische Hypothek wirklich kostet: Rate plus gekoppelte Versicherungen, Gebühren und Kaufnebenkosten.",
+          "title": "Hypotheken Spanien: Rechner",
+          "short": "Baufinanzierung in Spanien: Angebote, Versicherungen, Euribor und Kaufkosten",
+          "summary": "Berechnen Sie die tatsächlichen Kosten einer Immobilienfinanzierung in Spanien, bevor Sie unterschreiben.",
           "highlights": [
-            "Darlehensbetrag, Laufzeit, Zinssatz und Kosten der Zusatzprodukte aus dem Bankangebot eintragen.",
-            "Weitere Angebote anlegen und Monatsrate, effektiven Jahreszins (TAE) und Gesamtkosten nebeneinander vergleichen.",
-            "In Grafiken sehen, ob sich ein Zinsrabatt lohnt, und das Ergebnis als PDF exportieren.",
-            "Angebote vergleichen: feste, variable und gemischte Hypotheken mit allen Kosten statt nur der Rate."
+            "Legen Sie weitere Angebote an, um sie direkt zu vergleichen.",
+            "Exportieren Sie einen ausführlichen PDF-Bericht für das Gespräch mit Bank oder Berater.",
+            "Sondertilgungsrechner: Vergleichen Sie Ratensenkung und Laufzeitverkürzung inklusive Vorfälligkeitsentschädigung.",
+            "Schneller Kreditrechner mit monatlichem Tilgungsplan und integriertem Glossar spanischer Finanzierungsbegriffe."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         },
         "pt-BR": {
-          "title": "Crédito habitação em Espanha",
-          "short": "Simulador de hipoteca espanhola: TAEG real com seguros e bonificações",
-          "summary": "Vai comprar casa em Espanha? Este simulador de crédito habitação calcula o custo real de cada proposta de um banco espanhol: prestação, seguros associados, comissões e despesas de compra, com a TAEG real.",
+          "title": "Hipotecas na Espanha: cálculo",
+          "short": "Financiamento imobiliário na Espanha: compare parcelas, seguros, taxas e TAE",
+          "summary": "Calcule o custo real de financiar um imóvel na Espanha antes de assinar no cartório. Este simulador compara até 6 propostas de bancos espanhóis lado a lado, somando parcela mensal, seguros vinculados, bonificações de juros, taxas de…",
           "highlights": [
-            "Introduza cada proposta do banco: taxa fixa, variável ou mista, seguros e bonificações.",
-            "Veja a prestação mensal, a TAEG com o custo dos seguros e o total a pagar em todo o empréstimo.",
-            "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
-            "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
+            "Adicione outras propostas para comparar tudo lado a lado.",
+            "Veja a parcela mensal, o custo real por mês com seguros diluídos, a TAE real e o valor total acumulado no prazo.",
+            "Exporte um relatório completo em PDF para levar ao banco ou ao seu assessor.",
+            "Amortização antecipada: compare reduzir a parcela ou diminuir o prazo, já com a tarifa de amortização incluída."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
             "assets/apps/vinku/shot-e523cc2a0c.webp",
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp"
           ]
         },
         "pt-PT": {
-          "title": "Crédito habitação em Espanha",
-          "short": "Simulador de hipoteca espanhola: TAEG real com seguros e bonificações",
-          "summary": "Vai comprar casa em Espanha? Este simulador de crédito habitação calcula o custo real de cada proposta de um banco espanhol: prestação, seguros associados, comissões e despesas de compra, com a TAEG real.",
+          "title": "Hipotecas Espanha: simulador",
+          "short": "Crédito habitação em Espanha: prestação, seguros e TAEG. Não para Portugal.",
+          "summary": "Calcule quanto custa realmente uma hipoteca em Espanha antes de assinar: prestação mensal, seguros, comissões e impostos de compra.",
           "highlights": [
-            "Introduza cada proposta do banco: taxa fixa, variável ou mista, seguros e bonificações.",
-            "Veja a prestação mensal, a TAEG com o custo dos seguros e o total a pagar em todo o empréstimo.",
-            "Compare as propostas lado a lado e guarde o resultado num relatório em PDF.",
-            "Comparar bancos: veja lado a lado a prestação, a TAEG real e o custo total de cada proposta."
+            "Abra o exemplo integrado ou introduza propostas de bancos espanhóis (taxa fixa, variável ou mista).",
+            "Adicione bonificações (seguro de vida, habitação, alarme, ordenado ou cartões) e o custo anual.",
+            "Compare lado a lado: prestação, custo mensal real com seguros, TAEG real e total acumulado.",
+            "Exporte o relatório detalhado em PDF ou partilhe-o."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
             "assets/apps/vinku/shot-e523cc2a0c.webp",
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp"
           ]
         },
         "it-IT": {
-          "title": "Mutuo in Spagna: calcolo rata",
-          "short": "TAEG reale con polizze, imposte e spese per comprare casa in Spagna",
-          "summary": "Calcola quanto ti costa davvero un mutuo in Spagna: rata mensile, TAEG con le polizze abbinate e spese d'acquisto in base alla Comunità autonoma.",
+          "title": "Mutui Spagna: calcolo e TAEG",
+          "short": "Confronta rate, polizze e imposte spagnole per comprare casa. Non per l'Italia.",
+          "summary": "Calcola quanto costa davvero comprare casa con un mutuo in Spagna: rata mensile, polizze abbinate, commissioni e imposte locali.",
           "highlights": [
-            "Inserisci importo, durata e tasso di ogni offerta ricevuta: fisso, variabile o misto.",
-            "Aggiungi le polizze e i prodotti che la banca chiede in cambio dello sconto sul tasso.",
-            "Confronta le offerte affiancate: rata, TAEG reale e costo totale fino all'ultima rata.",
-            "Simula diversi scenari dell'Euribor e trova il punto di pareggio tra tasso fisso e variabile."
+            "Apri l'esempio integrato o inserisci le offerte delle banche spagnole (fisso, variabile o misto).",
+            "Aggiungi i prodotti collegati (polizza vita, casa, allarme, stipendio o carte) con il costo annuo.",
+            "Confronta le offerte affiancate: rata, costo mensile reale con assicurazioni, TAEG reale e totale.",
+            "Scarica il rapporto PDF dettagliato o condividilo."
           ],
           "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-a152257cd7.webp",
-            "assets/apps/vinku/shot-88faeaddad.webp",
-            "assets/apps/vinku/shot-14dab3070b.webp",
-            "assets/apps/vinku/shot-e2715d300f.webp"
+            "assets/apps/vinku/shot-8873cdafa3.webp",
+            "assets/apps/vinku/shot-4704619695.webp",
+            "assets/apps/vinku/shot-6529bc7acd.webp",
+            "assets/apps/vinku/shot-967659a845.webp"
           ]
         }
       }
