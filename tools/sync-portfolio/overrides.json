@@ -112,6 +112,15 @@
       "terms": "terms-crazyeights.html",
       "accent": "#0E6B5E",
       "aliases": ["crazy_eights", "maumau", "chupate2", "switch"]
+    },
+    "com.jarmsoft.terrakit": {
+      "slug": "terrakit",
+      "category": "guides",
+      "order": 13,
+      "privacy": "privacy-terrakit.html",
+      "terms": "terms-terrakit.html",
+      "accent": "#0B7B54",
+      "aliases": ["terraria", "terra"]
     }
   }
 }
