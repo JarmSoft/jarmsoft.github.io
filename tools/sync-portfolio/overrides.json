@@ -103,6 +103,15 @@
       "terms": "terms-bigtwo.html",
       "accent": "#0F766E",
       "aliases": ["big_two", "daidi", "pusoy", "capsa"]
+    },
+    "com.jarmsoft.crazyeights": {
+      "slug": "crazyeights",
+      "category": "games",
+      "order": 12,
+      "privacy": "privacy-crazyeights.html",
+      "terms": "terms-crazyeights.html",
+      "accent": "#0E6B5E",
+      "aliases": ["crazy_eights", "maumau", "chupate2", "switch"]
     }
   }
 }
