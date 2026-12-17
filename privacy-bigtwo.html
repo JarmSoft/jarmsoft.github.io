@@ -1,581 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Big Two</title>
-    <style>
-        :root {
-            --bg:          #06201D;
-            --surface:     #0E261E;
-            --surface-hi:  #15382D;
-            --border:      #1C4B3D;
-            --border-hi:   #D4A24C;
-            --accent:      #D4A24C;
-            --accent-hi:   #F0C36D;
-            --coral:       #E2483D;
-            --text:        #F6F1E7;
-            --subtext:     rgba(246, 241, 231, 0.85);
-            --text-mute:   rgba(246, 241, 231, 0.55);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Big Two | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for Big Two by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        html {
-            scroll-behavior: smooth;
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.65;
-            margin: 0;
-            padding: 0;
-            background-image: radial-gradient(circle at 50% 0%, #11362B 0%, #06201D 75%);
-        }
-
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 40px 20px 80px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-            background-color: var(--surface);
-            padding: 48px 24px 36px;
-            border-radius: 24px;
-            border: 1px solid var(--border);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-        }
-
-        header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--coral), var(--accent), var(--coral));
-        }
-
-        .app-icon {
-            font-size: 3.2rem;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        h1 {
-            color: var(--accent-hi);
-            font-size: 2.3rem;
-            margin: 0 0 8px;
-            font-weight: 700;
-            font-family: Georgia, 'Times New Roman', serif;
-            letter-spacing: 0.5px;
-        }
-
-        .app-subtitle {
-            color: var(--text-mute);
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            font-weight: 500;
-        }
-
-        .nav-lang {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 24px;
-        }
-
-        .nav-lang a {
-            display: inline-block;
-            background: var(--surface-hi);
-            color: var(--accent-hi);
-            border: 1px solid var(--border);
-            padding: 8px 16px;
-            border-radius: 999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        .nav-lang a:hover {
-            border-color: var(--accent);
-            background: var(--accent);
-            color: #06201D;
-            transform: translateY(-1px);
-        }
-
-        h2 {
-            color: var(--accent);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 48px;
-            font-weight: 700;
-            font-size: 1.55rem;
-            font-family: Georgia, 'Times New Roman', serif;
-        }
-
-        h3 {
-            color: var(--accent-hi);
-            margin-top: 26px;
-            font-weight: 600;
-            font-size: 1.2rem;
-        }
-
-        p, li {
-            color: var(--subtext);
-            font-size: 1.02rem;
-        }
-
-        a {
-            color: var(--accent-hi);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.85;
-            color: var(--text);
-        }
-
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 28px;
-            margin-top: 24px;
-            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
-        }
-
-        .card h2 {
-            margin-top: 0;
-        }
-
-        .last-updated {
-            font-size: 0.9rem;
-            color: var(--text-mute);
-            font-style: italic;
-            margin-top: 6px;
-        }
-
-        ul {
-            padding-left: 24px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--surface-hi);
-            border: 1px solid var(--border-hi);
-            color: var(--accent-hi);
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin-top: 8px;
-        }
-
-        .contact-box {
-            border-left: 4px solid var(--accent);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 16px 20px;
-            margin-top: 20px;
-        }
-
-        .contact-box p {
-            margin: 6px 0;
-        }
-
-        .highlight-box {
-            border-left: 4px solid var(--coral);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 14px 18px;
-            margin: 18px 0;
-        }
-
-        .lang-section {
-            padding-top: 20px;
-        }
-
-        .summary-box {
-            background-color: rgba(21, 56, 45, 0.65);
-            border: 1px dashed var(--border-hi);
-            border-radius: 16px;
-            padding: 24px;
-            margin-top: 30px;
-        }
-
-        strong {
-            color: var(--text);
-        }
-
-        code {
-            background: rgba(0, 0, 0, 0.35);
-            padding: 2px 6px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            color: var(--accent-hi);
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 60px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--text-mute);
-            font-size: 0.9rem;
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-<div class="container">
-    <header>
-        <span class="app-icon">♠ ♥ ♦ ♣</span>
-        <h1>Big Two</h1>
-        <p class="app-subtitle">Big Two &bull; Dai Di &bull; Pusoy Dos &bull; Capsa Banting &bull; JarmSoft</p>
-        <span class="badge">Privacy Policy / Política de Privacidad</span>
-        <p class="last-updated">Last Updated: 14 December 2026 / Última actualización: 14 de diciembre de 2026</p>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
 
-        <nav class="nav-lang">
-            <a href="#english">English</a>
-            <a href="#espanol">Español</a>
-        </nav>
-    </header>
-
-    <!-- ======================================================== -->
-    <!-- ENGLISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="english" class="lang-section" lang="en">
-        <div class="card">
-            <h2>Privacy Policy (English)</h2>
-            <p>Welcome to <strong>Big Two</strong>, a card game for Android with the Big Two (Dai Di), Pusoy Dos and Capsa Banting rule sets — playable offline against the computer, in an optional local Wi-Fi group mode for friends at the same table, or in an optional online multiplayer mode — developed and published by <strong>JarmSoft</strong> ("we", "us", or "our"). This Privacy Policy explains how data is handled when you use the app.</p>
-            <p>By using the app you accept the practices described here. We follow the policies of Google Play, the European Union <strong>General Data Protection Regulation (GDPR)</strong>, the UK GDPR and the <strong>California Consumer Privacy Act (CCPA)</strong>.</p>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h2>1. Overview</h2>
-        <ul>
-            <li><strong>No accounts, no servers of our own:</strong> The app does not ask you to register or sign in, and we do not run any servers of our own. In solo play and local Wi-Fi group mode, your cards never leave your phone (or the phones at your local table). The only data that leaves your device is processed by the third-party services listed in section 3 or, if you choose to use the <strong>optional online multiplayer mode</strong>, transmitted encrypted (TLS) through <strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapore)</strong> for match state and preset quick messages, and stored in <strong>Cloud Firestore (<code>eur3</code>)</strong> for player reports (see section 3.G).</li>
-            <li><strong>Fair play:</strong> Cards are dealt at random. In solo play, computer players run locally on your device and never see your cards, and in local Wi-Fi group mode game moves travel only between the phones at your table (see section 3.E).</li>
-            <li><strong>No real money:</strong> The game is for entertainment only. There is no betting, gambling, real money or real-world prizes.</li>
-            <li><strong>No contacts, microphone or phone state:</strong> the app never asks for these permissions. Only the optional group mode asks for the camera (to read a table's QR code) and, on Android 8&ndash;12, for the location access that Android requires to set up the local Wi-Fi network; location is never read or stored (see section 3.E).</li>
-        </ul>
-
-        <h2>2. Data Stored Locally on Your Device</h2>
-        <p>The app uses your device's local storage (<code>shared_preferences</code>) to save:</p>
-        <ul>
-            <li><strong>The match in progress</strong>, so you can resume it with "Continue".</li>
-            <li><strong>Statistics and progress:</strong> matches played, wins, streaks, badges, your Club League division and points, and your Daily Challenge progress and streak.</li>
-            <li><strong>Settings:</strong> language, rule set and options, bot level, speed, sound, music, vibration, accessibility options, table and card-back designs, and whether you completed the tutorial.</li>
-            <li><strong>Choices about prompts:</strong> for example whether you already answered the "Are you enjoying Big Two?" question.</li>
-            <li><strong>A feedback message that could not be sent yet</strong> (see section 3.D), until it is sent.</li>
-        </ul>
-        <p><em>This data stays on your device (except, in local group mode, the name, avatar, game moves, quick reactions and whether the host has Pro shared directly with the phones at the same table, see section 3.E, and in optional online multiplayer, your online profile, match state and preset quick messages relayed via Firebase, see section 3.G). Uninstalling the app or clearing its storage deletes local data.</em></p>
-
-        <h3>Region detection on your phone</h3>
-        <p>On the first start, the app reads on the device itself the country of your SIM card, the country of the mobile network, the time zone and your language, only to choose which rule set (Big Two / Dai Di, Pusoy Dos or Capsa Banting) is offered by default. This uses no location permission or GPS. <strong>This information is processed only on your phone and is never sent to us or to anyone else</strong>, and you can change the rule set at any time.</p>
-
-        <h2>3. Third-Party Services and Data Handling</h2>
-        <p>To offer the game for free, keep it stable and process the optional ad-removal purchase, the app uses the following services.</p>
-
-        <h3>A. Google AdMob and Google UMP (advertising and consent)</h3>
-        <ul>
-            <li>We use <strong>Google AdMob</strong> to show ads. AdMob may collect the Android Advertising ID (AAID) of your device, IP address, device model, operating system version and general connection type, for ad delivery, frequency capping, fraud prevention and, with your consent, personalised ads.</li>
-            <li>Full-screen ads appear only between matches, never during the tutorial, never during your first welcome match and never in the middle of a hand. Small banners appear in menus and in a fixed top strip on the table (never in the tutorial and never over cards or buttons). Rewarded videos are optional and only start when you choose to watch one. Players who buy Pro see no ads.</li>
-            <li><strong>Google User Messaging Platform (UMP):</strong> where the law requires it (for example the EEA and the UK), UMP asks for your consent before personalised ads are requested. If you refuse, the app shows non-personalised ads.</li>
-            <li>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from sites or apps</a>.</li>
-        </ul>
-
-        <h3>B. In-app purchases (Google Play Billing and RevenueCat) and reviews</h3>
-        <ul>
-            <li>The app offers an optional one-time purchase (<strong>Ad-Free · Pro</strong>) that removes ads and unlocks cosmetics. Payments are processed by <strong>Google Play</strong> (Google Play Billing); we never see or store your payment details.</li>
-            <li><strong>RevenueCat</strong> manages the purchase so it can be checked and restored after a reinstall or on a new phone. It receives an anonymous app user ID and the purchase receipt. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
-            <li><strong>Google Play In-App Review:</strong> after a few matches the app may ask whether you enjoy the game and, if you say yes, show Google Play's own rating dialog. The rating is handled entirely by Google Play; we do not receive your identity.</li>
-            <li><strong>Google Play</strong> also handles installation and updates of the app under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. The app can compare its version with a minimum and a latest version published through Remote Config and, if an update is needed, open its Google Play page.</li>
-        </ul>
-
-        <h3>C. Firebase (Google): Analytics, Crashlytics and Remote Config</h3>
-        <ul>
-            <li><strong>Firebase Analytics:</strong> pseudonymous usage events active from app startup (for example a match finished, the tutorial opened, a rule or setting changed, an ad or the Pro screen shown) and technical labels such as the rule set, bot level, interface language and whether you own Pro, to understand which features are used and fix friction points. Events are linked to a pseudonymous installation identifier (Firebase app-instance ID), never to your name or email address. Events carry only short closed-list labels and buckets; we never record the cards you play or hold, names, or any text you write.</li>
-            <li><strong>Firebase Crashlytics:</strong> crash and error reports with the technical error trace, device model, Android version, app version and an installation identifier (not your name), to fix technical problems.</li>
-            <li><strong>Firebase Remote Config:</strong> downloads configuration values (for example how often ads appear or the minimum app version). The service receives an installation identifier and basic device information to deliver them; no gameplay data is sent.</li>
-            <li>See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</li>
-        </ul>
-
-        <h3>D. Optional feedback (Cloud Firestore and anonymous Firebase Authentication)</h3>
-        <ul>
-            <li>If you answer "Not really" to "Are you enjoying Big Two?", the app lets you write a message to tell us how to improve. <strong>Sending it is entirely your choice.</strong> The form does not ask for an email address or name, so we cannot reply unless you write to us.</li>
-            <li>The message you wrote, its category, the app version and build, and the name and version of the operating system are stored in <strong>Google Cloud Firestore</strong>, together with an anonymous identifier created by an <strong>anonymous Firebase Authentication</strong> session (no account, no password). If there is no connection, the message is kept on your device and sent the next time the app starts. Nobody can read the messages from inside the app.</li>
-            <li>They are used only to improve the game. They are not sold, shared with third parties or used for advertising.</li>
-            <li>You can ask us to delete what you sent by writing to <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-        </ul>
-
-        <h3>E. Playing with friends (optional group mode)</h3>
-        <p>Big Two lets you play at the same table with friends who are nearby, each on their own phone. This mode is optional and available on Android. This is what it uses:</p>
-        <ul>
-            <li><strong>Camera:</strong> used only to read the table's QR code so you can join it. Images are not stored or sent anywhere.</li>
-            <li><strong>Local Wi-Fi network:</strong> the host's phone creates a local Wi-Fi network that does not need internet. Everyone can also use a Wi-Fi network they already share.</li>
-            <li><strong>What travels between the phones at the table:</strong> only the name and avatar each player has chosen, the game moves, the quick reactions (drawn icons, no free text), and whether the host has Pro (so the other phones can show an ad-free table). Nothing goes through JarmSoft servers.</li>
-            <li><strong>Location (Android 8&ndash;12 only):</strong> this permission is requested only on those versions, because Android requires it to create that local network; on Android 8&ndash;9 it may also be requested to join a table. Location is never read or stored.</li>
-            <li><strong>&ldquo;Nearby Wi-Fi devices&rdquo; (Android 13 and newer):</strong> on these versions Android uses this permission to connect the phones at the table.</li>
-            <li><strong>Notification:</strong> while you host a table, a &ldquo;table open&rdquo; notification is shown.</li>
-            <li><strong>Invitation by link:</strong> joining through a link uses the Google Play install referrer, which the app reads once after installing to find a table invitation, only to join that table.</li>
-        </ul>
-        <p>If you have any questions, write to us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h3>F. Google Play Games Services (optional, Android)</h3>
-        <ul>
-            <li>On Android, you may optionally connect your <strong>Google Play Games</strong> account to sync your game progress (statistics, badges, daily streak and Club League) via <strong>Saved Games</strong>, unlock achievements and submit scores to leaderboards.</li>
-            <li>Connecting is entirely voluntary and the game works offline without it. JarmSoft does not run its own account servers or store your Google account details; this data is handled by Google under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-        </ul>
-
-        <h3>G. Online Multiplayer (optional)</h3>
-        <p>Big Two offers optional online multiplayer (private rooms by 6-character code, quick match and friends list). If you only play offline or over local Wi-Fi, none of these online services are activated.</p>
-        <ul>
-            <li><strong>Anonymous Firebase Authentication:</strong> when you use an online feature, Firebase creates an anonymous session identifier (no email, password or personal account).</li>
-            <li><strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapore):</strong> used to relay game moves and room state for active online tables, matchmaking queues, your chosen display name, avatar, Club League division, friend code, friends list, direct room invitations and your blocked-players list. Temporary rooms and matchmaking entries are ephemeral and removed when a match ends or expires.</li>
-            <li><strong>No free-text chat:</strong> online tables only allow fixed drawn reactions and 6 predefined quick phrases. You can mute any player's reactions or block them at any time.</li>
-            <li><strong>Player reports (Cloud Firestore, <code>eur3</code>):</strong> if you report a player for an offensive name, disruptive behaviour or cheating, a minimal report (anonymous reporter ID, reported player ID and display name, chosen reason, optional room code and app version) is stored in Cloud Firestore (European multi-region <code>eur3</code>) solely for moderation, with a rate limit to prevent abuse.</li>
-            <li><strong>Delete your online data:</strong> you can erase your online profile, friend code, friends list, blocked list, recent rivals and anonymous session at any time inside the app under <strong>Settings &rarr; Privacy &rarr; Delete my online data</strong>.</li>
-        </ul>
-
-        <h2>4. Legal Basis for Processing</h2>
-        <p>The data controller for the processing described here is <strong>JarmSoft</strong>, an independent developer based in Spain (contact in section 11). Where the GDPR applies, we rely on:</p>
-        <ul>
-            <li><strong>Consent</strong> (Art. 6(1)(a) GDPR) for personalised ads (via Google UMP) and for the optional feedback message. You can withdraw consent at any time in <em>Privacy Preferences</em> without affecting prior processing.</li>
-            <li><strong>Performance of a contract</strong> (Art. 6(1)(b) GDPR) for the optional Pro purchase (handled by Google Play and RevenueCat so that it can be delivered and restored) and to provide the <strong>optional online multiplayer service</strong> requested by the user (rooms, matchmaking, online profile, friends list and invitations).</li>
-            <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR) for pseudonymous usage analytics (Firebase Analytics, without cards, names or free text), crash reports (Firebase Crashlytics), configuration values (Remote Config), non-personalised ad delivery (frequency capping and fraud prevention), and <strong>moderation and community safety through player reports</strong>. Our interest is to keep the app stable, safe, relevant to each region's rules and free to play.</li>
-        </ul>
-
-        <h2>5. How Long Data Is Kept</h2>
-        <ul>
-            <li><strong>On your device:</strong> until you uninstall the app or clear its storage.</li>
-            <li><strong>Online rooms and matchmaking queues:</strong> ephemeral; they are deleted automatically when the room closes or expires.</li>
-            <li><strong>Online profile, friends list and blocked players:</strong> your online profile, friend code, friends list, recent rivals and blocked-players list are kept until you delete them in the app under <strong>Settings &rarr; Privacy &rarr; Delete my online data</strong>.</li>
-            <li><strong>Player moderation reports:</strong> kept for up to <strong>12 months</strong> (or only for as long as strictly necessary to handle safety incidents).</li>
-            <li><strong>Firebase Analytics:</strong> event data is kept for <strong>14 months</strong> and then deleted automatically.</li>
-            <li><strong>Firebase Crashlytics:</strong> crash reports are kept for <strong>90 days</strong>.</li>
-            <li><strong>Feedback messages:</strong> kept for up to <strong>24 months</strong> and then deleted (or earlier if you ask).</li>
-            <li><strong>Purchases (Google Play, RevenueCat) and ads (AdMob):</strong> kept by those providers for as long as their own policies and legal obligations (for example tax records) require.</li>
-        </ul>
-
-        <h2>6. International Transfers</h2>
-        <p>If you use the optional online multiplayer mode, room states, matchmaking queues and online profiles are processed in Firebase Realtime Database in <strong>Singapore (<code>asia-southeast1</code>)</strong>, outside the European Economic Area, under the European Commission's <strong>Standard Contractual Clauses (SCC)</strong> incorporated into Google / Firebase's data processing terms. Google (AdMob, Firebase, Google Play) and RevenueCat also process data on servers outside the EEA (including the United States) under the <strong>EU-US Data Privacy Framework</strong> where certified, or otherwise under the European Commission's <strong>Standard Contractual Clauses (SCC)</strong>. Feedback messages and player moderation reports are stored in Cloud Firestore in the European multi-region (<code>eur3</code>).</p>
-
-        <h2>7. User Rights and Privacy Controls</h2>
-
-        <div class="highlight-box">
-            <p><strong>Managing consent:</strong> you can review, change or withdraw your advertising and measurement consent at any time in the app under <strong>Settings &rarr; Privacy Preferences</strong> (also available in the Pro screen; shown where consent applies).</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Android Advertising ID (AAID):</strong> you can reset or delete it in your device settings:</p>
-            <ul>
-                <li><strong>Android 12 and later:</strong> <em>Settings &rarr; Google &rarr; All services &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>), then <strong>"Delete advertising ID"</strong> or <strong>"Reset advertising ID"</strong>.</li>
-                <li><strong>Older versions:</strong> <em>Settings &rarr; Google &rarr; Ads</em>, then <strong>"Opt out of Ads Personalization"</strong>.</li>
-            </ul>
-        </div>
-
-        <p><strong>GDPR / CCPA rights:</strong> if you live in the EEA, the UK, California or another place with data protection laws, you have the right of <strong>access</strong>, <strong>rectification</strong>, <strong>erasure</strong>, <strong>restriction</strong> and <strong>portability</strong> of your data, the right to <strong>object</strong> to processing based on legitimate interest or to personalised advertising, and the right to <strong>withdraw consent</strong> at any time. You can delete your online multiplayer data directly in <strong>Settings &rarr; Privacy &rarr; Delete my online data</strong>. Because we run no servers of our own beyond the Firebase services in section 3, most data sits with those providers; we will help you reach them. Our identifiers are pseudonymous, so to find your data we may ask you for details such as the dates of use or the text of the message you sent. Contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>. We do not sell your personal information.</p>
-        <p><strong>Complaints:</strong> you may complain to the Spanish data protection authority, the <strong>Agencia Española de Protección de Datos (AEPD)</strong>, <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>, or to the authority of your country of residence.</p>
-
-        <h2>8. Children's Privacy</h2>
-        <p>Big Two is a general-audience game for people aged <strong>13 and over</strong> and is <strong>not directed at children under 13</strong> (or under 16 in the EEA where local law requires it). We do not knowingly collect personal information from them. If you believe a child has provided us with personal information, contact us and we will help delete it.</p>
-
-        <h2>9. Security of Your Data</h2>
-        <p>In solo play and local Wi-Fi group mode, your cards never leave your phone (in group mode, only your name, avatar, game moves, quick reactions and whether the host has Pro travel directly between the phones at your local table; see section 3.E), and local game data stays in your device's private app storage protected by the Android sandbox. In the <strong>optional online multiplayer mode</strong>, match states and preset quick messages transit encrypted over HTTPS / TLS through <strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapore)</strong>, and player moderation reports are stored in <strong>Cloud Firestore (<code>eur3</code>)</strong>. All communication with Google, Firebase and RevenueCat services uses HTTPS / TLS encryption.</p>
-
-        <h2>10. Changes to This Privacy Policy</h2>
-        <p>We may update this policy from time to time. Changes will be posted on this page with a new "Last Updated" date. The current version is always available at <a href="https://jarmsoft.github.io/privacy-bigtwo.html">https://jarmsoft.github.io/privacy-bigtwo.html</a>.</p>
-
-        <div class="card">
-            <h2>11. Contact Information</h2>
-            <div class="contact-box">
-                <p><strong>Developer:</strong> JarmSoft</p>
-                <p><strong>Application:</strong> Big Two</p>
-                <p><strong>Email:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ======================================================== -->
-    <!-- SPANISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="espanol" class="lang-section" lang="es">
-        <div class="card">
-            <h2>Política de Privacidad (Español)</h2>
-            <p>Bienvenido a <strong>Big Two</strong>, un juego de cartas para Android con las reglas de Big Two (Dai Di), Pusoy Dos y Capsa Banting — que se juega sin conexión contra el ordenador, en un modo grupo local por Wi-Fi para amigos en la misma mesa o en un modo multijugador online opcional — desarrollado y publicado por <strong>JarmSoft</strong> («nosotros»). Esta Política de Privacidad explica cómo se tratan los datos al usar la aplicación.</p>
-            <p>Al usar la aplicación aceptas lo descrito aquí. Seguimos las políticas de <strong>Google Play</strong>, el Reglamento General de Protección de Datos de la Unión Europea (<strong>RGPD</strong>), el RGPD del Reino Unido y la ley de California (<strong>CCPA</strong>).</p>
-        </div>
-
-        <h2>1. Resumen</h2>
-        <ul>
-            <li><strong>Sin cuentas ni servidores propios:</strong> la aplicación no te pide registrarte ni iniciar sesión, y no gestionamos servidores propios. En el juego en solitario o en Wi-Fi local, tus cartas no salen del teléfono (en modo grupo solo viajan entre los móviles de tu mesa). Los únicos datos que salen de tu dispositivo los tratan los servicios de terceros del apartado 3 o, si eliges usar el <strong>modo online opcional</strong>, los estados de partida y mensajes rápidos predefinidos transitan cifrados (TLS) a través de <strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapur)</strong> y los reportes de jugadores se guardan en <strong>Cloud Firestore (<code>eur3</code>)</strong> (ver apartado 3.G).</li>
-            <li><strong>Juego limpio:</strong> el reparto es aleatorio. En solitario, los jugadores controlados por el móvil funcionan en tu dispositivo y nunca ven tus cartas, y en el modo grupo local por Wi-Fi las jugadas viajan solo entre los móviles de tu mesa (ver apartado 3.E).</li>
-            <li><strong>Sin dinero real:</strong> el juego es solo de entretenimiento. No hay apuestas, dinero real ni premios.</li>
-            <li><strong>Sin contactos, micrófono ni estado del teléfono:</strong> la aplicación nunca pide estos permisos. Solo el modo grupo opcional pide la cámara (para leer el código QR de una mesa) y, en Android 8&ndash;12, el acceso a la ubicación que Android exige para crear la red Wi-Fi local; la ubicación nunca se lee ni se guarda (ver apartado 3.E).</li>
-        </ul>
-
-        <h2>2. Datos Almacenados Localmente</h2>
-        <p>La aplicación usa el almacenamiento local de tu dispositivo (<code>shared_preferences</code>) para guardar:</p>
-        <ul>
-            <li><strong>La partida en curso</strong>, para que puedas retomarla con «Continuar».</li>
-            <li><strong>Estadísticas y progreso:</strong> partidas jugadas, victorias, rachas, insignias, tu división y puntos de la Liga del Club, y tu progreso y racha del Desafío Diario.</li>
-            <li><strong>Ajustes:</strong> idioma, variante y opciones de reglas, nivel de los bots, velocidad, sonido, música, vibración, accesibilidad, diseños de mesa y de dorso, y si completaste el tutorial.</li>
-            <li><strong>Decisiones sobre avisos:</strong> por ejemplo, si ya respondiste a la pregunta «¿Te gusta Big Two?».</li>
-            <li><strong>Un mensaje de opinión que aún no se ha podido enviar</strong> (apartado 3.D), hasta que se envía.</li>
-        </ul>
-        <p><em>Estos datos se quedan en tu dispositivo (salvo, en el modo grupo local, el nombre, el avatar, las jugadas, las reacciones rápidas y si el anfitrión tiene Pro, que se comparten directamente con los móviles de la misma mesa, ver apartado 3.E, y en el modo online opcional, tu perfil online, el estado de la partida y los mensajes rápidos que transitan por Firebase, ver apartado 3.G). Si desinstalas la aplicación o borras sus datos, desaparecen los datos locales.</em></p>
-
-        <h3>Detección de la región en tu móvil</h3>
-        <p>En el primer arranque, la aplicación lee en el propio dispositivo el país de tu tarjeta SIM, el país de la red móvil, la zona horaria y tu idioma, solo para elegir qué variante (Big Two / Dai Di, Pusoy Dos o Capsa Banting) se ofrece por defecto. No usa permiso de ubicación ni GPS. <strong>Esta información se trata solo en tu móvil y no se envía ni a nosotros ni a nadie</strong>, y puedes cambiar la variante cuando quieras.</p>
-
-        <h2>3. Servicios de Terceros</h2>
-        <p>Para ofrecer el juego gratis, mantenerlo estable y gestionar la compra opcional para quitar anuncios, la aplicación usa estos servicios.</p>
-
-        <h3>A. Google AdMob y Google UMP (publicidad y consentimiento)</h3>
-        <ul>
-            <li>Usamos <strong>Google AdMob</strong> para mostrar anuncios. AdMob puede recoger el ID de publicidad de Android (AAID) de tu dispositivo, la dirección IP, el modelo del dispositivo, la versión del sistema y el tipo de conexión, para servir anuncios, limitar su frecuencia, evitar fraudes y, con tu consentimiento, personalizarlos.</li>
-            <li>Los anuncios a pantalla completa aparecen solo entre partidas, nunca en el tutorial, nunca en tu 1.ª partida de bienvenida y nunca en mitad de una mano. Los banners pequeños aparecen en los menús y en una franja fija superior en la mesa (nunca en el tutorial ni sobre cartas o botones). Los vídeos con premio son opcionales y solo empiezan si tú decides verlos. Quien compra Pro no ve anuncios.</li>
-            <li><strong>Google User Messaging Platform (UMP):</strong> donde la ley lo exige (por ejemplo el EEE y el Reino Unido), UMP pide tu consentimiento antes de solicitar anuncios personalizados. Si lo rechazas, la aplicación muestra anuncios no personalizados.</li>
-            <li>Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">cómo usa Google la información de sitios y apps</a>.</li>
-        </ul>
-
-        <h3>B. Compras dentro de la app (Google Play Billing y RevenueCat) y valoraciones</h3>
-        <ul>
-            <li>La aplicación ofrece una compra única opcional (<strong>Sin Anuncios · Pro</strong>) que quita los anuncios y desbloquea cosméticos. Los pagos los procesa <strong>Google Play</strong> (Google Play Billing); nosotros nunca vemos ni guardamos tus datos de pago.</li>
-            <li><strong>RevenueCat</strong> gestiona la compra para poder comprobarla y restaurarla tras reinstalar o en un móvil nuevo. Recibe un identificador anónimo de usuario de la app y el recibo de la compra. Consulta la <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">política de privacidad de RevenueCat</a>.</li>
-            <li><strong>Google Play In-App Review:</strong> tras unas cuantas partidas la aplicación puede preguntarte si te gusta el juego y, si dices que sí, mostrar el cuadro de valoración propio de Google Play. La valoración la gestiona por completo Google Play; nosotros no recibimos tu identidad.</li>
-            <li><strong>Google Play</strong> también gestiona la instalación y las actualizaciones según su propia <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad</a>. La aplicación puede comparar su versión con una versión mínima y otra última publicadas mediante Remote Config y, si hace falta actualizar, abrir su página de Google Play.</li>
-        </ul>
-
-        <h3>C. Firebase (Google): Analytics, Crashlytics y Remote Config</h3>
-        <ul>
-            <li><strong>Firebase Analytics:</strong> medición seudónima de uso activa desde el arranque (por ejemplo, una partida terminada, el tutorial abierto, una regla o ajuste cambiado, un anuncio o la pantalla Pro mostrados) y etiquetas técnicas como la variante, el nivel de los bots, el idioma de la interfaz y si tienes Pro, para entender qué funciones se usan y reducir fricciones. Los eventos se asocian a un identificador seudónimo de la instalación de la app (ID de instancia de Firebase), nunca a tu nombre ni a tu correo. Los eventos llevan solo etiquetas cerradas y tramos; nunca registramos las cartas que juegas ni que tienes, nombres ni ningún texto que escribas.</li>
-            <li><strong>Firebase Crashlytics:</strong> informes de fallos y errores con la traza técnica del error, el modelo del dispositivo, la versión de Android, la versión de la app y un identificador de instalación (no tu nombre), para corregir problemas técnicos.</li>
-            <li><strong>Firebase Remote Config:</strong> descarga valores de configuración (por ejemplo, la frecuencia de los anuncios o la versión mínima de la app). El servicio recibe un identificador de instalación y datos básicos del dispositivo para entregarlos; no se envían datos de juego.</li>
-            <li>Consulta <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidad y seguridad en Firebase</a>.</li>
-        </ul>
-
-        <h3>D. Opiniones opcionales (Cloud Firestore y Firebase Authentication anónima)</h3>
-        <ul>
-            <li>Si respondes «No mucho» a «¿Te gusta Big Two?», la aplicación te deja escribir un mensaje para contarnos cómo mejorar. <strong>Enviarlo es siempre decisión tuya.</strong> El formulario no pide correo electrónico ni nombre, así que no podemos responderte salvo que nos escribas tú.</li>
-            <li>El mensaje que escribes, su categoría, la versión y compilación de la app y el nombre y versión del sistema operativo se guardan en <strong>Google Cloud Firestore</strong>, junto con un identificador anónimo creado por una sesión de <strong>Firebase Authentication anónima</strong> (sin cuenta ni contraseña). Si no hay conexión, el mensaje se guarda en tu dispositivo y se envía la próxima vez que se abra la app. Nadie puede leer los mensajes desde dentro de la aplicación.</li>
-            <li>Se usan solo para mejorar el juego. No se venden, no se ceden a terceros ni se usan para publicidad.</li>
-            <li>Puedes pedirnos que borremos lo que enviaste escribiendo a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-        </ul>
-
-        <h3>E. Jugar con amigos (modo grupo opcional)</h3>
-        <p>Big Two permite jugar en la misma mesa con amigos que están cerca, cada uno en su móvil. Este modo es opcional y está disponible en Android. Esto es lo que usa:</p>
-        <ul>
-            <li><strong>Cámara:</strong> solo se usa para leer el código QR de la mesa y entrar en ella. Las imágenes no se guardan ni se envían a ningún sitio.</li>
-            <li><strong>Red Wi-Fi local:</strong> el móvil del anfitrión crea una red Wi-Fi local que no necesita internet. También se puede usar una Wi-Fi que todos compartan.</li>
-            <li><strong>Qué viaja entre los móviles de la mesa:</strong> solo el nombre y el avatar que cada jugador ha elegido, las jugadas de la partida, las reacciones rápidas (iconos dibujados, sin texto libre) y si el anfitrión tiene Pro (para que los demás móviles muestren una mesa sin anuncios). Nada pasa por servidores de JarmSoft.</li>
-            <li><strong>Ubicación (solo en Android 8&ndash;12):</strong> se pide este permiso únicamente en esas versiones, porque Android lo exige para crear esa red local; en Android 8&ndash;9 también se puede pedir para unirse a una mesa. La ubicación nunca se lee ni se guarda.</li>
-            <li><strong>«Dispositivos Wi-Fi cercanos» (Android 13 o superior):</strong> en estas versiones Android usa este permiso para conectar los móviles de la mesa.</li>
-            <li><strong>Notificación:</strong> mientras abres una mesa como anfitrión, aparece una notificación de «mesa abierta».</li>
-            <li><strong>Invitación por enlace:</strong> al entrar con un enlace se usa el <em>referrer</em> de instalación de Google Play, que la app lee una sola vez tras instalarse para buscar una invitación a una mesa, solo para unirse a esa mesa.</li>
-        </ul>
-        <p>Si tienes dudas, escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h3>F. Servicios de Juegos de Google Play (opcional, Android)</h3>
-        <ul>
-            <li>En Android puedes conectar de forma opcional tu cuenta de <strong>Google Play Games</strong> para sincronizar tu progreso de juego (estadísticas, insignias, racha diaria y Liga del Club) mediante <strong>Juegos guardados</strong>, desbloquear logros y enviar puntuaciones a los marcadores.</li>
-            <li>Conectarse es totalmente voluntario y el juego funciona sin conexión aunque no lo hagas. JarmSoft no tiene servidores propios de cuentas ni almacena los datos de tu cuenta de Google; esos datos los gestiona Google conforme a la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.</li>
-        </ul>
-
-        <h3>G. Juego Online (opcional)</h3>
-        <p>Big Two ofrece un modo multijugador online opcional (salas privadas con código de 6 caracteres, partida rápida y lista de amigos). Si solo juegas sin conexión o en Wi-Fi local, ninguno de estos servicios online se activa.</p>
-        <ul>
-            <li><strong>Firebase Authentication anónima:</strong> al usar una función online, Firebase crea una sesión con identificador anónimo (sin correo electrónico, sin contraseña y sin registro).</li>
-            <li><strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapur):</strong> se utiliza para transmitir las jugadas y el estado de las mesas online activas, la cola de partida rápida, el nombre y avatar que hayas elegido, tu división de Liga, tu código de amigo, tu lista de amigos, las invitaciones directas a salas y tu lista de jugadores bloqueados. Las salas y colas de emparejamiento son efímeras y se borran al cerrarse o expirar.</li>
-            <li><strong>Sin chat libre:</strong> en las mesas online solo hay iconos de reacción y 6 frases rápidas predefinidas. Puedes silenciar las reacciones de cualquier jugador o bloquearlo en cualquier momento.</li>
-            <li><strong>Reportes de jugadores (Cloud Firestore, <code>eur3</code>):</strong> si reportas a un jugador por nombre ofensivo, comportamiento molesto o trampas, se guarda en Cloud Firestore (multirregión europea <code>eur3</code>) un reporte mínimo (ID anónimo del emisor, ID y nombre del jugador reportado, motivo elegido, código de sala opcional y versión de la app) únicamente para moderación, con límite de frecuencia.</li>
-            <li><strong>Borrado de datos online:</strong> puedes eliminar tu perfil online, código de amigo, lista de amigos, bloqueados, rivales recientes y sesión anónima en cualquier momento dentro de la app en <strong>Ajustes &rarr; Privacidad &rarr; Borrar mis datos online</strong>.</li>
-        </ul>
-
-        <h2>4. Base Jurídica del Tratamiento</h2>
-        <p>El responsable del tratamiento descrito aquí es <strong>JarmSoft</strong>, desarrollador independiente con sede en España (contacto en el apartado 11). Donde se aplica el RGPD, nos basamos en:</p>
-        <ul>
-            <li><strong>Consentimiento</strong> (art. 6.1.a RGPD) para los anuncios personalizados (mediante Google UMP) y para el mensaje de opinión opcional. Puedes retirarlo en cualquier momento en <em>Opciones de privacidad</em> sin que afecte a lo tratado antes.</li>
-            <li><strong>Ejecución de un contrato</strong> (art. 6.1.b RGPD) para la compra opcional de Pro (gestionada por Google Play y RevenueCat para poder entregarla y restaurarla) y para prestar el <strong>servicio multijugador online opcional</strong> solicitado por el usuario (salas, emparejamiento, perfil online, lista de amigos e invitaciones).</li>
-            <li><strong>Interés legítimo</strong> (art. 6.1.f RGPD) para la medición seudónima de uso (Firebase Analytics, sin cartas, nombres ni texto libre), los informes de fallos (Firebase Crashlytics), los valores de configuración (Remote Config), la entrega de anuncios no personalizados (limitación de frecuencia y prevención del fraude) y la <strong>moderación y seguridad de la comunidad mediante reportes de jugadores</strong>. Nuestro interés es mantener la aplicación estable, segura, adaptada a las reglas de cada región y gratuita.</li>
-        </ul>
-
-        <h2>5. Plazos de Conservación</h2>
-        <ul>
-            <li><strong>En tu dispositivo:</strong> hasta que desinstales la aplicación o borres sus datos.</li>
-            <li><strong>Salas online y colas de emparejamiento:</strong> son efímeras y se borran automáticamente al cerrarse o expirar.</li>
-            <li><strong>Perfil online, lista de amigos y bloqueos:</strong> tu perfil online, código de amigo, lista de amigos, rivales recientes y lista de bloqueados se conservan hasta que los borres desde la app en <strong>Ajustes &rarr; Privacidad &rarr; Borrar mis datos online</strong>.</li>
-            <li><strong>Reportes de moderación:</strong> se conservan hasta <strong>12 meses</strong> (o el tiempo estrictamente necesario para gestionar incidencias de seguridad).</li>
-            <li><strong>Firebase Analytics:</strong> los datos de eventos se conservan <strong>14 meses</strong> y después se eliminan automáticamente.</li>
-            <li><strong>Firebase Crashlytics:</strong> los informes de fallos se conservan <strong>90 días</strong>.</li>
-            <li><strong>Mensajes de opinión:</strong> se conservan hasta <strong>24 meses</strong> y después se eliminan (o antes, si lo pides).</li>
-            <li><strong>Compras (Google Play, RevenueCat) y anuncios (AdMob):</strong> los conservan esos proveedores el tiempo que exijan sus propias políticas y las obligaciones legales (por ejemplo, las fiscales).</li>
-        </ul>
-
-        <h2>6. Transferencias Internacionales</h2>
-        <p>Si utilizas el modo multijugador online opcional, los estados de sala, colas de emparejamiento y perfiles online se tratan en Firebase Realtime Database en <strong>Singapur (<code>asia-southeast1</code>)</strong>, fuera del Espacio Económico Europeo, al amparo de las <strong>cláusulas contractuales tipo (SCC)</strong> de la Comisión Europea incorporadas en las condiciones de tratamiento de datos de Google / Firebase. Google (AdMob, Firebase, Google Play) y RevenueCat también tratan datos en servidores fuera del EEE (incluidos Estados Unidos) al amparo del <strong>Marco de Privacidad de Datos UE-EE. UU.</strong> cuando el proveedor está certificado y, en caso contrario, de las <strong>cláusulas contractuales tipo (SCC)</strong> de la Comisión Europea. Los mensajes de opinión y los reportes de jugadores se guardan en Cloud Firestore en la multirregión europea (<code>eur3</code>).</p>
-
-        <h2>7. Derechos del Usuario y Controles de Privacidad</h2>
-
-        <div class="highlight-box">
-            <p><strong>Gestión del consentimiento:</strong> puedes revisar, cambiar o retirar tu consentimiento de publicidad y de medición en cualquier momento dentro de la aplicación, en <strong>Ajustes &rarr; Opciones de privacidad</strong> (también en la pantalla Pro; aparece donde el consentimiento es aplicable).</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>ID de publicidad de Android (AAID):</strong> puedes restablecerlo o eliminarlo en los ajustes del dispositivo:</p>
-            <ul>
-                <li><strong>Android 12 o posterior:</strong> <em>Ajustes &rarr; Google &rarr; Todos los servicios &rarr; Anuncios</em> (o <em>Ajustes &rarr; Privacidad &rarr; Anuncios</em>) y <strong>«Eliminar ID de publicidad»</strong> o <strong>«Restablecer ID de publicidad»</strong>.</li>
-                <li><strong>Versiones anteriores:</strong> <em>Ajustes &rarr; Google &rarr; Anuncios</em> y <strong>«Inhabilitar la personalización de anuncios»</strong>.</li>
-            </ul>
-        </div>
-
-        <p><strong>Derechos RGPD / CCPA:</strong> si resides en el EEE, el Reino Unido, California u otro lugar con leyes de protección de datos, tienes derecho de <strong>acceso</strong>, <strong>rectificación</strong>, <strong>eliminación</strong>, <strong>limitación</strong> y <strong>portabilidad</strong> de tus datos, derecho de <strong>oposición</strong> al tratamiento basado en el interés legítimo o a la publicidad personalizada, y derecho a <strong>retirar el consentimiento</strong> en cualquier momento. Puedes borrar tus datos del modo online directamente desde <strong>Ajustes &rarr; Privacidad &rarr; Borrar mis datos online</strong>. Como no tenemos servidores propios más allá de los servicios de Firebase del apartado 3, casi todos los datos están en esos proveedores; te ayudaremos a contactar con ellos. Nuestros identificadores son seudónimos, así que para localizar tus datos podemos pedirte detalles como las fechas de uso o el texto del mensaje que enviaste. Escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>. No vendemos tu información personal.</p>
-        <p><strong>Reclamaciones:</strong> puedes reclamar ante la autoridad española de protección de datos, la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>, o ante la autoridad de tu país de residencia.</p>
-
-        <h2>8. Privacidad de Menores</h2>
-        <p>Big Two es un juego para todos los públicos a partir de <strong>13 años</strong> y <strong>no está dirigido a menores de 13 años</strong> (ni de 16 en el EEE donde la ley local lo exija). No recogemos conscientemente información personal de menores. Si crees que un menor nos ha facilitado datos personales, contacta con nosotros y te ayudaremos a eliminarlos.</p>
-
-        <h2>9. Seguridad de los Datos</h2>
-        <p>En el juego en solitario o en Wi-Fi local, tus cartas no salen del teléfono (en modo grupo solo el nombre, el avatar, las jugadas, las reacciones rápidas y si el anfitrión tiene Pro viajan directamente entre los móviles de tu mesa; ver apartado 3.E), y los datos locales permanecen en el almacenamiento privado de la aplicación protegido por el aislamiento (sandbox) de Android. En el <strong>modo online opcional</strong>, los estados de partida y los mensajes rápidos predefinidos transitan cifrados mediante HTTPS / TLS a través de <strong>Firebase Realtime Database (<code>asia-southeast1</code>, Singapur)</strong>, y los reportes de jugadores se guardan en <strong>Cloud Firestore (<code>eur3</code>)</strong>. Toda comunicación con los servicios de Google, Firebase y RevenueCat usa cifrado HTTPS / TLS.</p>
-
-        <h2>10. Cambios en esta Política</h2>
-        <p>Podemos actualizar esta política de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de «Última actualización». La versión vigente está siempre en <a href="https://jarmsoft.github.io/privacy-bigtwo.html">https://jarmsoft.github.io/privacy-bigtwo.html</a>.</p>
-
-        <div class="card">
-            <h2>11. Contacto</h2>
-            <div class="contact-box">
-                <p><strong>Desarrollador:</strong> JarmSoft</p>
-                <p><strong>Juego:</strong> Big Two</p>
-                <p><strong>Correo electrónico:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <div class="footer">
-        <p>&copy; 2026 JarmSoft</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
-</div>
+  </header>
 
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Big Two</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">Big Two</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-bigtwo.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Optional Multiplayer Sessions</a></li>
+              <li><a href="#sec-en-4">4. Advertising and Consent (Google AdMob)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. Optional User Feedback</a></li>
+              <li><a href="#sec-en-7">7. Google Play Games Services (Optional)</a></li>
+              <li><a href="#sec-en-8">8. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-9">9. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-10">10. Children’s Privacy</a></li>
+              <li><a href="#sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-12">12. Changes to This Policy</a></li>
+              <li><a href="#sec-en-13">13. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — Big Two | JarmSoft" data-description="Privacy Policy for Big Two by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to Big Two, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+            <p>By using Big Two, you agree to the practices described in this policy.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>Big Two does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.</p>
+            <p>JarmSoft does not operate user-profile servers and does not upload your local records to our own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Optional Multiplayer Sessions</h2>
+            <p>Big Two can be played offline. If you choose to join or host an optional multiplayer session with other players, only the minimal technical session data and display name you choose are exchanged while the match is active. Active match state is not retained after the game ends; where optional social or leaderboard features are enabled, only minimal pseudonymous identifiers needed to operate them are stored.</p>
+            <p>Optional local multiplayer may request camera permission solely to scan table QR codes and system local-network permissions to discover nearby devices. Neither camera images nor location data are stored or transmitted.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob)</h2>
+            <p>Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.</li>
+              <li>You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</h2>
+            <p>We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Optional User Feedback</h2>
+            <p>If you voluntarily send a comment, suggestion, or issue report from inside the application, only the message you submit and basic technical context needed to investigate it are processed.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Google Play Games Services (Optional)</h2>
+            <p>If you choose to sign in to Google Play Games Services, Google manages your player profile, achievements, or leaderboards according to Google’s Privacy Policy. Signing in is optional.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. In-App Purchases and Subscriptions</h2>
+            <p>Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.</p>
+            <p>JarmSoft never receives, accesses, or stores your payment card details or billing credentials.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Data Security, Retention, and Deletion</h2>
+            <p>Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.</p>
+            <p>Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Children’s Privacy</h2>
+            <p>Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.</p>
+            <p>Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+            <p>JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email.</p>
+          </section>
+          <section aria-labelledby="sec-en-12">
+            <h2 id="sec-en-12">12. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-13">
+            <h2 id="sec-en-13">13. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — Big Two | JarmSoft" data-description="Política de privacidad de Big Two, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a Big Two, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.</p>
+            <p>Al utilizar Big Two, aceptas las prácticas descritas en esta política.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>Big Two no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.</p>
+            <p>JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Partidas multijugador opcionales</h2>
+            <p>Big Two se puede utilizar sin conexión. Si decides crear o unirte a una partida multijugador opcional, únicamente se intercambian los datos técnicos mínimos de sesión y el alias que elijas mientras dura la partida. El estado de la partida no se conserva al finalizar; si la app ofrece funciones sociales o clasificaciones opcionales, solo se guardan los identificadores técnicos seudónimos mínimos necesarios para su funcionamiento.</p>
+            <p>El modo multijugador local opcional puede solicitar permiso de cámara únicamente para escanear códigos QR de mesa y permisos de red local del sistema para detectar dispositivos cercanos. No se almacenan ni transmiten imágenes ni datos de ubicación.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y consentimiento (Google AdMob)</h2>
+            <p>Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.</li>
+              <li>Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica anónima (Firebase)</h2>
+            <p>Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Comentarios voluntarios del usuario</h2>
+            <p>Si decides enviar voluntariamente un comentario, sugerencia o aviso de incidencia desde la aplicación, únicamente se trata el mensaje que envías junto con el contexto técnico básico necesario para atenderlo.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Google Play Games Services (opcional)</h2>
+            <p>Si decides iniciar sesión con Google Play Games Services, Google gestiona tu perfil de jugador, logros o clasificaciones conforme a la Política de privacidad de Google. Este inicio de sesión es opcional.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Compras integradas y suscripciones</h2>
+            <p>Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.</p>
+            <p>JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Seguridad, conservación y borrado de datos</h2>
+            <p>Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.</p>
+            <p>Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Privacidad de menores</h2>
+            <p>Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Tus derechos de privacidad (RGPD y CCPA)</h2>
+            <p>Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.</p>
+            <p>Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.</p>
+            <p>JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-12">
+            <h2 id="sec-es-12">12. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada.</p>
+          </section>
+          <section aria-labelledby="sec-es-13">
+            <h2 id="sec-es-13">13. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — Big Two | JarmSoft" data-description="Política de privacidade de Big Two, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se à aplicação Big Two, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.</p>
+            <p>Ao utilizar Big Two, concorda com as práticas descritas nesta política.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Informação guardada no seu dispositivo</h2>
+            <p>Big Two não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.</p>
+            <p>A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Sessões multijogador opcionais</h2>
+            <p>Big Two pode ser utilizado sem ligação à internet. Se optar por criar ou participar numa sessão multijogador opcional, apenas são trocados os dados técnicos mínimos da sessão e o nome de exibição escolhido enquanto a partida decorre. O estado da partida não é mantido após o término; quando existam funcionalidades sociais ou classificações opcionais, apenas são guardados os identificadores técnicos pseudónimos mínimos necessários.</p>
+            <p>O modo multijogador local opcional pode solicitar permissão de câmara apenas para ler códigos QR de mesa e permissões de rede local do sistema para detetar dispositivos próximos. Não são guardadas nem transmitidas imagens nem dados de localização.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e consentimento (Google AdMob)</h2>
+            <p>As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios.</p>
+            <ul>
+              <li>No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.</li>
+              <li>Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade da Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Definições de anúncios da Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e analítica anónima (Firebase)</h2>
+            <p>Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidade e segurança do Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Comentários voluntários do utilizador</h2>
+            <p>Se enviar voluntariamente um comentário, sugestão ou relatório de problema a partir da aplicação, apenas são tratados a mensagem enviada e o contexto técnico básico necessário para análise.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Google Play Games Services (opcional)</h2>
+            <p>Se optar por iniciar sessão no Google Play Games Services, a Google gere o seu perfil de jogador, conquistas ou classificações de acordo com a Política de privacidade da Google. O início de sessão é opcional.</p>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Compras na aplicação e subscrições</h2>
+            <p>As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.</p>
+            <p>A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidade da RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Segurança, retenção e eliminação de dados</h2>
+            <p>As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.</p>
+            <p>Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção.</p>
+          </section>
+          <section aria-labelledby="sec-pt-10">
+            <h2 id="sec-pt-10">10. Privacidade de menores</h2>
+            <p>As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato.</p>
+          </section>
+          <section aria-labelledby="sec-pt-11">
+            <h2 id="sec-pt-11">11. Os seus direitos de privacidade (RGPD e CCPA)</h2>
+            <p>Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.</p>
+            <p>Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.</p>
+            <p>A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-pt-12">
+            <h2 id="sec-pt-12">12. Alterações a esta política</h2>
+            <p>Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista.</p>
+          </section>
+          <section aria-labelledby="sec-pt-13">
+            <h2 id="sec-pt-13">13. Contacto</h2>
+            <p>Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — Big Two | JarmSoft" data-description="Politique de confidentialité de Big Two, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>La présente Politique de confidentialité s’applique à Big Two, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.</p>
+            <p>En utilisant Big Two, vous acceptez les pratiques décrites dans cette politique.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Informations stockées sur votre appareil</h2>
+            <p>Big Two ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.</p>
+            <p>JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Sessions multijoueurs optionnelles</h2>
+            <p>Big Two fonctionne hors ligne. Si vous choisissez de créer ou rejoindre une session multijoueur optionnelle, seules les données techniques minimales de session et le pseudonyme choisi sont échangés pendant la partie. L’état de la partie n’est pas conservé après la fin ; lorsque des fonctionnalités sociales ou classements optionnels sont utilisés, seuls les identifiants techniques pseudonymisés strictement nécessaires sont conservés.</p>
+            <p>Le mode multijoueur local optionnel peut demander l’accès à l’appareil photo uniquement pour scanner des codes QR de table ainsi que les autorisations réseau local du système. Aucune image ni donnée de localisation n’est enregistrée ni transmise.</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Publicité et consentement (Google AdMob)</h2>
+            <p>Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces.</p>
+            <ul>
+              <li>Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.</li>
+              <li>Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Diagnostics et statistiques anonymes (Firebase)</h2>
+            <p>Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Confidentialité et sécurité Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Retours volontaires de l’utilisateur</h2>
+            <p>Si vous envoyez volontairement un commentaire, une suggestion ou un signalement depuis l’application, seuls votre message et le contexte technique minimal nécessaire à son traitement sont utilisés.</p>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Google Play Jeux (optionnel)</h2>
+            <p>Si vous choisissez de vous connecter à Google Play Jeux, Google gère votre profil joueur, vos succès ou classements conformément à sa Politique de confidentialité. Cette connexion reste facultative.</p>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Achats intégrés et abonnements</h2>
+            <p>Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.</p>
+            <p>JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Sécurité, conservation et suppression</h2>
+            <p>Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.</p>
+            <p>Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-10">
+            <h2 id="sec-fr-10">10. Protection des mineurs</h2>
+            <p>Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement.</p>
+          </section>
+          <section aria-labelledby="sec-fr-11">
+            <h2 id="sec-fr-11">11. Vos droits (RGPD et CCPA)</h2>
+            <p>Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.</p>
+            <p>Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.</p>
+            <p>JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-fr-12">
+            <h2 id="sec-fr-12">12. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page.</p>
+          </section>
+          <section aria-labelledby="sec-fr-13">
+            <h2 id="sec-fr-13">13. Contact</h2>
+            <p>Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-bigtwo.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>

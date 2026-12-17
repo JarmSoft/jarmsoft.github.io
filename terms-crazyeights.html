@@ -1,420 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - Crazy Eights</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg:          #071913;
-            --surface:     #0E261E;
-            --surface-hi:  #15382D;
-            --border:      #1C4B3D;
-            --border-hi:   #D4A24C;
-            --accent:      #D4A24C;
-            --accent-hi:   #F0C36D;
-            --coral:       #E2483D;
-            --text:        #F6F1E7;
-            --subtext:     rgba(246, 241, 231, 0.85);
-            --text-mute:   rgba(246, 241, 231, 0.55);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Use — Crazy Eights | JarmSoft</title>
+  <meta name="description" content="Terms of Use for Crazy Eights by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        html {
-            scroll-behavior: smooth;
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.65;
-            margin: 0;
-            padding: 0;
-            background-image: radial-gradient(circle at 50% 0%, #11362B 0%, #071913 75%);
-        }
-
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 40px 20px 80px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-            background-color: var(--surface);
-            padding: 48px 24px 36px;
-            border-radius: 24px;
-            border: 1px solid var(--border);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-        }
-
-        header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--coral), var(--accent), var(--coral));
-        }
-
-        .app-icon {
-            font-size: 3.2rem;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        h1 {
-            color: var(--accent-hi);
-            font-size: 2.3rem;
-            margin: 0 0 8px;
-            font-weight: 700;
-            font-family: 'Fraunces', Georgia, serif;
-            letter-spacing: 0.5px;
-        }
-
-        .app-subtitle {
-            color: var(--text-mute);
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            font-weight: 500;
-        }
-
-        .nav-lang {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 24px;
-        }
-
-        .nav-lang a {
-            display: inline-block;
-            background: var(--surface-hi);
-            color: var(--accent-hi);
-            border: 1px solid var(--border);
-            padding: 8px 16px;
-            border-radius: 999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        .nav-lang a:hover {
-            border-color: var(--accent);
-            background: var(--accent);
-            color: #071913;
-            transform: translateY(-1px);
-        }
-
-        h2 {
-            color: var(--accent);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 48px;
-            font-weight: 700;
-            font-size: 1.55rem;
-            font-family: 'Fraunces', Georgia, serif;
-        }
-
-        h3 {
-            color: var(--accent-hi);
-            margin-top: 26px;
-            font-weight: 600;
-            font-size: 1.2rem;
-        }
-
-        p, li {
-            color: var(--subtext);
-            font-size: 1.02rem;
-        }
-
-        a {
-            color: var(--accent-hi);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.85;
-            color: var(--text);
-        }
-
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 28px;
-            margin-top: 24px;
-            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
-        }
-
-        .card h2 {
-            margin-top: 0;
-        }
-
-        .last-updated {
-            font-size: 0.9rem;
-            color: var(--text-mute);
-            font-style: italic;
-            margin-top: 6px;
-        }
-
-        ul {
-            padding-left: 24px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--surface-hi);
-            border: 1px solid var(--border-hi);
-            color: var(--accent-hi);
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin-top: 8px;
-        }
-
-        .contact-box {
-            border-left: 4px solid var(--accent);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 16px 20px;
-            margin-top: 20px;
-        }
-
-        .contact-box p {
-            margin: 6px 0;
-        }
-
-        .highlight-box {
-            border-left: 4px solid var(--coral);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 14px 18px;
-            margin: 18px 0;
-        }
-
-        .lang-section {
-            padding-top: 20px;
-        }
-
-        .summary-box {
-            background-color: rgba(21, 56, 45, 0.65);
-            border: 1px dashed var(--border-hi);
-            border-radius: 16px;
-            padding: 24px;
-            margin-top: 30px;
-        }
-
-        strong {
-            color: var(--text);
-        }
-
-        code {
-            background: rgba(0, 0, 0, 0.35);
-            padding: 2px 6px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            color: var(--accent-hi);
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 60px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--text-mute);
-            font-size: 0.9rem;
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-<div class="container">
-    <header>
-        <span class="app-icon" aria-hidden="true">♠ ♥ ♦ ♣</span>
-        <h1>Crazy Eights</h1>
-        <p class="app-subtitle">Crazy Eights &bull; Mau-Mau &bull; Switch &bull; Chúpate 2 &bull; JarmSoft</p>
-        <span class="badge">Terms of Service / Términos de Servicio</span>
-        <p class="last-updated">Last Updated: 21 November 2026 / Última actualización: 21 de noviembre de 2026</p>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
 
-        <nav class="nav-lang">
-            <a href="#english">English</a>
-            <a href="#espanol">Español</a>
-        </nav>
-    </header>
-
-    <section id="english" class="lang-section" lang="en">
-        <div class="card">
-            <h2>Terms of Service (English)</h2>
-            <p>These Terms of Service ("Terms") apply to <strong>Crazy Eights</strong>, a card game for Android and iOS with the Crazy Eights, Mau-Mau, Switch and Chúpate 2 rule sets, developed and published by <strong>JarmSoft</strong> ("we", "us"). By downloading or using the app you agree to these Terms. If you do not agree, please do not use the app.</p>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h2>1. Entertainment only</h2>
-        <div class="card">
-            <p>Crazy Eights is a game for entertainment. There is <strong>no betting, no gambling, no real money and no real-world prizes</strong>. Points, league divisions, badges and cosmetic items have no monetary value, cannot be exchanged for money and cannot be transferred.</p>
-        </div>
-
-        <h2>2. Eligibility</h2>
-        <div class="card">
-            <p>The app is intended for a general audience aged 13 or older (16 or older in the European Economic Area). If you are below the age required in your country to accept these Terms, you may use the app only with the permission of a parent or legal guardian.</p>
-        </div>
-
-        <h2>3. Fair play</h2>
-        <div class="card">
-            <p>Cards are dealt at random and the computer players run on your device without seeing your cards. Results depend on chance and on your decisions; we do not guarantee any particular outcome, ranking or score.</p>
-        </div>
-
-        <h2>4. Optional purchase (Pro)</h2>
-        <div class="card">
-            <ul>
-                <li>The app offers an optional <strong>one-time purchase ("Pro")</strong> that removes ads and unlocks the cosmetic items described in the app. It is not a subscription and is not charged again.</li>
-                <li>Payments are processed by <strong>Google Play</strong> on Android and the <strong>Apple App Store</strong> on iOS, under their own terms. We never see your payment details.</li>
-                <li>You can restore the purchase on a new device or after reinstalling from the app settings, using the same store account.</li>
-                <li><strong>Refunds</strong> are handled by Google Play or Apple according to their policies; we cannot issue refunds directly. If a purchase is refunded, the Pro features are removed.</li>
-            </ul>
-        </div>
-
-        <h2>5. Advertising</h2>
-        <div class="card">
-            <p>The free version shows ads provided by third parties (Google AdMob). Full-screen ads appear only between hands or games; banners appear in menus and in a fixed strip at the top of the table. Optional rewarded videos give the in-game benefit shown before you watch them. We are not responsible for the content of third-party ads. How advertising data is handled is explained in the <a href="https://jarmsoft.github.io/privacy-crazyeights.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
-        </div>
-
-        <h2>6. Acceptable use</h2>
-        <div class="card">
-            <p>You agree not to: modify, decompile or reverse engineer the app except where the law allows it; tamper with or bypass the purchase, advertising or consent mechanisms; use the app for unlawful purposes; or interfere with its normal operation.</p>
-        </div>
-
-        <h2>7. Intellectual property</h2>
-        <div class="card">
-            <p>The app, its design, graphics, card art, texts and code belong to JarmSoft or are used under licence (third-party fonts and sounds are used under their own licences). The traditional names and rules of the card games are not owned by anyone. These Terms give you a personal, non-exclusive, non-transferable licence to use the app on devices you own or control.</p>
-        </div>
-
-        <h2>8. Third-party services</h2>
-        <div class="card">
-            <p>The app relies on services from third parties, each under its own terms: <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play</a>, <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple App Store</a>, <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Google (AdMob, Firebase)</a> and <a href="https://www.revenuecat.com/terms/" target="_blank" rel="noopener">RevenueCat</a>. We are not responsible for those services.</p>
-        </div>
-
-        <h2>9. Updates and availability</h2>
-        <div class="card">
-            <p>We may update the app, change or remove features, or stop offering it. Some features (for example ads, the purchase or configuration downloads) need an internet connection. Game progress is stored on your device; uninstalling the app or clearing its data deletes it, and we cannot recover it.</p>
-        </div>
-
-        <h2>10. Disclaimer and limitation of liability</h2>
-        <div class="card">
-            <p>The app is provided "as is" and "as available", without warranties of any kind, to the extent permitted by law. To the fullest extent permitted by law, JarmSoft is not liable for indirect, incidental or consequential damages, or for loss of data or progress, arising from the use of or inability to use the app. Nothing in these Terms limits rights you have under mandatory consumer protection law.</p>
-        </div>
-
-        <h2>11. Changes to these Terms</h2>
-        <div class="card">
-            <p>We may update these Terms from time to time. Changes are posted on this page with a new "Last Updated" date. Continuing to use the app after a change means you accept the updated Terms.</p>
-        </div>
-
-        <div class="card">
-            <h2>12. Contact</h2>
-            <p>Developer: <strong>JarmSoft</strong> &mdash; Application: <strong>Crazy Eights</strong>.</p>
-            <p>For questions about these Terms, use the contact details in our <a href="https://jarmsoft.github.io/privacy-crazyeights.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
-        </div>
-    </section>
-
-    <section id="espanol" class="lang-section" lang="es">
-        <div class="card">
-            <h2>Términos de Servicio (Español)</h2>
-            <p>Estos Términos de Servicio («Términos») se aplican a <strong>Crazy Eights</strong>, un juego de cartas para Android e iOS con las reglas de Crazy Eights, Mau-Mau, Switch y Chúpate 2, desarrollado y publicado por <strong>JarmSoft</strong> («nosotros»). Al descargar o usar la aplicación aceptas estos Términos. Si no estás de acuerdo, no uses la aplicación.</p>
-        </div>
-
-        <h2>1. Solo entretenimiento</h2>
-        <div class="card">
-            <p>Crazy Eights es un juego de entretenimiento. <strong>No hay apuestas, ni juego con dinero, ni dinero real, ni premios reales</strong>. Los puntos, las divisiones de la Liga, las insignias y los objetos cosméticos no tienen valor económico, no se pueden cambiar por dinero ni transferir.</p>
-        </div>
-
-        <h2>2. Requisitos de edad</h2>
-        <div class="card">
-            <p>La aplicación está pensada para todos los públicos a partir de 13 años (16 en el Espacio Económico Europeo). Si no tienes la edad exigida en tu país para aceptar estos Términos, solo puedes usar la aplicación con permiso de tu madre, padre o tutor legal.</p>
-        </div>
-
-        <h2>3. Juego limpio</h2>
-        <div class="card">
-            <p>El reparto es aleatorio y los jugadores controlados por el móvil funcionan en tu dispositivo sin ver tus cartas. Los resultados dependen del azar y de tus decisiones; no garantizamos ningún resultado, puesto ni puntuación concretos.</p>
-        </div>
-
-        <h2>4. Compra opcional (Pro)</h2>
-        <div class="card">
-            <ul>
-                <li>La aplicación ofrece una <strong>compra única opcional («Pro»)</strong> que quita los anuncios y desbloquea los objetos cosméticos indicados en la app. No es una suscripción y no se vuelve a cobrar.</li>
-                <li>Los pagos los procesa <strong>Google Play</strong> en Android y la <strong>App Store de Apple</strong> en iOS, con sus propias condiciones. Nunca vemos tus datos de pago.</li>
-                <li>Puedes restaurar la compra en otro dispositivo o tras reinstalar desde los ajustes de la app, con la misma cuenta de la tienda.</li>
-                <li>Los <strong>reembolsos</strong> los gestionan Google Play o Apple según sus políticas; nosotros no podemos hacerlos directamente. Si se reembolsa una compra, se retiran las ventajas Pro.</li>
-            </ul>
-        </div>
-
-        <h2>5. Publicidad</h2>
-        <div class="card">
-            <p>La versión gratuita muestra anuncios de terceros (Google AdMob). Los anuncios a pantalla completa aparecen solo entre manos o partidas; los banners aparecen en los menús y en una franja fija en la parte superior de la mesa. Los vídeos con premio son opcionales y dan la ventaja indicada antes de verlos. No somos responsables del contenido de los anuncios de terceros. Cómo se tratan los datos de publicidad se explica en la <a href="https://jarmsoft.github.io/privacy-crazyeights.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
-        </div>
-
-        <h2>6. Uso aceptable</h2>
-        <div class="card">
-            <p>Te comprometes a no modificar, descompilar ni aplicar ingeniería inversa a la aplicación salvo donde la ley lo permita; no manipular ni saltarte los mecanismos de compra, publicidad o consentimiento; no usarla con fines ilícitos; y no interferir en su funcionamiento normal.</p>
-        </div>
-
-        <h2>7. Propiedad intelectual</h2>
-        <div class="card">
-            <p>La aplicación, su diseño, gráficos, ilustraciones de las cartas, textos y código pertenecen a JarmSoft o se usan con licencia (las fuentes y sonidos de terceros se usan con sus propias licencias). Los nombres y reglas tradicionales de los juegos de cartas no son propiedad de nadie. Estos Términos te conceden una licencia personal, no exclusiva e intransferible para usar la aplicación en dispositivos que te pertenezcan o controles.</p>
-        </div>
-
-        <h2>8. Servicios de terceros</h2>
-        <div class="card">
-            <p>La aplicación usa servicios de terceros, cada uno con sus propias condiciones: <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play</a>, <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">App Store de Apple</a>, <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Google (AdMob, Firebase)</a> y <a href="https://www.revenuecat.com/terms/" target="_blank" rel="noopener">RevenueCat</a>. No somos responsables de esos servicios.</p>
-        </div>
-
-        <h2>9. Actualizaciones y disponibilidad</h2>
-        <div class="card">
-            <p>Podemos actualizar la aplicación, cambiar o retirar funciones, o dejar de ofrecerla. Algunas funciones (por ejemplo, los anuncios, la compra o la descarga de configuración) necesitan conexión a internet. El progreso se guarda en tu dispositivo; si desinstalas la aplicación o borras sus datos, se pierde y no podemos recuperarlo.</p>
-        </div>
-
-        <h2>10. Exención y limitación de responsabilidad</h2>
-        <div class="card">
-            <p>La aplicación se ofrece «tal cual» y «según disponibilidad», sin garantías de ningún tipo, en la medida en que lo permita la ley. En la máxima medida permitida por la ley, JarmSoft no responde de daños indirectos, incidentales o consecuentes, ni de la pérdida de datos o de progreso, derivados del uso o de la imposibilidad de usar la aplicación. Nada de lo dispuesto en estos Términos limita los derechos que te reconozca la normativa obligatoria de protección de los consumidores.</p>
-        </div>
-
-        <h2>11. Cambios en estos Términos</h2>
-        <div class="card">
-            <p>Podemos actualizar estos Términos de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de «Última actualización». Si sigues usando la aplicación después de un cambio, aceptas los Términos actualizados.</p>
-        </div>
-
-        <div class="card">
-            <h2>12. Contacto</h2>
-            <p>Desarrollador: <strong>JarmSoft</strong> &mdash; Aplicación: <strong>Crazy Eights</strong>.</p>
-            <p>Para dudas sobre estos Términos, usa los datos de contacto de nuestra <a href="https://jarmsoft.github.io/privacy-crazyeights.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
-        </div>
-    </section>
-
-    <div class="footer">
-        <p>&copy; 2026 JarmSoft</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
-</div>
+  </header>
 
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Crazy Eights</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="terms">Terms of Use</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="terms">Terms of Use</span>
+          <h1 class="legal-title">Crazy Eights</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <a class="legal-tab" href="privacy-crazyeights.html" data-i18n="privacy">Privacy Policy</a>
+          <span class="legal-tab" aria-current="page" data-i18n="terms">Terms of Use</span>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Acceptance of Terms</a></li>
+              <li><a href="#sec-en-2">2. Entertainment Purpose Only</a></li>
+              <li><a href="#sec-en-3">3. License and Acceptable Use</a></li>
+              <li><a href="#sec-en-4">4. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-5">5. Advertising</a></li>
+              <li><a href="#sec-en-6">6. Intellectual Property and Third-Party Services</a></li>
+              <li><a href="#sec-en-7">7. Disclaimer and Limitation of Liability</a></li>
+              <li><a href="#sec-en-8">8. Changes to These Terms</a></li>
+              <li><a href="#sec-en-9">9. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Terms of Use — Crazy Eights | JarmSoft" data-description="Terms of Use for Crazy Eights by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Acceptance of Terms</h2>
+            <p>These Terms of Use govern your access to and use of Crazy Eights, developed and published by JarmSoft.</p>
+            <p>By downloading, installing, or using Crazy Eights, you agree to these Terms. If you do not agree, do not use the application.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Entertainment Purpose Only</h2>
+            <p>Crazy Eights is provided strictly for casual entertainment. It does not offer real-money gambling, wagering, or prizes of monetary value. Any optional multiplayer session must be used respectfully and fairly.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. License and Acceptable Use</h2>
+            <p>JarmSoft grants you a limited, personal, non-exclusive, revocable license to use Crazy Eights for lawful personal purposes. You agree not to:</p>
+            <ul>
+              <li>Use the application in violation of applicable laws or third-party rights.</li>
+              <li>Reverse engineer, decompile, copy, or attempt to extract source code except where permitted by law.</li>
+              <li>Circumvent technical protections, abuse automated requests, or interfere with the normal operation of the service.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. In-App Purchases and Subscriptions</h2>
+            <p>Crazy Eights may offer optional paid features, unlocks, or auto-renewing subscriptions billed exclusively through Google Play.</p>
+            <ul>
+              <li>Prices, billing cycles, renewals, and cancellations are managed directly through your Google Play account settings.</li>
+              <li>Refund requests are handled in accordance with Google Play’s refund policies.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Advertising</h2>
+            <p>Free access to Crazy Eights may include advertisements provided by third-party networks such as Google AdMob. Ad preferences can be adjusted through the consent options or device settings.</p>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Intellectual Property and Third-Party Services</h2>
+            <p>All rights, title, and interest in Crazy Eights, including its design, graphics, text, and software, belong to JarmSoft or its licensors. Any third-party services integrated with the application remain subject to their own terms.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Disclaimer and Limitation of Liability</h2>
+            <p>Crazy Eights is provided on an &quot;as is&quot; and &quot;as available&quot; basis without warranties of uninterrupted availability or fitness for a particular purpose. We may update, modify, or discontinue features at any time.</p>
+            <p>To the maximum extent permitted by applicable law, JarmSoft shall not be liable for indirect, incidental, consequential, or data-loss damages arising from the use or inability to use the application.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. Changes to These Terms</h2>
+            <p>We may revise these Terms of Use periodically. Revised terms take effect upon publication on this page, and continued use of Crazy Eights indicates acceptance of the updated Terms.</p>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Contact</h2>
+            <p>For support or questions regarding these Terms of Use, please contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Términos de uso — Crazy Eights | JarmSoft" data-description="Términos de uso de Crazy Eights, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Aceptación de los términos</h2>
+            <p>Estos Términos de uso regulan el acceso y uso de Crazy Eights, desarrollada y publicada por JarmSoft.</p>
+            <p>Al descargar, instalar o utilizar Crazy Eights, aceptas estos Términos. Si no estás de acuerdo, no utilices la aplicación.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Solo para entretenimiento</h2>
+            <p>Crazy Eights se ofrece exclusivamente con fines de entretenimiento. No incluye apuestas con dinero real ni premios de valor monetario. Cualquier partida multijugador opcional debe utilizarse de forma respetuosa y leal.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Licencia y uso aceptable</h2>
+            <p>JarmSoft te concede una licencia limitada, personal, no exclusiva y revocable para utilizar Crazy Eights con fines personales lícitos. Te comprometes a no:</p>
+            <ul>
+              <li>Utilizar la aplicación infringiendo leyes aplicables o derechos de terceros.</li>
+              <li>Aplicar ingeniería inversa, descompilar, copiar o intentar extraer el código fuente salvo en los casos permitidos por la ley.</li>
+              <li>Eludir protecciones técnicas, realizar usos automatizados abusivos o interferir en el funcionamiento normal del servicio.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Compras integradas y suscripciones</h2>
+            <p>Crazy Eights puede ofrecer funciones de pago opcionales o suscripciones con renovación automática facturadas exclusivamente a través de Google Play.</p>
+            <ul>
+              <li>Los precios, ciclos de cobro, renovaciones y cancelaciones se gestionan directamente desde los ajustes de tu cuenta de Google Play.</li>
+              <li>Las solicitudes de reembolso se tramitan conforme a las políticas de reembolso de Google Play.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Publicidad</h2>
+            <p>El acceso gratuito a Crazy Eights puede incluir anuncios proporcionados por redes de terceros como Google AdMob. Puedes ajustar tus preferencias publicitarias desde las opciones de consentimiento o los ajustes del dispositivo.</p>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Propiedad intelectual y servicios de terceros</h2>
+            <p>Todos los derechos sobre Crazy Eights, incluidos su diseño, gráficos, textos y software, pertenecen a JarmSoft o a sus licenciantes. Los servicios de terceros integrados en la aplicación se rigen por sus propios términos.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Exención de garantías y limitación de responsabilidad</h2>
+            <p>Crazy Eights se ofrece &quot;tal cual&quot; y &quot;según disponibilidad&quot;, sin garantías de disponibilidad ininterrumpida ni de adecuación a un fin concreto. Podemos actualizar, modificar o retirar funciones en cualquier momento.</p>
+            <p>En la máxima medida permitida por la ley aplicable, JarmSoft no será responsable de daños indirectos, incidentales, consecuentes ni de pérdida de datos derivados del uso o la imposibilidad de uso de la aplicación.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Cambios en estos términos</h2>
+            <p>Podemos revisar estos Términos de uso periódicamente. Las modificaciones entran en vigor desde su publicación en esta página y el uso continuado de Crazy Eights implica su aceptación.</p>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Contacto</h2>
+            <p>Para soporte o consultas sobre estos Términos de uso, puedes escribir a JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Termos de uso — Crazy Eights | JarmSoft" data-description="Termos de uso de Crazy Eights, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Aceitação dos termos</h2>
+            <p>Estes Termos de uso regulam o acesso e a utilização de Crazy Eights, desenvolvida e publicada pela JarmSoft.</p>
+            <p>Ao transferir, instalar ou utilizar Crazy Eights, concorda com estes Termos. Caso não concorde, não utilize a aplicação.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Apenas para entretenimento</h2>
+            <p>Crazy Eights destina-se exclusivamente a entretenimento. Não inclui apostas com dinheiro real nem prémios de valor monetário. Qualquer sessão multijogador opcional deve ser utilizada de forma respeitosa e justa.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Licença e utilização aceitável</h2>
+            <p>A JarmSoft concede-lhe uma licença limitada, pessoal, não exclusiva e revogável para utilizar Crazy Eights para fins pessoais lícitos. Concorda em não:</p>
+            <ul>
+              <li>Utilizar a aplicação em violação das leis aplicáveis ou de direitos de terceiros.</li>
+              <li>Efetuar engenharia inversa, descompilar, copiar ou tentar extrair o código-fonte, salvo quando permitido por lei.</li>
+              <li>Contornar proteções técnicas, abusar de pedidos automatizados ou interferir no funcionamento normal do serviço.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Compras na aplicação e subscrições</h2>
+            <p>Crazy Eights pode disponibilizar funcionalidades pagas opcionais ou subscrições com renovação automática faturadas exclusivamente pelo Google Play.</p>
+            <ul>
+              <li>Os preços, ciclos de faturação, renovações e cancelamentos são geridos diretamente nas definições da sua conta Google Play.</li>
+              <li>Os pedidos de reembolso são tratados de acordo com as políticas de reembolso do Google Play.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Publicidade</h2>
+            <p>O acesso gratuito a Crazy Eights pode incluir anúncios fornecidos por redes de terceiros como a Google AdMob. Pode ajustar as preferências de anúncios nas opções de consentimento ou nas definições do dispositivo.</p>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Propriedade intelectual e serviços de terceiros</h2>
+            <p>Todos os direitos relativos a Crazy Eights, incluindo design, gráficos, textos e software, pertencem à JarmSoft ou aos seus licenciadores. Os serviços de terceiros integrados na aplicação regem-se pelos respetivos termos.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Isenção de garantias e limitação de responsabilidade</h2>
+            <p>Crazy Eights é fornecida &quot;tal como está&quot; e &quot;conforme disponível&quot;, sem garantias de disponibilidade ininterrupta ou adequação a um fim específico. Podemos atualizar, modificar ou descontinuar funcionalidades a qualquer momento.</p>
+            <p>Na medida máxima permitida pela lei aplicável, a JarmSoft não será responsável por danos indiretos, incidentais, consequentes ou perda de dados resultantes da utilização ou impossibilidade de utilização da aplicação.</p>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Alterações a estes termos</h2>
+            <p>Podemos rever estes Termos de uso periodicamente. As alterações entram em vigor após publicação nesta página e a utilização continuada de Crazy Eights implica a sua aceitação.</p>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Contacto</h2>
+            <p>Para suporte ou questões sobre estes Termos de uso, contacte a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Conditions d’utilisation — Crazy Eights | JarmSoft" data-description="Conditions d’utilisation de Crazy Eights, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Acceptation des conditions</h2>
+            <p>Les présentes Conditions d’utilisation régissent l’accès et l’utilisation de Crazy Eights, développée et publiée par JarmSoft.</p>
+            <p>En téléchargeant, installant ou utilisant Crazy Eights, vous acceptez ces Conditions. En cas de désaccord, n’utilisez pas l’application.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Divertissement uniquement</h2>
+            <p>Crazy Eights est proposée exclusivement à des fins de divertissement. Elle ne comporte aucun jeu d’argent réel ni gain monétaire. Toute session multijoueur optionnelle doit être utilisée de manière respectueuse et loyale.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Licence et utilisation acceptable</h2>
+            <p>JarmSoft vous accorde une licence limitée, personnelle, non exclusive et révocable pour utiliser Crazy Eights à des fins personnelles licites. Vous vous engagez à ne pas :</p>
+            <ul>
+              <li>Utiliser l’application en violation des lois applicables ou des droits de tiers.</li>
+              <li>Procéder à l’ingénierie inverse, décompiler, copier ou tenter d’extraire le code source, sauf disposition légale impérative.</li>
+              <li>Contourner les protections techniques, abuser des requêtes automatisées ou perturber le fonctionnement normal du service.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Achats intégrés et abonnements</h2>
+            <p>Crazy Eights peut proposer des fonctionnalités payantes optionnelles ou des abonnements à renouvellement automatique facturés exclusivement par Google Play.</p>
+            <ul>
+              <li>Les tarifs, renouvellements et résiliations se gèrent directement depuis les paramètres de votre compte Google Play.</li>
+              <li>Les demandes de remboursement sont traitées selon les conditions de Google Play.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Publicité</h2>
+            <p>L’accès gratuit à Crazy Eights peut inclure des annonces fournies par des réseaux tiers tels que Google AdMob. Vous pouvez ajuster vos préférences dans les options de consentement ou les paramètres de votre appareil.</p>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Propriété intellectuelle et services tiers</h2>
+            <p>Tous les droits relatifs à Crazy Eights, y compris son design, ses graphismes, ses textes et son logiciel, appartiennent à JarmSoft ou à ses concédants. Les services tiers intégrés restent soumis à leurs propres conditions.</p>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Exclusion de garanties et limitation de responsabilité</h2>
+            <p>Crazy Eights est fournie « en l’état » et « selon disponibilité », sans garantie de disponibilité ininterrompue ni d’adéquation à un usage particulier. Nous pouvons mettre à jour, modifier ou interrompre des fonctionnalités à tout moment.</p>
+            <p>Dans toute la mesure permise par la loi applicable, JarmSoft ne pourra être tenue responsable des dommages indirects, accessoires, consécutifs ou des pertes de données liés à l’utilisation ou à l’impossibilité d’utiliser l’application.</p>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Modifications des conditions</h2>
+            <p>Nous pouvons réviser ces Conditions d’utilisation périodiquement. Les modifications prennent effet dès leur publication sur cette page et la poursuite de l’utilisation de Crazy Eights vaut acceptation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Contact</h2>
+            <p>Pour toute demande d’assistance ou question concernant ces Conditions d’utilisation, contactez JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="privacy-crazyeights.html" data-i18n="privacy">Privacy Policy</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>

@@ -1,88 +1,431 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - GPX to FIT Converter &amp; Editor</title>
-    <style>
-        :root {
-            --bg: #0B0F1A;
-            --surface: #141B2D;
-            --border: #24304F;
-            --accent: #2E5CFF;
-            --accent-light: #6E9BFF;
-            --text: #F4F6FB;
-            --subtext: #9BA3B5;
-        }
-        body {
-            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-            background-color: var(--surface);
-            padding: 36px 20px;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-        }
-        h1 { color: var(--accent-light); font-size: 2rem; margin: 0 0 8px; }
-        h2 { color: var(--accent-light); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 36px; }
-        p, li { color: var(--subtext); font-size: 1.02rem; }
-        a { color: var(--accent-light); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 22px;
-            margin-top: 18px;
-        }
-        .highlight { color: var(--text); font-weight: 600; }
-        .last-updated { font-size: 0.9rem; color: var(--subtext); }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — GPX to FIT Converter &amp; Editor | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for GPX to FIT Converter &amp; Editor by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Privacy Policy</h1>
-            <p class="highlight">GPX to FIT Converter &amp; Editor (com.jarmsoft.gpxfitconverter)</p>
-            <p class="last-updated">Last updated: December 5, 2026 &middot; Developer: JarmSoft</p>
-        </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-        <div class="card">
-            <p><span class="highlight">Your GPS files never leave your device.</span> All route parsing, pace calculation, elevation profiling and format conversion (GPX, FIT, TCX, KML, KMZ, GeoJSON and CSV) happen 100% locally on your Android device. We do not request location permissions, background GPS access, contacts or health permissions.</p>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
+
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h2>1. Data Processed Locally Only</h2>
-        <ul>
-            <li><span class="highlight">Route files &amp; exported activities:</span> Processed exclusively in local memory and stored only in your device's local SQLite database if you choose to save them.</li>
-            <li><span class="highlight">App preferences:</span> Units, language, theme, height/weight (for step and calorie estimates) are stored locally via Android SharedPreferences.</li>
-        </ul>
-
-        <h2>2. Third-Party Services &amp; Data Collected</h2>
-        <p>To keep the app free to try, measure stability and process optional Pro unlocks, the app integrates the following SDKs:</p>
-        <ul>
-            <li><span class="highlight">Google AdMob (Advertising):</span> Displays banners, occasional interstitials and optional rewarded video ads (which unlock extra free exports). In the EEA, UK and Switzerland, Google's User Messaging Platform (UMP) requests your consent before showing ads. You can update your consent at any time in <em>Settings &gt; Ad privacy</em>.</li>
-            <li><span class="highlight">Firebase Analytics &amp; Crashlytics (Google):</span> Collects anonymous usage events (such as which export format was selected) and crash reports to improve app reliability. No route coordinates or personal files are ever sent.</li>
-            <li><span class="highlight">Cloud Firestore (Anti-abuse Export Quota):</span> To prevent free export quota abuse across app reinstalls or data resets, the app computes a one-way cryptographic SHA-256 hash of the Android app-scoped device identifier and stores only two integer counters (exports used and rewarded exports earned). No raw device ID, name, email or location is stored.</li>
-            <li><span class="highlight">RevenueCat &amp; Google Play Billing:</span> Processes optional one-time Pro purchases and allows restoring purchases across devices linked to your Google Play account.</li>
-        </ul>
-
-        <h2>3. Children's Privacy</h2>
-        <p>This app is intended for general outdoor and fitness users aged 13 and older. We do not knowingly collect personal information from children under 13.</p>
-
-        <h2>4. Data Deletion &amp; Your Rights</h2>
-        <p>You can delete all local saved routes and history directly inside the app or by uninstalling it. If you have questions about GDPR, CCPA or data practices, contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
+
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>GPX to FIT Converter &amp; Editor</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">GPX to FIT Converter &amp; Editor</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-gpxfitconverter.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Local File Processing</a></li>
+              <li><a href="#sec-en-4">4. Advertising and Consent (Google AdMob)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-7">7. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-8">8. Children’s Privacy</a></li>
+              <li><a href="#sec-en-9">9. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-10">10. Changes to This Policy</a></li>
+              <li><a href="#sec-en-11">11. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — GPX to FIT Converter &amp; Editor | JarmSoft" data-description="Privacy Policy for GPX to FIT Converter &amp; Editor by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to GPX to FIT Converter &amp; Editor, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+            <p>By using GPX to FIT Converter &amp; Editor, you agree to the practices described in this policy.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>GPX to FIT Converter &amp; Editor does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.</p>
+            <p>JarmSoft does not operate user-profile servers and does not upload your local records to our own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Local File Processing</h2>
+            <p>Files you open, edit, or export with GPX to FIT Converter &amp; Editor are processed locally on your device. JarmSoft does not upload your activity or route files to its own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob)</h2>
+            <p>Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.</li>
+              <li>You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</h2>
+            <p>We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. In-App Purchases and Subscriptions</h2>
+            <p>Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.</p>
+            <p>JarmSoft never receives, accesses, or stores your payment card details or billing credentials.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Data Security, Retention, and Deletion</h2>
+            <p>Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.</p>
+            <p>Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. Children’s Privacy</h2>
+            <p>Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.</p>
+            <p>Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+            <p>JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — GPX to FIT Converter &amp; Editor | JarmSoft" data-description="Política de privacidad de GPX to FIT Converter &amp; Editor, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a GPX to FIT Converter &amp; Editor, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.</p>
+            <p>Al utilizar GPX to FIT Converter &amp; Editor, aceptas las prácticas descritas en esta política.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>GPX to FIT Converter &amp; Editor no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.</p>
+            <p>JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Procesamiento local de archivos</h2>
+            <p>Los archivos que abres, editas o exportas con GPX to FIT Converter &amp; Editor se procesan de forma local en tu dispositivo. JarmSoft no sube tus archivos de actividad o rutas a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y consentimiento (Google AdMob)</h2>
+            <p>Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.</li>
+              <li>Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica anónima (Firebase)</h2>
+            <p>Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Compras integradas y suscripciones</h2>
+            <p>Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.</p>
+            <p>JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Seguridad, conservación y borrado de datos</h2>
+            <p>Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.</p>
+            <p>Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Privacidad de menores</h2>
+            <p>Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato.</p>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Tus derechos de privacidad (RGPD y CCPA)</h2>
+            <p>Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.</p>
+            <p>Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.</p>
+            <p>JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — GPX to FIT Converter &amp; Editor | JarmSoft" data-description="Política de privacidade de GPX to FIT Converter &amp; Editor, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se à aplicação GPX to FIT Converter &amp; Editor, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.</p>
+            <p>Ao utilizar GPX to FIT Converter &amp; Editor, concorda com as práticas descritas nesta política.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Informação guardada no seu dispositivo</h2>
+            <p>GPX to FIT Converter &amp; Editor não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.</p>
+            <p>A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Processamento local de ficheiros</h2>
+            <p>Os ficheiros que abre, edita ou exporta com GPX to FIT Converter &amp; Editor são processados localmente no seu dispositivo. A JarmSoft não envia os seus ficheiros de atividade ou percursos para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e consentimento (Google AdMob)</h2>
+            <p>As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios.</p>
+            <ul>
+              <li>No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.</li>
+              <li>Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade da Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Definições de anúncios da Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e analítica anónima (Firebase)</h2>
+            <p>Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidade e segurança do Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Compras na aplicação e subscrições</h2>
+            <p>As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.</p>
+            <p>A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidade da RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Segurança, retenção e eliminação de dados</h2>
+            <p>As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.</p>
+            <p>Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção.</p>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Privacidade de menores</h2>
+            <p>As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato.</p>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Os seus direitos de privacidade (RGPD e CCPA)</h2>
+            <p>Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.</p>
+            <p>Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.</p>
+            <p>A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-pt-10">
+            <h2 id="sec-pt-10">10. Alterações a esta política</h2>
+            <p>Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista.</p>
+          </section>
+          <section aria-labelledby="sec-pt-11">
+            <h2 id="sec-pt-11">11. Contacto</h2>
+            <p>Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — GPX to FIT Converter &amp; Editor | JarmSoft" data-description="Politique de confidentialité de GPX to FIT Converter &amp; Editor, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>La présente Politique de confidentialité s’applique à GPX to FIT Converter &amp; Editor, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.</p>
+            <p>En utilisant GPX to FIT Converter &amp; Editor, vous acceptez les pratiques décrites dans cette politique.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Informations stockées sur votre appareil</h2>
+            <p>GPX to FIT Converter &amp; Editor ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.</p>
+            <p>JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Traitement local des fichiers</h2>
+            <p>Les fichiers que vous ouvrez, modifiez ou exportez avec GPX to FIT Converter &amp; Editor sont traités localement sur votre appareil. JarmSoft n’envoie pas vos fichiers d’activité ou d’itinéraire vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Publicité et consentement (Google AdMob)</h2>
+            <p>Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces.</p>
+            <ul>
+              <li>Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.</li>
+              <li>Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Diagnostics et statistiques anonymes (Firebase)</h2>
+            <p>Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Confidentialité et sécurité Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Achats intégrés et abonnements</h2>
+            <p>Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.</p>
+            <p>JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Sécurité, conservation et suppression</h2>
+            <p>Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.</p>
+            <p>Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Protection des mineurs</h2>
+            <p>Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement.</p>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Vos droits (RGPD et CCPA)</h2>
+            <p>Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.</p>
+            <p>Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.</p>
+            <p>JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-fr-10">
+            <h2 id="sec-fr-10">10. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page.</p>
+          </section>
+          <section aria-labelledby="sec-fr-11">
+            <h2 id="sec-fr-11">11. Contact</h2>
+            <p>Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-gpxfitconverter.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>

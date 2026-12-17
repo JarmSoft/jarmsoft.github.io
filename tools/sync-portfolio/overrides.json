@@ -28,7 +28,7 @@
       "category": "games",
       "order": 3,
       "privacy": "privacy-mindicoat.html",
-      "terms": null,
+      "terms": "terms-mindicoat.html",
       "accent": "#D97706",
       "aliases": ["mendikot"]
     },
@@ -37,7 +37,7 @@
       "category": "health",
       "order": 4,
       "privacy": "privacy-walkingpadstepcounter.html",
-      "terms": null,
+      "terms": "terms-walkingpadstepcounter.html",
       "accent": "#0284C7",
       "aliases": ["walkingpadstepcounter"]
     },
@@ -46,7 +46,7 @@
       "category": "games",
       "order": 5,
       "privacy": "privacy-presi.html",
-      "terms": null,
+      "terms": "terms-presi.html",
       "accent": "#7C3AED",
       "aliases": ["presi"]
     },
@@ -55,7 +55,7 @@
       "category": "finance",
       "order": 6,
       "privacy": "privacy-loancalculator.html",
-      "terms": null,
+      "terms": "terms-loancalculator.html",
       "accent": "#2563EB",
       "aliases": ["loan_calculator", "loan"]
     },
@@ -76,6 +76,33 @@
       "terms": "terms-vinku.html",
       "accent": "#EA580C",
       "aliases": ["hipoteca"]
+    },
+    "com.jarmsoft.wipeshot": {
+      "slug": "wipeshot",
+      "category": "utilities",
+      "order": 9,
+      "privacy": "wipeshot/privacy/index.html",
+      "terms": "wipeshot/terms/index.html",
+      "accent": "#087554",
+      "aliases": ["screenshots", "capturas"]
+    },
+    "com.jarmsoft.gpxfitconverter": {
+      "slug": "gpxfitconverter",
+      "category": "health",
+      "order": 10,
+      "privacy": "privacy-gpxfitconverter.html",
+      "terms": "terms-gpxfitconverter.html",
+      "accent": "#B83B0A",
+      "aliases": ["gpx", "gpxtofit"]
+    },
+    "com.jarmsoft.bigtwo": {
+      "slug": "bigtwo",
+      "category": "games",
+      "order": 11,
+      "privacy": "privacy-bigtwo.html",
+      "terms": "terms-bigtwo.html",
+      "accent": "#0F766E",
+      "aliases": ["big_two", "daidi", "pusoy", "capsa"]
     }
   }
 }

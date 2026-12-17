@@ -1,0 +1,490 @@
+{
+  "site": {
+    "home_url": "https://jarmsoft.github.io/",
+    "developer": "JarmSoft",
+    "email": "jarmsoft@gmail.com",
+    "play_dev_url": "https://play.google.com/store/apps/dev?id=7895326224582492458"
+  },
+  "general_privacy": {
+    "path": "privacy.html",
+    "sections": [
+      "intro_general",
+      "ads_admob",
+      "iap_billing",
+      "firebase_core",
+      "retention_control",
+      "children",
+      "rights_gdpr_ccpa",
+      "changes",
+      "contact"
+    ]
+  },
+  "apps": [
+    {
+      "id": "addmysteps",
+      "name": "AddMySteps",
+      "privacy_paths": ["privacy-addmysteps.html"],
+      "terms_path": "terms-addmysteps.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "health_connect",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_medical",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "bigtwo",
+      "name": "Big Two",
+      "privacy_paths": ["privacy-bigtwo.html"],
+      "terms_path": "terms-bigtwo.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "multiplayer",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "play_games",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "entertainment_only",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "boxyield",
+      "name": "BoxYield",
+      "privacy_paths": ["privacy-boxyield.html"],
+      "terms_path": "terms-boxyield.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "public_reference_data",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_financial",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "crazyeights",
+      "name": "Crazy Eights",
+      "privacy_paths": ["privacy-crazyeights.html"],
+      "terms_path": "terms-crazyeights.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "multiplayer",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "play_games",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "entertainment_only",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "digiroll",
+      "name": "DigiRoll",
+      "privacy_paths": ["privacy-digiroll.html"],
+      "terms_path": "terms-digiroll.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "camera_media",
+        "no_ads",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "local_backups",
+        "acceptable_use",
+        "iap_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "gpxfitconverter",
+      "name": "GPX to FIT Converter & Editor",
+      "privacy_paths": ["privacy-gpxfitconverter.html"],
+      "terms_path": "terms-gpxfitconverter.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "local_files",
+        "ads_admob",
+        "firebase_core",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "local_backups",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "loancalculator",
+      "name": "Loan & Mortgage Calculator",
+      "privacy_paths": [
+        "privacy-loancalculator.html",
+        "loan_calculator/privacy_policy.html"
+      ],
+      "terms_path": "terms-loancalculator.html",
+      "privacy_sections": [
+        "intro",
+        "financial_policy",
+        "local_first",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_financial",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "mindicoat",
+      "name": "Mindi Coat",
+      "privacy_paths": ["privacy-mindicoat.html"],
+      "terms_path": "terms-mindicoat.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "multiplayer",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "play_games",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "entertainment_only",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "mineanalyzer",
+      "name": "MineAnalyzer",
+      "privacy_paths": ["privacy-mineanalyzer.html"],
+      "terms_path": "terms-mineanalyzer.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_affiliated_mojang",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "myvetlog",
+      "name": "MyVetLog",
+      "privacy_paths": ["myvetlog/privacy/index.html"],
+      "terms_path": "myvetlog/terms/index.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "camera_media",
+        "cloud_transient",
+        "no_ads",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_veterinary",
+        "local_backups",
+        "acceptable_use",
+        "iap_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "presi",
+      "name": "Presi",
+      "privacy_paths": ["privacy-presi.html"],
+      "terms_path": "terms-presi.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "multiplayer",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "play_games",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "entertainment_only",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "terrakit",
+      "name": "TerraKit",
+      "privacy_paths": ["privacy-terrakit.html"],
+      "terms_path": "terms-terrakit.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_affiliated_relogic",
+        "local_backups",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "vinku",
+      "name": "Vinku",
+      "privacy_paths": ["privacy-vinku.html"],
+      "terms_path": "terms-vinku.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "public_reference_data",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_financial",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "walkingpadstepcounter",
+      "name": "Walking Pad Step Counter",
+      "privacy_paths": ["privacy-walkingpadstepcounter.html"],
+      "terms_path": "terms-walkingpadstepcounter.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "health_connect",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "not_medical",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
+      "id": "wipeshot",
+      "name": "WipeShot",
+      "privacy_paths": ["wipeshot/privacy/index.html"],
+      "terms_path": "wipeshot/terms/index.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "camera_media",
+        "ads_admob",
+        "firebase_core",
+        "feedback_optional",
+        "iap_billing",
+        "retention_control",
+        "children",
+        "rights_gdpr_ccpa",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "file_deletion",
+        "acceptable_use",
+        "iap_terms",
+        "ads_terms",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    }
+  ]
+}

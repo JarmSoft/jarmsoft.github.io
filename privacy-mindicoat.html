@@ -1,547 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Mindi Coat: Mendikot Offline</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg:          #071913;
-            --surface:     #0E261E;
-            --surface-hi:  #15382D;
-            --border:      #1C4B3D;
-            --border-hi:   #D4A24C;
-            --accent:      #D4A24C;
-            --accent-hi:   #F0C36D;
-            --coral:       #E2483D;
-            --text:        #F6F1E7;
-            --subtext:     rgba(246, 241, 231, 0.85);
-            --text-mute:   rgba(246, 241, 231, 0.55);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Mindi Coat | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for Mindi Coat by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        html {
-            scroll-behavior: smooth;
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.65;
-            margin: 0;
-            padding: 0;
-            background-image: radial-gradient(circle at 50% 0%, #11362B 0%, #071913 75%);
-        }
-
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 40px 20px 80px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-            background-color: var(--surface);
-            padding: 48px 24px 36px;
-            border-radius: 24px;
-            border: 1px solid var(--border);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-        }
-
-        header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--coral), var(--accent), var(--coral));
-        }
-
-        .app-icon {
-            font-size: 3.2rem;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        h1 {
-            color: var(--accent-hi);
-            font-size: 2.3rem;
-            margin: 0 0 8px;
-            font-weight: 700;
-            font-family: 'Fraunces', Georgia, serif;
-            letter-spacing: 0.5px;
-        }
-
-        .app-subtitle {
-            color: var(--text-mute);
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            font-weight: 500;
-        }
-
-        .nav-lang {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 24px;
-        }
-
-        .nav-lang a {
-            display: inline-block;
-            background: var(--surface-hi);
-            color: var(--accent-hi);
-            border: 1px solid var(--border);
-            padding: 8px 16px;
-            border-radius: 999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        .nav-lang a:hover {
-            border-color: var(--accent);
-            background: var(--accent);
-            color: #071913;
-            transform: translateY(-1px);
-        }
-
-        h2 {
-            color: var(--accent);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 48px;
-            font-weight: 700;
-            font-size: 1.55rem;
-            font-family: 'Fraunces', Georgia, serif;
-        }
-
-        h3 {
-            color: var(--accent-hi);
-            margin-top: 26px;
-            font-weight: 600;
-            font-size: 1.2rem;
-        }
-
-        p, li {
-            color: var(--subtext);
-            font-size: 1.02rem;
-        }
-
-        a {
-            color: var(--accent-hi);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.85;
-            color: var(--text);
-        }
-
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 28px;
-            margin-top: 24px;
-            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
-        }
-
-        .card h2 {
-            margin-top: 0;
-        }
-
-        .last-updated {
-            font-size: 0.9rem;
-            color: var(--text-mute);
-            font-style: italic;
-            margin-top: 6px;
-        }
-
-        ul {
-            padding-left: 24px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--surface-hi);
-            border: 1px solid var(--border-hi);
-            color: var(--accent-hi);
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin-top: 8px;
-        }
-
-        .contact-box {
-            border-left: 4px solid var(--accent);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 16px 20px;
-            margin-top: 20px;
-        }
-
-        .contact-box p {
-            margin: 6px 0;
-        }
-
-        .highlight-box {
-            border-left: 4px solid var(--coral);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 14px 18px;
-            margin: 18px 0;
-        }
-
-        .lang-section {
-            padding-top: 20px;
-        }
-
-        .summary-box {
-            background-color: rgba(21, 56, 45, 0.65);
-            border: 1px dashed var(--border-hi);
-            border-radius: 16px;
-            padding: 24px;
-            margin-top: 30px;
-        }
-
-        strong {
-            color: var(--text);
-        }
-
-        code {
-            background: rgba(0, 0, 0, 0.35);
-            padding: 2px 6px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            color: var(--accent-hi);
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 60px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--text-mute);
-            font-size: 0.9rem;
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-<div class="container">
-    <header>
-        <span class="app-icon" aria-hidden="true">♠ ♥ ♦ ♣</span>
-        <h1>Mindi Coat: Mendikot Offline</h1>
-        <p class="app-subtitle">Traditional Indian Card Game &bull; Jarmsoft</p>
-        <span class="badge">Privacy Policy / Política de Privacidad</span>
-        <p class="last-updated">Last Updated / Última actualización: 15 December 2026</p>
-        
-        <nav class="nav-lang">
-            <a href="#english">English</a>
-            <a href="#espanol">Español</a>
-            <a href="#hindi">हिन्दी (सारांश)</a>
-            <a href="#francais">Français (Résumé)</a>
-        </nav>
-    </header>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
 
-    <!-- ======================================================== -->
-    <!-- ENGLISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="english" class="lang-section" lang="en">
-        <div class="card">
-            <h2>Privacy Policy (English)</h2>
-            <p>Welcome to <strong>Mindi Coat: Mendikot Offline</strong> (also known as Mindi, Mendicot, or Dehla Pakad), developed and published by <strong>Jarmsoft</strong> ("we", "us", or "our"). We deeply respect your privacy and are committed to protecting it. This Privacy Policy details how data is handled when you use the Mindi Coat mobile application on Android.</p>
-            <p>By using the Application, you accept the practices described in this document. We adhere strictly to the guidelines of Google Play, the European Union <strong>General Data Protection Regulation (GDPR)</strong>, the UK GDPR, and the <strong>California Consumer Privacy Act (CCPA)</strong>.</p>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h2>1. Overview and Core Philosophy</h2>
-        <p>Mindi Coat is designed primarily as an offline card game against the computer; an optional group mode lets you play with others either over a local Wi-Fi network without internet or online over the internet (see section 4). Our core principles are straightforward:</p>
-        <ul>
-            <li><strong>Zero Mandatory Personal Identification:</strong> The app does not require account creation, passwords, or registration flows. We only receive personal information (such as an email address) if you voluntarily choose to provide it when sending feedback.</li>
-            <li><strong>Fair Play &amp; Local Execution:</strong> Card dealing is 100% random and unbiased. AI opponents run entirely locally on your device; they think strategically and never peek at your cards.</li>
-            <li><strong>Local Storage Only:</strong> All your game statistics, round progress, settings, and table customizations remain strictly on your local device (except, in group mode, the temporary table data shared with other players — over local Wi-Fi or, in online mode, via Firebase Realtime Database; see section 4).</li>
-            <li><strong>No Real Money:</strong> Mindi Coat is for entertainment only. There is no betting, gambling, real money, or real-world prizes.</li>
-        </ul>
-
-        <h2>2. Data Stored Locally on Your Device</h2>
-        <p>The application uses your device's local storage (via standard <code>shared_preferences</code>) to save information essential for your gameplay experience:</p>
-        <ul>
-            <li><strong>Game State &amp; Progress:</strong> Active match state, cards in hand, tricks won, tens captured, and trump status so you can resume playing anytime.</li>
-            <li><strong>Player Statistics:</strong> Total hands played, wins, winning streaks, Mendikots (capturing all 4 tens), and whitewashes (52 / 13 tricks).</li>
-            <li><strong>Settings &amp; Preferences:</strong> Language (14 supported languages), regional house style (Mindi, Mendikot, Dehla Pakad, Classic), pairs or individual format, game speed, trump selection mode (Band Hukum A/B, Cut, Cut on 5, Called, Random), audio settings (music, sound effects, vibration), 4-color deck toggle, and chosen table felt/card designs.</li>
-            <li><strong>First-Launch Regional Detection (Local Only):</strong> On first launch, the app reads your device language list and, when available without extra permissions, your SIM/network country and operator circle code strictly locally on the device to apply your region's traditional rules and game terms. Raw SIM/operator codes never leave your device.</li>
-            <li><strong>Optional Daily Reminders:</strong> If you enable daily reminders, the app uses the optional Android notifications permission solely to schedule local reminders on your device.</li>
-            <li><strong>Badges &amp; Daily Challenges:</strong> Unlocked achievements and completion records for daily hands.</li>
-        </ul>
-        <p><em>This data is stored solely on your device. Uninstalling the app or clearing its storage will delete these local records.</em></p>
-
-        <h2>3. Third-Party Services and Data Handling</h2>
-        <p>To support free access to the game, maintain stability, and process optional ad-removal purchases, Mindi Coat integrates trusted industry-standard SDKs provided by Google and RevenueCat:</p>
-
-        <h3>A. Google AdMob (Advertising)</h3>
-        <p>We use <strong>Google AdMob</strong> to display ads that allow us to provide Mindi Coat for free. AdMob may automatically collect and process certain device information:</p>
-        <ul>
-            <li><strong>Advertising Identifier (AAID):</strong> Google Advertising ID on Android devices, used for frequency capping, fraud prevention, and (with your consent) personalized advertisements.</li>
-            <li><strong>Device &amp; Telemetry Data:</strong> IP address, operating system version, device model, and general connection type.</li>
-            <li><strong>Unobtrusive Ad Experience:</strong> Ads appear only between hands (never in the middle of a trick, never during the tutorial, and never during your first match of the day). Rewarded ads are entirely optional.</li>
-            <li><strong>Consent Management (Google UMP):</strong> In jurisdictions requiring consent (such as the EEA and UK under GDPR), Google's User Messaging Platform (UMP) asks for your explicit consent prior to requesting personalized ads.</li>
-            <li>Review Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from sites or apps</a>.</li>
-        </ul>
-
-        <h3>B. In-App Purchases (Google Play Billing &amp; RevenueCat)</h3>
-        <p>Mindi Coat offers an optional one-time in-app purchase (<strong>"Remove ads" / Pro</strong>) that permanently removes all advertisements and unlocks premium table themes:</p>
-        <ul>
-            <li><strong>Payment Security:</strong> All financial transactions are processed securely and directly by <strong>Google Play Billing</strong>.</li>
-            <li><strong>Zero Financial Data Access:</strong> Jarmsoft never sees or stores your payment details, credit card numbers, or billing address.</li>
-            <li><strong>RevenueCat:</strong> We use RevenueCat to reliably manage purchase entitlements across app reinstalls. RevenueCat receives an anonymous app user ID and transaction receipts to verify purchase status.</li>
-            <li>Review RevenueCat's Privacy Policy: <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
-        </ul>
-
-        <h3>C. Diagnostics, Telemetry &amp; Configuration (Google Firebase)</h3>
-        <p>Where enabled, we use <strong>Firebase Crashlytics</strong>, <strong>Firebase Analytics</strong>, and <strong>Firebase Remote Config</strong> to monitor app stability, fix technical issues, and adjust game/ad settings without requiring an app update:</p>
-        <ul>
-            <li>Collects crash stack traces, device model, and OS version when an unexpected error occurs.</li>
-            <li>Aggregated, anonymous gameplay telemetry (e.g., match completed, difficulty chosen). We <strong>never</strong> record individual cards played or player hand data.</li>
-            <li><strong>Firebase Remote Config:</strong> Fetches non-personal feature flags and configuration parameters (such as ad frequency, group/online availability, and matchmaking timers).</li>
-        </ul>
-
-        <h3>D. Optional Feedback &amp; Abuse Reports (Google Cloud Firestore &amp; Firebase Auth)</h3>
-        <p>The application includes an optional feedback form and, in online mode, an abuse reporting option:</p>
-        <ul>
-            <li><strong>Voluntary Contact Information:</strong> Providing an email address in the feedback form is strictly optional. If provided, it is used solely to respond to your specific feedback or technical inquiry.</li>
-            <li><strong>Secure Cloud Storage:</strong> Feedback submissions (category, message, app version, and optional email) and player abuse reports (stored in Firestore <code>/reports</code> with the reported reason and minimal match context) are stored securely in <strong>Google Cloud Firestore</strong> via an anonymous Firebase Authentication session.</li>
-            <li><strong>No Marketing or Sharing:</strong> Your feedback, reports, and email are never sold, rented, shared with third parties, or used for marketing or advertising.</li>
-            <li><strong>Data Deletion:</strong> You can request the deletion of your submitted feedback and contact details at any time by contacting us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-        </ul>
-
-        <h3>E. Google Play Games Services (optional, Android)</h3>
-        <p>On Android, you may optionally connect your <strong>Google Play Games</strong> account to sync your game progress (statistics, badges, daily streak and Club League) via <strong>Saved Games</strong>, unlock achievements, and submit scores to leaderboards. Connecting is completely optional; Jarmsoft never stores your Google account details, and Google processes this data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
-
-        <h2>4. Playing with Friends (Group Mode)</h2>
-        <p>Mindi Coat lets you play at the same table with others in two optional ways: <strong>Local Wi-Fi (without internet)</strong> for nearby friends, or <strong>Online (over the internet)</strong> for private rooms and quick match.</p>
-        <h3>Local Wi-Fi (without internet)</h3>
-        <ul>
-            <li><strong>Camera:</strong> used only to read the table's QR code so you can join it. Images are not stored or sent anywhere.</li>
-            <li><strong>Local Wi-Fi network:</strong> the host's phone creates a local Wi-Fi network that does not need internet. Everyone can also use a Wi-Fi network they already share. In local Wi-Fi mode, game messages travel directly between the phones on that local network without going through external servers.</li>
-            <li><strong>Location (Android 8&ndash;12 only):</strong> this permission is requested only on those versions, because Android requires it to create that local network. Location is never read or stored.</li>
-            <li><strong>&ldquo;Nearby Wi-Fi devices&rdquo; (Android 13 and newer):</strong> on these versions Android uses this permission to connect the phones at the table.</li>
-            <li><strong>Notification:</strong> while you host a table, a &ldquo;table open&rdquo; notification is shown.</li>
-            <li><strong>Invitation by link:</strong> joining through a link uses the Google Play install referrer, which the app reads once after installing to find a table invitation, only to join that table.</li>
-        </ul>
-        <h3>Online (Internet &mdash; Private Rooms &amp; Quick Match)</h3>
-        <ul>
-            <li><strong>Firebase Realtime Database &amp; Anonymous Auth:</strong> Online rooms and quick matchmaking relay messages through <strong>Firebase Realtime Database</strong> (hosted in Google Cloud's Singapore region, <code>asia-southeast1</code>) using an anonymous <strong>Firebase Authentication</strong> session (no account, email, or password required).</li>
-            <li><strong>Ephemeral Data Transmitted:</strong> Only the nickname you choose in private rooms (or a neutral placeholder name in quick match), your avatar, game moves, quick reactions and predefined quick-chat phrases (no free text), and whether the host has Pro in private rooms (so guests see an ad-free table).</li>
-            <li><strong>Online Profile, Friends &amp; Blocks:</strong> If you use online social features, Firebase Realtime Database stores your anonymous online profile (nickname and avatar), an 8-character friend code, your friends list, pending friend requests, direct private room invitations (which expire automatically after 5 minutes), and your blocked-players list. Recent rivals are stored only locally on your device (up to 20 entries). You can permanently delete all of your online data at any time from <strong>Settings &rarr; Privacy &amp; Purchases &rarr; Delete my online data</strong>.</li>
-            <li><strong>Temporary Rooms:</strong> Online rooms and matchmaking queue entries are temporary and are deleted when the host closes the table or disconnects.</li>
-            <li><strong>Abuse Reporting:</strong> Players can report abusive nicknames or behavior during an online match; reports are sent to Cloud Firestore (<code>/reports</code>) solely for moderation and safety review.</li>
-        </ul>
-        <p>If you have any questions, write to us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h2>5. User Rights and Privacy Controls</h2>
-        <p>We provide full control over your privacy choices directly within the application and through your operating system:</p>
-
-        <div class="highlight-box">
-            <p><strong>Managing Consent (GDPR):</strong> You can review, update, or revoke your advertising consent choices at any time inside the app by going to <strong>Settings &rarr; Privacy &amp; Purchases &rarr; Privacy options</strong>.</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Resetting or Deleting Android Advertising ID (AAID):</strong> You can manage or delete your advertising identifier anytime in Android settings:</p>
-            <ul>
-                <li><strong>Android 12+:</strong> Go to <em>Settings &rarr; Google &rarr; All Services &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>) and choose <strong>"Delete advertising ID"</strong> or <strong>"Reset advertising ID"</strong>.</li>
-                <li><strong>Older Android versions:</strong> Go to <em>Settings &rarr; Google &rarr; Ads</em> and enable <strong>"Opt out of Ads Personalization"</strong>.</li>
-            </ul>
-        </div>
-
-        <p><strong>GDPR / CCPA Rights:</strong> If you reside in the EEA, UK, California, or another jurisdiction with applicable data privacy laws, you have the right to request access to or deletion of data collected by third-party SDKs, as well as the right to opt out of data sharing for personalized advertising. To exercise any rights, contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h2>6. Children's Privacy (COPPA)</h2>
-        <p>Mindi Coat is a general-audience card game and is <strong>not directed at children under the age of 13</strong> (or under 16 in the EEA). We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us immediately so we can take appropriate measures to delete it.</p>
-
-        <h2>7. Security of Your Data</h2>
-        <p>Because your game data resides strictly on your local device (except, in group mode, the temporary table data shared over local Wi-Fi or via Firebase Realtime Database in online mode; see section 4), it is protected by Android's application sandbox security. All network communications with Google, Firebase, and RevenueCat services use secure HTTPS / TLS encryption conforming to modern industry standards.</p>
-
-        <h2>8. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date.</p>
-
-        <div class="card">
-            <h2>9. Contact Information</h2>
-            <p>If you have any questions, suggestions, or requests regarding this Privacy Policy, please contact us at:</p>
-            <div class="contact-box">
-                <p><strong>Developer:</strong> Jarmsoft</p>
-                <p><strong>Application:</strong> Mindi Coat: Mendikot Offline</p>
-                <p><strong>Email:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ======================================================== -->
-    <!-- SPANISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="espanol" class="lang-section" lang="es">
-        <div class="card">
-            <h2>Política de Privacidad (Español)</h2>
-            <p>Bienvenido a <strong>Mindi Coat: Mendikot Offline</strong> (también conocido como Mindi, Mendicot o Dehla Pakad), desarrollado y publicado por <strong>Jarmsoft</strong> («nosotros»). Nos tomamos muy en serio tu privacidad. Esta Política de Privacidad detalla cómo se gestionan los datos al utilizar el juego en Android.</p>
-            <p>Al utilizar la aplicación, aceptas las prácticas descritas en este documento. Cumplimos con las directrices de <strong>Google Play</strong>, el Reglamento General de Protección de Datos de la Unión Europea (<strong>RGPD / GDPR</strong>) y las normativas internacionales aplicables.</p>
-        </div>
-
-        <h2>1. Resumen y Filosofía del Juego</h2>
-        <p>Mindi Coat está diseñado principalmente como un juego de cartas sin conexión a internet (offline) contra el ordenador; un modo grupo opcional permite jugar con otras personas tanto en <strong>Wi-Fi local (sin internet)</strong> como <strong>Online (por internet)</strong> (ver apartado 4):</p>
-        <ul>
-            <li><strong>Sin datos personales obligatorios:</strong> La aplicación no requiere registro, cuentas ni contraseñas. Solo recibimos datos de contacto (como tu correo electrónico) si decides proporcionarlo voluntariamente al enviar comentarios o sugerencias.</li>
-            <li><strong>Juego limpio y ejecución local:</strong> El reparto de cartas es 100% aleatorio. La inteligencia artificial se ejecuta íntegramente en tu dispositivo y nunca ve tus cartas.</li>
-            <li><strong>Almacenamiento local:</strong> Todas tus estadísticas, partidas guardadas, ajustes y desbloqueos se guardan únicamente en la memoria de tu dispositivo (salvo, en el modo grupo, los datos temporales de la mesa compartidos por Wi-Fi local o, en modo online, mediante Firebase Realtime Database; ver apartado 4).</li>
-            <li><strong>Sin dinero real:</strong> Mindi Coat es un juego exclusivamente para entretenimiento. No incluye apuestas, dinero real ni premios.</li>
-        </ul>
-
-        <h2>2. Datos Almacenados Localmente</h2>
-        <p>La aplicación utiliza el almacenamiento interno local (vía <code>shared_preferences</code>) para guardar:</p>
-        <ul>
-            <li><strong>Progreso de partida:</strong> Estado de la ronda actual, bazas ganadas, dieces capturados y triunfo.</li>
-            <li><strong>Estadísticas del jugador:</strong> Manos jugadas, victorias, rachas, Mendikots y manos en blanco (whitewashes).</li>
-            <li><strong>Ajustes y preferencias:</strong> Idioma (14 idiomas soportados), estilo regional de reglas (Mindi, Mendikot, Dehla Pakad, Clásico), formato en parejas o individual, velocidad, modo de elección de triunfo (Band Hukum A/B, Corte, Corte a 5 cartas, Cantado, Aleatorio), sonido, música, vibración, baraja de 4 colores y tapetes seleccionados.</li>
-            <li><strong>Detección regional en el primer arranque (solo local):</strong> Al abrir la app por primera vez, lee únicamente en tu dispositivo los idiomas del sistema y, cuando está disponible sin pedir permisos adicionales, el país y código de operador de la SIM/red para aplicar automáticamente las reglas tradicionales de tu región. Esos códigos nunca salen del dispositivo.</li>
-            <li><strong>Recordatorios diarios opcionales:</strong> Si activas los recordatorios, la app usa el permiso opcional de notificaciones solo para avisos locales en tu dispositivo.</li>
-            <li><strong>Insignias y retos diarios:</strong> Logros conseguidos y retos completados.</li>
-        </ul>
-        <p><em>Estos datos locales nunca se transmiten a servidores externos. Si desinstalas la app o borras sus datos, se restablecerán.</em></p>
-
-        <h2>3. Servicios de Terceros</h2>
-        <p>Para ofrecer el juego gratis y gestionar la compra opcional para eliminar publicidad, se utilizan servicios de confianza:</p>
-        <ul>
-            <li><strong>Google AdMob:</strong> Muestra anuncios entre manos completadas para financiar el juego gratuito. En Europa, se gestiona el consentimiento mediante Google UMP. Puedes revocar o personalizar el consentimiento en cualquier momento desde <em>Ajustes &rarr; Privacidad y compras</em>.</li>
-            <li><strong>Google Play Billing y RevenueCat:</strong> Gestionan de forma segura la compra opcional «Quitar anuncios». Jarmsoft no tiene acceso en ningún momento a tus datos de pago ni tarjetas de crédito.</li>
-            <li><strong>Google Firebase (Crashlytics, Analytics y Remote Config):</strong> Recopilación anónima de fallos técnicos (Crashlytics), telemetría de rendimiento (Analytics) y <strong>Firebase Remote Config</strong> para ajustar parámetros del juego, anuncios y disponibilidad de funciones sin necesidad de actualizar la app.</li>
-            <li><strong>Formulario de comentarios y reportes de abuso (Google Cloud Firestore y Firebase Auth):</strong> Si decides enviar sugerencias o incidencias a través del formulario dentro de la app, o reportar abuso durante una partida online (almacenado en Firestore <code>/reports</code>), los datos y tu correo de contacto (opcional en comentarios) se transmiten y almacenan de forma segura en Google Cloud Firestore mediante una sesión de autenticación anónima de Firebase. Estos datos se usan exclusivamente para responder a tus comentarios, mejorar el juego y moderar abusos; nunca se comparten con terceros ni se usan para publicidad o marketing. Puedes solicitar la eliminación de cualquier mensaje o correo enviado escribiendo a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-            <li><strong>Servicios de Juegos de Google Play (opcional, Android):</strong> Puedes conectar de forma opcional tu cuenta de Google Play Games para sincronizar tu progreso (estadísticas, insignias, racha diaria y liga) mediante Juegos guardados, desbloquear logros y participar en marcadores. Es totalmente voluntario; Jarmsoft no almacena los datos de tu cuenta de Google y Google trata estos datos conforme a su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad</a>.</li>
-        </ul>
-
-        <h2>4. Jugar con Amigos (Modo Grupo)</h2>
-        <p>Mindi Coat permite jugar en la misma mesa con otras personas de dos formas opcionales: <strong>Wi-Fi local (sin internet)</strong> con amigos cercanos, u <strong>Online (Internet)</strong> mediante salas privadas y partida rápida.</p>
-        <h3>Wi-Fi local (sin internet)</h3>
-        <ul>
-            <li><strong>Cámara:</strong> solo se usa para leer el código QR de la mesa y entrar en ella. Las imágenes no se guardan ni se envían a ningún sitio.</li>
-            <li><strong>Red Wi-Fi local:</strong> el móvil del anfitrión crea una red Wi-Fi local que no necesita internet. También se puede usar una Wi-Fi que todos compartan. En modo Wi-Fi local, los datos de la partida viajan directamente entre los móviles de esa red local, sin pasar por servidores externos.</li>
-            <li><strong>Ubicación (solo en Android 8&ndash;12):</strong> se pide este permiso únicamente en esas versiones, porque Android lo exige para crear esa red local. La ubicación nunca se lee ni se guarda.</li>
-            <li><strong>«Dispositivos Wi-Fi cercanos» (Android 13 o superior):</strong> en estas versiones Android usa este permiso para conectar los móviles de la mesa.</li>
-            <li><strong>Notificación:</strong> mientras abres una mesa como anfitrión, aparece una notificación de «mesa abierta».</li>
-            <li><strong>Invitación por enlace:</strong> al entrar con un enlace se usa el <em>referrer</em> de instalación de Google Play, que la app lee una sola vez tras instalarse para buscar una invitación a una mesa, solo para unirse a esa mesa.</li>
-        </ul>
-        <h3>Online (Internet &mdash; Salas privadas y Partida rápida)</h3>
-        <ul>
-            <li><strong>Firebase Realtime Database y autenticación anónima:</strong> Las salas online y la partida rápida transmiten los mensajes a través de <strong>Firebase Realtime Database</strong> (región Singapur, <code>asia-southeast1</code>) mediante una sesión anónima de <strong>Firebase Auth</strong> (sin cuenta, correo ni contraseña).</li>
-            <li><strong>Datos efímeros transmitidos:</strong> Solo el apodo que elijas en salas privadas (o un nombre neutro en partida rápida), tu avatar, las jugadas de la partida, las reacciones rápidas y frases rápidas predefinidas (sin texto libre) y si el anfitrión tiene Pro en salas privadas (para mostrar una mesa sin anuncios a los invitados).</li>
-            <li><strong>Perfil online, amigos y bloqueos:</strong> Si utilizas las funciones sociales online, Firebase Realtime Database guarda tu perfil online anónimo (apodo y avatar), un código de amigo de 8 caracteres, tu lista de amigos, solicitudes pendientes, invitaciones directas a salas privadas (caducan automáticamente a los 5 minutos) y tu lista de jugadores bloqueados. Los rivales recientes se guardan únicamente en local en tu dispositivo (hasta 20 entradas). Puedes borrar de forma permanente todos tus datos online en cualquier momento desde <strong>Ajustes &rarr; Privacidad y compras &rarr; Borrar mis datos online</strong>.</li>
-            <li><strong>Salas temporales:</strong> Las salas online y las entradas de la cola de partida rápida son temporales y se eliminan automáticamente al cerrar la mesa o desconectarse.</li>
-            <li><strong>Reporte de abuso:</strong> Los jugadores pueden reportar apodos o comportamientos inadecuados en partidas online; el reporte se guarda en Cloud Firestore (<code>/reports</code>) únicamente para moderación.</li>
-        </ul>
-        <p>Si tienes dudas, escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h2>5. Derechos del Usuario y Controles de Privacidad</h2>
-        <p>Ofrecemos control total sobre tus opciones de privacidad directamente dentro de la aplicación y a través de los ajustes de tu sistema operativo:</p>
-
-        <div class="highlight-box">
-            <p><strong>Gestión del consentimiento (RGPD):</strong> Puedes revisar, actualizar o revocar tus preferencias de consentimiento de publicidad en cualquier momento dentro de la aplicación desde <strong>Ajustes &rarr; Privacidad y compras &rarr; Opciones de privacidad</strong>.</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Restablecer o eliminar el ID de publicidad de Android (AAID):</strong> Puedes gestionar o eliminar tu identificador publicitario en cualquier momento desde los ajustes de Android:</p>
-            <ul>
-                <li><strong>Android 12+:</strong> Ve a <em>Ajustes &rarr; Google &rarr; Todos los servicios &rarr; Anuncios</em> (o <em>Ajustes &rarr; Privacidad &rarr; Anuncios</em>) y selecciona <strong>«Eliminar ID de publicidad»</strong> o <strong>«Restablecer ID de publicidad»</strong>.</li>
-                <li><strong>Versiones anteriores de Android:</strong> Ve a <em>Ajustes &rarr; Google &rarr; Anuncios</em> y activa <strong>«Inhabilitar Personalización de Anuncios»</strong>.</li>
-            </ul>
-        </div>
-
-        <p><strong>Derechos RGPD / CCPA:</strong> Si resides en el EEE, Reino Unido, California u otra jurisdicción con normativas aplicables de privacidad de datos, tienes derecho a solicitar el acceso o la eliminación de los datos recopilados por los SDK de terceros, así como el derecho a rechazar el uso de tus datos para publicidad personalizada. Para ejercer cualquiera de estos derechos, contáctanos en <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h2>6. Privacidad de Menores (COPPA)</h2>
-        <p>Mindi Coat es un juego de cartas para todos los públicos y <strong>no está dirigido a menores de 13 años</strong> (o menores de 16 años en el EEE). No recopilamos conscientemente información personal de niños menores de 13 años. Si crees que un menor nos ha facilitado información personal, por favor ponte en contacto con nosotros de inmediato para que podamos tomar las medidas oportunas para eliminarla.</p>
-
-        <h2>7. Seguridad de los Datos</h2>
-        <p>Dado que los datos de juego residen estrictamente en tu dispositivo local (salvo, en el modo grupo, los datos temporales de la mesa compartidos por Wi-Fi local o mediante Firebase Realtime Database en modo online; ver apartado 4), están protegidos por el aislamiento de seguridad (sandbox) de Android. Todas las comunicaciones de red con los servicios de Google, Firebase y RevenueCat emplean cifrado seguro HTTPS / TLS conforme a los estándares actuales del sector.</p>
-
-        <h2>8. Cambios en esta Política</h2>
-        <p>Podemos actualizar esta Política de Privacidad periódicamente. Cualquier modificación se publicará en esta página con la fecha actualizada de «Última actualización».</p>
-
-        <div class="card">
-            <h2>9. Contacto</h2>
-            <p>Si tienes preguntas, sugerencias o solicitudes relativas a esta Política de Privacidad, puedes contactar con nosotros en:</p>
-            <div class="contact-box">
-                <p><strong>Desarrollador:</strong> Jarmsoft</p>
-                <p><strong>Juego:</strong> Mindi Coat: Mendikot Offline</p>
-                <p><strong>Correo electrónico:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ======================================================== -->
-    <!-- HINDI SUMMARY                                            -->
-    <!-- ======================================================== -->
-    <section id="hindi" class="lang-section" lang="hi">
-        <div class="summary-box">
-            <h2>गोपनीयता नीति (हिन्दी सारांश) &bull; Privacy Policy Summary</h2>
-            <p><strong>Mindi Coat: Mendikot Offline (मेंडीकोट)</strong> में आपका स्वागत है, जिसे <strong>Jarmsoft</strong> द्वारा विकसित किया गया है। हम आपकी गोपनीयता का पूरा सम्मान करते हैं।</p>
-            <ul>
-                <li><strong>कोई अनिवार्य व्यक्तिगत डेटा नहीं:</strong> ऐप का उपयोग करने के लिए किसी खाते, नाम या पासवर्ड की आवश्यकता नहीं है।</li>
-                <li><strong>ऑफ़लाइन गेमप्ले:</strong> कंप्यूटर के विरुद्ध खेल के सभी नियम, AI खिलाड़ी और कार्ड वितरण आपके फोन पर ही पूरी तरह से निष्पक्ष और ऑफ़लाइन चलते हैं (14 समर्थित भाषाओं में)। वैकल्पिक ग्रुप मोड दो तरह से चलता है: बिना इंटरनेट के स्थानीय Wi-Fi पर या इंटरनेट के माध्यम से ऑनलाइन।</li>
-                <li><strong>स्थानीय भंडारण व क्षेत्रीय नियम:</strong> आपकी जीत के आंकड़े, सेटिंग्स (14 भाषाएँ, स्थानीय नियम व 6 हुकुम/रंग तरीके) और अनलॉक की गई थीम केवल आपके फोन में सुरक्षित रहते हैं। पहली बार खोलने पर ऐप बिना किसी अतिरिक्त अनुमति के केवल फोन के भीतर SIM/नेटवर्क कोड से आपके क्षेत्र के नियम चुनती है; यह कोड कभी फोन से बाहर नहीं जाता। वैकल्पिक दैनिक रिमाइंडर के लिए सूचना अनुमति का उपयोग केवल स्थानीय रिमाइंडर के लिए होता है।</li>
-                <li><strong>दोस्तों के साथ खेलना — स्थानीय Wi-Fi (बिना इंटरनेट):</strong> कैमरा केवल मेज़ का QR कोड पढ़ने के लिए इस्तेमाल होता है; कोई तस्वीर सहेजी या कहीं भेजी नहीं जाती। स्थानीय Wi-Fi मोड में डेटा केवल उसी नेटवर्क पर मौजूद फ़ोनों के बीच सीधे जाता है। लोकेशन की अनुमति केवल Android 8 से 12 पर माँगी जाती है और लोकेशन कभी पढ़ी या सहेजी नहीं जाती; Android 13 और उससे ऊपर «आस-पास के Wi-Fi डिवाइस» की अनुमति इस्तेमाल होती है। मेज़ चलाते समय «मेज़ खुली है» की सूचना दिखती है। लिंक से न्योते में Google Play का इंस्टॉल रेफ़रर इस्तेमाल होता है, केवल उसी मेज़ से जुड़ने के लिए।</li>
-                <li><strong>ऑनलाइन खेल (इंटरनेट — निजी कमरे और क्विक मैच):</strong> ऑनलाइन कमरों और क्विक मैच के लिए <strong>Firebase Realtime Database</strong> (सिंगापुर क्षेत्र, <code>asia-southeast1</code>) और अनाम <strong>Firebase Auth</strong> का उपयोग होता है। केवल निजी कमरों में चुना गया उपनाम (या क्विक मैच में तटस्थ नाम), अवतार, खेल की चालें, त्वरित प्रतिक्रियाएँ (आइकन, बिना मुक्त पाठ के) और निजी कमरों में मेज़बान के Pro होने की जानकारी ही अस्थायी रूप से भेजी जाती है। कमरे अस्थायी होते हैं और बंद होने या डिस्कनेक्ट होने पर हट जाते हैं। यदि आप ऑनलाइन सामाजिक सुविधाओं (ऑनलाइन प्रोफ़ाइल, मित्र और ब्लॉक किए गए खिलाड़ी) का उपयोग करते हैं, तो वे Firebase Realtime Database में सहेजे जाते हैं और आप किसी भी समय <strong>सेटिंग्स &rarr; गोपनीयता</strong> से अपना ऑनलाइन डेटा स्थायी रूप से हटा सकते हैं। खिलाड़ी दुरुपयोग की रिपोर्ट कर सकते हैं (Firestore <code>/reports</code> में सुरक्षित)।</li>
-                <li><strong>वैकल्पिक फीडबैक, रिपोर्ट और Firebase सेवाएँ:</strong> ऐप में फीडबैक फॉर्म वैकल्पिक है और इसे Google Cloud Firestore (अनाम Firebase Auth) में सुरक्षित रखा जाता है। स्थिरता और सेटिंग्स के लिए Firebase Crashlytics, Analytics और <strong>Firebase Remote Config</strong> का उपयोग किया जाता है। आप jarmsoft@gmail.com पर लिखकर अपना फीडबैक कभी भी हटाने का अनुरोध कर सकते हैं।</li>
-                <li><strong>विज्ञापन (Google AdMob):</strong> खेल को निःशुल्क रखने के लिए हाथों के बीच में विज्ञापन दिखाए जाते हैं। खेल के दौरान कभी कोई बाधा नहीं डाली जाती।</li>
-                <li><strong>कोई वास्तविक धन नहीं:</strong> यह खेल केवल मनोरंजन के लिए है। इसमें कोई सट्टेबाजी, जुआ या वास्तविक नकद पुरस्कार नहीं है।</li>
-                <li><strong>संपर्क:</strong> किसी भी प्रश्न के लिए हमें <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a> पर ईमेल करें।</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- ======================================================== -->
-    <!-- FRENCH SUMMARY                                           -->
-    <!-- ======================================================== -->
-    <section id="francais" class="lang-section" lang="fr">
-        <div class="summary-box">
-            <h2>Résumé en français &bull; Politique de confidentialité</h2>
-            <p>Bienvenue sur <strong>Mindi Coat: Mendikot Offline</strong>, développé par <strong>Jarmsoft</strong>. Nous respectons votre vie privée.</p>
-            <ul>
-                <li><strong>Aucune obligation de données personnelles :</strong> Aucun compte ni mot de passe requis pour jouer.</li>
-                <li><strong>Jeu équitable et hors ligne :</strong> L'IA fonctionne entièrement en local sur votre appareil (disponible en 14 langues) et le jeu est 100% équitable. Le mode groupe facultatif fonctionne en <strong>Wi-Fi local (sans internet)</strong> ou en <strong>ligne (Internet)</strong>.</li>
-                <li><strong>Stockage local :</strong> Toutes vos statistiques et préférences sont stockées uniquement sur votre appareil (sauf, en mode groupe/en ligne, les données temporaires de la table ; voir ci-dessous).</li>
-                <li><strong>Jouer entre amis &mdash; Wi-Fi local (sans internet) :</strong> La caméra sert uniquement à lire le code QR de la table ; aucune image n'est enregistrée ni envoyée. En Wi-Fi local, les messages de jeu circulent directement entre les téléphones du réseau local sans passer par un serveur externe. L'autorisation de localisation n'est demandée que sur Android 8 à 12 et la position n'est jamais lue ni enregistrée ; sur Android 13 et versions ultérieures, l'autorisation « Appareils Wi-Fi à proximité » est utilisée. Une notification « table ouverte » s'affiche pendant que vous hébergez une table. L'invitation par lien utilise le <em>referrer</em> d'installation de Google Play uniquement pour rejoindre cette table.</li>
-                <li><strong>Mode en ligne (Internet &mdash; salons privés et partie rapide) :</strong> Les salons en ligne et la partie rapide transitent par <strong>Firebase Realtime Database</strong> (région Singapour, <code>asia-southeast1</code>) avec une session <strong>Firebase Auth</strong> anonyme. Seules des données éphémères circulent : le pseudo choisi en salon privé (ou un nom neutre en partie rapide), l'avatar, les coups de jeu, les réactions rapides (icônes sans texte libre) et le statut Pro de l'hôte en salon privé. Les salons sont temporaires et supprimés à la fermeture ou à la déconnexion. Si vous utilisez les fonctions sociales en ligne (profil en ligne, amis et blocages), ces données sont stockées dans Firebase Realtime Database et vous pouvez supprimer vos données en ligne à tout moment depuis <strong>Paramètres &rarr; Confidentialité</strong>. Les joueurs peuvent signaler un abus (enregistré dans Firestore <code>/reports</code>).</li>
-                <li><strong>Commentaires facultatifs et services Firebase :</strong> Le formulaire de commentaires est totalement optionnel et stocké dans Google Cloud Firestore via une session Firebase anonyme. Nous utilisons également Firebase Crashlytics, Analytics et <strong>Firebase Remote Config</strong> pour la stabilité et les réglages à distance. Vous pouvez demander la suppression de vos messages à tout moment à jarmsoft@gmail.com.</li>
-                <li><strong>Publicité et achats :</strong> Google AdMob diffuse des annonces entre les manches. L'achat optionnel « Supprimer les pubs » est traité en toute sécurité par Google Play.</li>
-                <li><strong>Contact :</strong> Pour toute question, écrivez-nous à <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-            </ul>
-        </div>
-    </section>
-
-    <div class="footer">
-        <p>&copy; 2026 Jarmsoft. All rights reserved. &bull; Mindi Coat &bull; <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
-</div>
+  </header>
 
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Mindi Coat</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">Mindi Coat</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-mindicoat.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Optional Multiplayer Sessions</a></li>
+              <li><a href="#sec-en-4">4. Advertising and Consent (Google AdMob)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. Optional User Feedback</a></li>
+              <li><a href="#sec-en-7">7. Google Play Games Services (Optional)</a></li>
+              <li><a href="#sec-en-8">8. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-9">9. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-10">10. Children’s Privacy</a></li>
+              <li><a href="#sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-12">12. Changes to This Policy</a></li>
+              <li><a href="#sec-en-13">13. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — Mindi Coat | JarmSoft" data-description="Privacy Policy for Mindi Coat by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to Mindi Coat, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+            <p>By using Mindi Coat, you agree to the practices described in this policy.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>Mindi Coat does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.</p>
+            <p>JarmSoft does not operate user-profile servers and does not upload your local records to our own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Optional Multiplayer Sessions</h2>
+            <p>Mindi Coat can be played offline. If you choose to join or host an optional multiplayer session with other players, only the minimal technical session data and display name you choose are exchanged while the match is active. Active match state is not retained after the game ends; where optional social or leaderboard features are enabled, only minimal pseudonymous identifiers needed to operate them are stored.</p>
+            <p>Optional local multiplayer may request camera permission solely to scan table QR codes and system local-network permissions to discover nearby devices. Neither camera images nor location data are stored or transmitted.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob)</h2>
+            <p>Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.</li>
+              <li>You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</h2>
+            <p>We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Optional User Feedback</h2>
+            <p>If you voluntarily send a comment, suggestion, or issue report from inside the application, only the message you submit and basic technical context needed to investigate it are processed.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Google Play Games Services (Optional)</h2>
+            <p>If you choose to sign in to Google Play Games Services, Google manages your player profile, achievements, or leaderboards according to Google’s Privacy Policy. Signing in is optional.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. In-App Purchases and Subscriptions</h2>
+            <p>Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.</p>
+            <p>JarmSoft never receives, accesses, or stores your payment card details or billing credentials.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Data Security, Retention, and Deletion</h2>
+            <p>Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.</p>
+            <p>Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Children’s Privacy</h2>
+            <p>Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.</p>
+            <p>Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+            <p>JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email.</p>
+          </section>
+          <section aria-labelledby="sec-en-12">
+            <h2 id="sec-en-12">12. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-13">
+            <h2 id="sec-en-13">13. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — Mindi Coat | JarmSoft" data-description="Política de privacidad de Mindi Coat, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a Mindi Coat, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.</p>
+            <p>Al utilizar Mindi Coat, aceptas las prácticas descritas en esta política.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>Mindi Coat no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.</p>
+            <p>JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Partidas multijugador opcionales</h2>
+            <p>Mindi Coat se puede utilizar sin conexión. Si decides crear o unirte a una partida multijugador opcional, únicamente se intercambian los datos técnicos mínimos de sesión y el alias que elijas mientras dura la partida. El estado de la partida no se conserva al finalizar; si la app ofrece funciones sociales o clasificaciones opcionales, solo se guardan los identificadores técnicos seudónimos mínimos necesarios para su funcionamiento.</p>
+            <p>El modo multijugador local opcional puede solicitar permiso de cámara únicamente para escanear códigos QR de mesa y permisos de red local del sistema para detectar dispositivos cercanos. No se almacenan ni transmiten imágenes ni datos de ubicación.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y consentimiento (Google AdMob)</h2>
+            <p>Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.</li>
+              <li>Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica anónima (Firebase)</h2>
+            <p>Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Comentarios voluntarios del usuario</h2>
+            <p>Si decides enviar voluntariamente un comentario, sugerencia o aviso de incidencia desde la aplicación, únicamente se trata el mensaje que envías junto con el contexto técnico básico necesario para atenderlo.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Google Play Games Services (opcional)</h2>
+            <p>Si decides iniciar sesión con Google Play Games Services, Google gestiona tu perfil de jugador, logros o clasificaciones conforme a la Política de privacidad de Google. Este inicio de sesión es opcional.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Compras integradas y suscripciones</h2>
+            <p>Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.</p>
+            <p>JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Seguridad, conservación y borrado de datos</h2>
+            <p>Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.</p>
+            <p>Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Privacidad de menores</h2>
+            <p>Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Tus derechos de privacidad (RGPD y CCPA)</h2>
+            <p>Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.</p>
+            <p>Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.</p>
+            <p>JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-12">
+            <h2 id="sec-es-12">12. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada.</p>
+          </section>
+          <section aria-labelledby="sec-es-13">
+            <h2 id="sec-es-13">13. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — Mindi Coat | JarmSoft" data-description="Política de privacidade de Mindi Coat, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se à aplicação Mindi Coat, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.</p>
+            <p>Ao utilizar Mindi Coat, concorda com as práticas descritas nesta política.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Informação guardada no seu dispositivo</h2>
+            <p>Mindi Coat não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.</p>
+            <p>A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Sessões multijogador opcionais</h2>
+            <p>Mindi Coat pode ser utilizado sem ligação à internet. Se optar por criar ou participar numa sessão multijogador opcional, apenas são trocados os dados técnicos mínimos da sessão e o nome de exibição escolhido enquanto a partida decorre. O estado da partida não é mantido após o término; quando existam funcionalidades sociais ou classificações opcionais, apenas são guardados os identificadores técnicos pseudónimos mínimos necessários.</p>
+            <p>O modo multijogador local opcional pode solicitar permissão de câmara apenas para ler códigos QR de mesa e permissões de rede local do sistema para detetar dispositivos próximos. Não são guardadas nem transmitidas imagens nem dados de localização.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e consentimento (Google AdMob)</h2>
+            <p>As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios.</p>
+            <ul>
+              <li>No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.</li>
+              <li>Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade da Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Definições de anúncios da Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e analítica anónima (Firebase)</h2>
+            <p>Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidade e segurança do Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Comentários voluntários do utilizador</h2>
+            <p>Se enviar voluntariamente um comentário, sugestão ou relatório de problema a partir da aplicação, apenas são tratados a mensagem enviada e o contexto técnico básico necessário para análise.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Google Play Games Services (opcional)</h2>
+            <p>Se optar por iniciar sessão no Google Play Games Services, a Google gere o seu perfil de jogador, conquistas ou classificações de acordo com a Política de privacidade da Google. O início de sessão é opcional.</p>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Compras na aplicação e subscrições</h2>
+            <p>As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.</p>
+            <p>A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidade da RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Segurança, retenção e eliminação de dados</h2>
+            <p>As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.</p>
+            <p>Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção.</p>
+          </section>
+          <section aria-labelledby="sec-pt-10">
+            <h2 id="sec-pt-10">10. Privacidade de menores</h2>
+            <p>As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato.</p>
+          </section>
+          <section aria-labelledby="sec-pt-11">
+            <h2 id="sec-pt-11">11. Os seus direitos de privacidade (RGPD e CCPA)</h2>
+            <p>Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.</p>
+            <p>Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.</p>
+            <p>A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-pt-12">
+            <h2 id="sec-pt-12">12. Alterações a esta política</h2>
+            <p>Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista.</p>
+          </section>
+          <section aria-labelledby="sec-pt-13">
+            <h2 id="sec-pt-13">13. Contacto</h2>
+            <p>Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — Mindi Coat | JarmSoft" data-description="Politique de confidentialité de Mindi Coat, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>La présente Politique de confidentialité s’applique à Mindi Coat, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.</p>
+            <p>En utilisant Mindi Coat, vous acceptez les pratiques décrites dans cette politique.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Informations stockées sur votre appareil</h2>
+            <p>Mindi Coat ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.</p>
+            <p>JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Sessions multijoueurs optionnelles</h2>
+            <p>Mindi Coat fonctionne hors ligne. Si vous choisissez de créer ou rejoindre une session multijoueur optionnelle, seules les données techniques minimales de session et le pseudonyme choisi sont échangés pendant la partie. L’état de la partie n’est pas conservé après la fin ; lorsque des fonctionnalités sociales ou classements optionnels sont utilisés, seuls les identifiants techniques pseudonymisés strictement nécessaires sont conservés.</p>
+            <p>Le mode multijoueur local optionnel peut demander l’accès à l’appareil photo uniquement pour scanner des codes QR de table ainsi que les autorisations réseau local du système. Aucune image ni donnée de localisation n’est enregistrée ni transmise.</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Publicité et consentement (Google AdMob)</h2>
+            <p>Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces.</p>
+            <ul>
+              <li>Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.</li>
+              <li>Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Diagnostics et statistiques anonymes (Firebase)</h2>
+            <p>Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Confidentialité et sécurité Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Retours volontaires de l’utilisateur</h2>
+            <p>Si vous envoyez volontairement un commentaire, une suggestion ou un signalement depuis l’application, seuls votre message et le contexte technique minimal nécessaire à son traitement sont utilisés.</p>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Google Play Jeux (optionnel)</h2>
+            <p>Si vous choisissez de vous connecter à Google Play Jeux, Google gère votre profil joueur, vos succès ou classements conformément à sa Politique de confidentialité. Cette connexion reste facultative.</p>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Achats intégrés et abonnements</h2>
+            <p>Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.</p>
+            <p>JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Sécurité, conservation et suppression</h2>
+            <p>Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.</p>
+            <p>Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-10">
+            <h2 id="sec-fr-10">10. Protection des mineurs</h2>
+            <p>Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement.</p>
+          </section>
+          <section aria-labelledby="sec-fr-11">
+            <h2 id="sec-fr-11">11. Vos droits (RGPD et CCPA)</h2>
+            <p>Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.</p>
+            <p>Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.</p>
+            <p>JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-fr-12">
+            <h2 id="sec-fr-12">12. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page.</p>
+          </section>
+          <section aria-labelledby="sec-fr-13">
+            <h2 id="sec-fr-13">13. Contact</h2>
+            <p>Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-mindicoat.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,1197 @@
+{
+  "langs": ["en", "es", "pt", "fr"],
+  "updated": {
+    "en": "December 2026",
+    "es": "Diciembre de 2026",
+    "pt": "Dezembro de 2026",
+    "fr": "Décembre 2026"
+  },
+  "ui": {
+    "en": {
+      "privacy_doc": "Privacy Policy",
+      "terms_doc": "Terms of Use",
+      "general_privacy_doc": "General Privacy Policy",
+      "general_title": "JarmSoft Applications",
+      "meta_privacy_desc": "Privacy Policy for {app_name} by JarmSoft.",
+      "meta_terms_desc": "Terms of Use for {app_name} by JarmSoft.",
+      "meta_general_desc": "General Privacy Policy for Android applications developed by JarmSoft.",
+      "contact_prompt": "Questions about this document? Write to JarmSoft:"
+    },
+    "es": {
+      "privacy_doc": "Política de privacidad",
+      "terms_doc": "Términos de uso",
+      "general_privacy_doc": "Política de privacidad general",
+      "general_title": "Aplicaciones de JarmSoft",
+      "meta_privacy_desc": "Política de privacidad de {app_name}, desarrollada por JarmSoft.",
+      "meta_terms_desc": "Términos de uso de {app_name}, desarrollada por JarmSoft.",
+      "meta_general_desc": "Política de privacidad general de las aplicaciones Android de JarmSoft.",
+      "contact_prompt": "¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:"
+    },
+    "pt": {
+      "privacy_doc": "Política de privacidade",
+      "terms_doc": "Termos de uso",
+      "general_privacy_doc": "Política de privacidade geral",
+      "general_title": "Aplicações da JarmSoft",
+      "meta_privacy_desc": "Política de privacidade de {app_name}, desenvolvida pela JarmSoft.",
+      "meta_terms_desc": "Termos de uso de {app_name}, desenvolvida pela JarmSoft.",
+      "meta_general_desc": "Política de privacidade geral das aplicações Android da JarmSoft.",
+      "contact_prompt": "Tem alguma questão sobre este documento? Contacte a JarmSoft:"
+    },
+    "fr": {
+      "privacy_doc": "Politique de confidentialité",
+      "terms_doc": "Conditions d’utilisation",
+      "general_privacy_doc": "Politique de confidentialité générale",
+      "general_title": "Applications JarmSoft",
+      "meta_privacy_desc": "Politique de confidentialité de {app_name}, développée par JarmSoft.",
+      "meta_terms_desc": "Conditions d’utilisation de {app_name}, développée par JarmSoft.",
+      "meta_general_desc": "Politique de confidentialité générale des applications Android de JarmSoft.",
+      "contact_prompt": "Une question sur ce document ? Contactez JarmSoft :"
+    }
+  },
+  "privacy_sections": {
+    "intro_general": {
+      "en": {
+        "title": "Overview",
+        "paragraphs": [
+          "JarmSoft develops and publishes mobile applications. This general Privacy Policy explains how information is handled across our applications when no app-specific policy states otherwise.",
+          "Our applications are built with a privacy-by-design approach: we do not require mandatory user registration or collect directly identifiable personal details such as your name or postal address to use core features."
+        ]
+      },
+      "es": {
+        "title": "Introducción",
+        "paragraphs": [
+          "JarmSoft desarrolla y publica aplicaciones móviles. Esta Política de privacidad general explica cómo se trata la información en nuestras aplicaciones cuando una política específica no disponga otra cosa.",
+          "Nuestras aplicaciones están diseñadas con respeto a la privacidad por defecto: no exigimos registro obligatorio ni solicitamos datos personales directamente identificables, como nombre o dirección postal, para utilizar las funciones principales."
+        ]
+      },
+      "pt": {
+        "title": "Introdução",
+        "paragraphs": [
+          "A JarmSoft desenvolve e publica aplicações móveis. Esta Política de privacidade geral explica como a informação é tratada nas nossas aplicações quando não existir uma política específica diferente.",
+          "As nossas aplicações respeitam a privacidade desde a conceção: não exigimos registo obrigatório nem recolhemos dados pessoais diretamente identificáveis, como nome ou morada, para utilizar as funcionalidades principais."
+        ]
+      },
+      "fr": {
+        "title": "Présentation",
+        "paragraphs": [
+          "JarmSoft développe et publie des applications mobiles. La présente Politique de confidentialité générale explique comment les informations sont traitées dans nos applications, sauf mention spécifique propre à une application.",
+          "Nos applications respectent la confidentialité dès leur conception : aucune inscription obligatoire n’est requise et nous ne demandons pas de données directement identifiantes (telles que votre nom ou adresse postale) pour utiliser les fonctions essentielles."
+        ]
+      }
+    },
+    "intro": {
+      "en": {
+        "title": "Overview",
+        "paragraphs": [
+          "This Privacy Policy applies to {app_name}, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.",
+          "By using {app_name}, you agree to the practices described in this policy."
+        ]
+      },
+      "es": {
+        "title": "Introducción",
+        "paragraphs": [
+          "Esta Política de privacidad se aplica a {app_name}, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.",
+          "Al utilizar {app_name}, aceptas las prácticas descritas en esta política."
+        ]
+      },
+      "pt": {
+        "title": "Introdução",
+        "paragraphs": [
+          "Esta Política de privacidade aplica-se à aplicação {app_name}, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.",
+          "Ao utilizar {app_name}, concorda com as práticas descritas nesta política."
+        ]
+      },
+      "fr": {
+        "title": "Présentation",
+        "paragraphs": [
+          "La présente Politique de confidentialité s’applique à {app_name}, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.",
+          "En utilisant {app_name}, vous acceptez les pratiques décrites dans cette politique."
+        ]
+      }
+    },
+    "local_first": {
+      "en": {
+        "title": "Information Stored on Your Device",
+        "paragraphs": [
+          "{app_name} does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.",
+          "JarmSoft does not operate user-profile servers and does not upload your local records to our own servers."
+        ]
+      },
+      "es": {
+        "title": "Información almacenada en tu dispositivo",
+        "paragraphs": [
+          "{app_name} no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.",
+          "JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios."
+        ]
+      },
+      "pt": {
+        "title": "Informação guardada no seu dispositivo",
+        "paragraphs": [
+          "{app_name} não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.",
+          "A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios."
+        ]
+      },
+      "fr": {
+        "title": "Informations stockées sur votre appareil",
+        "paragraphs": [
+          "{app_name} ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.",
+          "JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs."
+        ]
+      }
+    },
+    "health_connect": {
+      "en": {
+        "title": "Health Data and Health Connect",
+        "paragraphs": [
+          "{app_name} interacts with your device’s native health platform (Health Connect or Google Fit, where available) only after you grant explicit system permissions."
+        ],
+        "bullets": [
+          "Health and activity records are processed locally on your device and written or read strictly to perform the synchronization you request.",
+          "JarmSoft does not transmit, sell, or store your health data on external servers, nor use health data for advertising.",
+          "You can review or revoke Health Connect permissions at any time from your Android system settings."
+        ]
+      },
+      "es": {
+        "title": "Datos de salud y Health Connect",
+        "paragraphs": [
+          "{app_name} interactúa con la plataforma nativa de salud de tu dispositivo (Health Connect o Google Fit, según disponibilidad) únicamente tras tu permiso explícito en el sistema."
+        ],
+        "bullets": [
+          "Los registros de salud y actividad se procesan de forma local en tu dispositivo y se leen o escriben exclusivamente para realizar la sincronización que solicitas.",
+          "JarmSoft no transmite, vende ni almacena tus datos de salud en servidores externos, ni los utiliza con fines publicitarios.",
+          "Puedes revisar o revocar los permisos de Health Connect en cualquier momento desde los ajustes del sistema Android."
+        ]
+      },
+      "pt": {
+        "title": "Dados de saúde e Health Connect",
+        "paragraphs": [
+          "{app_name} interage com a plataforma nativa de saúde do seu dispositivo (Health Connect ou Google Fit, conforme disponibilidade) apenas após a sua permissão explícita no sistema."
+        ],
+        "bullets": [
+          "Os registos de saúde e atividade são processados localmente no seu dispositivo e lidos ou gravados exclusivamente para realizar a sincronização solicitada.",
+          "A JarmSoft não transmite, vende nem armazena os seus dados de saúde em servidores externos, nem os utiliza para publicidade.",
+          "Pode rever ou revogar as permissões do Health Connect a qualquer momento nas definições do sistema Android."
+        ]
+      },
+      "fr": {
+        "title": "Données de santé et Health Connect",
+        "paragraphs": [
+          "{app_name} interagit avec la plateforme de santé native de votre appareil (Health Connect ou Google Fit, selon disponibilité) uniquement après votre autorisation explicite."
+        ],
+        "bullets": [
+          "Les données de santé et d’activité sont traitées localement sur votre appareil, uniquement pour assurer la synchronisation que vous demandez.",
+          "JarmSoft ne transmet, ne vend et ne stocke jamais vos données de santé sur des serveurs externes, et ne les utilise pas à des fins publicitaires.",
+          "Vous pouvez modifier ou révoquer les autorisations Health Connect à tout moment dans les paramètres Android."
+        ]
+      }
+    },
+    "camera_media": {
+      "en": {
+        "title": "Camera, Photos, and Device Files",
+        "paragraphs": [
+          "Permissions for camera, photos, media, or files are requested only when you choose to use a feature that requires them (such as capturing an image, selecting files, or managing local backups)."
+        ],
+        "bullets": [
+          "Images and files are processed locally on your device and are not uploaded to JarmSoft servers.",
+          "You can deny or revoke these permissions at any time in your device settings."
+        ]
+      },
+      "es": {
+        "title": "Cámara, fotos y archivos del dispositivo",
+        "paragraphs": [
+          "Los permisos de cámara, fotos, contenido multimedia o archivos se solicitan únicamente cuando decides utilizar una función que los necesita (como capturar una imagen, seleccionar archivos o gestionar copias locales)."
+        ],
+        "bullets": [
+          "Las imágenes y archivos se procesan localmente en tu dispositivo y no se suben a servidores de JarmSoft.",
+          "Puedes denegar o revocar estos permisos en cualquier momento desde los ajustes del dispositivo."
+        ]
+      },
+      "pt": {
+        "title": "Câmara, fotos e ficheiros do dispositivo",
+        "paragraphs": [
+          "As permissões de câmara, fotos, multimédia ou ficheiros são solicitadas apenas quando escolhe utilizar uma funcionalidade que delas necessita (como captar uma imagem, selecionar ficheiros ou gerir cópias locais)."
+        ],
+        "bullets": [
+          "As imagens e ficheiros são processados localmente no seu dispositivo e não são enviados para servidores da JarmSoft.",
+          "Pode recusar ou revogar estas permissões a qualquer momento nas definições do dispositivo."
+        ]
+      },
+      "fr": {
+        "title": "Appareil photo, photos et fichiers",
+        "paragraphs": [
+          "Les autorisations d’accès à l’appareil photo, aux photos, aux médias ou aux fichiers sont demandées uniquement lorsque vous utilisez une fonctionnalité qui le nécessite."
+        ],
+        "bullets": [
+          "Les images et fichiers sont traités localement sur votre appareil et ne sont pas transférés sur des serveurs de JarmSoft.",
+          "Vous pouvez refuser ou révoquer ces autorisations à tout moment dans les paramètres de votre appareil."
+        ]
+      }
+    },
+    "cloud_transient": {
+      "en": {
+        "title": "Optional Cloud Processing",
+        "paragraphs": [
+          "If you explicitly choose to use an optional cloud-assisted document feature, only the item you select is transmitted over an encrypted connection to an external cloud infrastructure provider for temporary processing to return the requested result and is not retained permanently by JarmSoft. Minimal technical checks may be used to protect optional cloud features against automated abuse."
+        ]
+      },
+      "es": {
+        "title": "Procesamiento opcional en la nube",
+        "paragraphs": [
+          "Si decides utilizar de forma explícita una función opcional asistida en la nube para un documento, únicamente se transmite de forma cifrada el elemento seleccionado a un proveedor externo de infraestructura en la nube para su procesamiento transitorio y devolución del resultado, sin conservación permanente por parte de JarmSoft. Pueden aplicarse comprobaciones técnicas mínimas para proteger estas funciones frente a usos automatizados abusivos."
+        ]
+      },
+      "pt": {
+        "title": "Processamento opcional na nuvem",
+        "paragraphs": [
+          "Se optar explicitamente por utilizar uma funcionalidade opcional na nuvem para um documento, apenas o elemento selecionado é transmitido de forma cifrada a um fornecedor externo de infraestrutura na nuvem para processamento temporário e devolução do resultado, sem retenção permanente pela JarmSoft. Podem ser usadas verificações técnicas mínimas para proteger o serviço contra uso abusivo automatizado."
+        ]
+      },
+      "fr": {
+        "title": "Traitement optionnel dans le cloud",
+        "paragraphs": [
+          "Si vous choisissez explicitement d’utiliser une fonctionnalité optionnelle d’analyse dans le cloud pour un document, seul l’élément sélectionné est transmis de manière chiffrée à un prestataire externe d’infrastructure cloud le temps de renvoyer le résultat, sans conservation permanente par JarmSoft. Des contrôles techniques minimaux peuvent être appliqués pour prévenir les abus automatisés."
+        ]
+      }
+    },
+    "local_files": {
+      "en": {
+        "title": "Local File Processing",
+        "paragraphs": [
+          "Files you open, edit, or export with {app_name} are processed locally on your device. JarmSoft does not upload your activity or route files to its own servers."
+        ]
+      },
+      "es": {
+        "title": "Procesamiento local de archivos",
+        "paragraphs": [
+          "Los archivos que abres, editas o exportas con {app_name} se procesan de forma local en tu dispositivo. JarmSoft no sube tus archivos de actividad o rutas a servidores propios."
+        ]
+      },
+      "pt": {
+        "title": "Processamento local de ficheiros",
+        "paragraphs": [
+          "Os ficheiros que abre, edita ou exporta com {app_name} são processados localmente no seu dispositivo. A JarmSoft não envia os seus ficheiros de atividade ou percursos para servidores próprios."
+        ]
+      },
+      "fr": {
+        "title": "Traitement local des fichiers",
+        "paragraphs": [
+          "Les fichiers que vous ouvrez, modifiez ou exportez avec {app_name} sont traités localement sur votre appareil. JarmSoft n’envoie pas vos fichiers d’activité ou d’itinéraire vers ses propres serveurs."
+        ]
+      }
+    },
+    "multiplayer": {
+      "en": {
+        "title": "Optional Multiplayer Sessions",
+        "paragraphs": [
+          "{app_name} can be played offline. If you choose to join or host an optional multiplayer session with other players, only the minimal technical session data and display name you choose are exchanged while the match is active. Active match state is not retained after the game ends; where optional social or leaderboard features are enabled, only minimal pseudonymous identifiers needed to operate them are stored.",
+          "Optional local multiplayer may request camera permission solely to scan table QR codes and system local-network permissions to discover nearby devices. Neither camera images nor location data are stored or transmitted."
+        ]
+      },
+      "es": {
+        "title": "Partidas multijugador opcionales",
+        "paragraphs": [
+          "{app_name} se puede utilizar sin conexión. Si decides crear o unirte a una partida multijugador opcional, únicamente se intercambian los datos técnicos mínimos de sesión y el alias que elijas mientras dura la partida. El estado de la partida no se conserva al finalizar; si la app ofrece funciones sociales o clasificaciones opcionales, solo se guardan los identificadores técnicos seudónimos mínimos necesarios para su funcionamiento.",
+          "El modo multijugador local opcional puede solicitar permiso de cámara únicamente para escanear códigos QR de mesa y permisos de red local del sistema para detectar dispositivos cercanos. No se almacenan ni transmiten imágenes ni datos de ubicación."
+        ]
+      },
+      "pt": {
+        "title": "Sessões multijogador opcionais",
+        "paragraphs": [
+          "{app_name} pode ser utilizado sem ligação à internet. Se optar por criar ou participar numa sessão multijogador opcional, apenas são trocados os dados técnicos mínimos da sessão e o nome de exibição escolhido enquanto a partida decorre. O estado da partida não é mantido após o término; quando existam funcionalidades sociais ou classificações opcionais, apenas são guardados os identificadores técnicos pseudónimos mínimos necessários.",
+          "O modo multijogador local opcional pode solicitar permissão de câmara apenas para ler códigos QR de mesa e permissões de rede local do sistema para detetar dispositivos próximos. Não são guardadas nem transmitidas imagens nem dados de localização."
+        ]
+      },
+      "fr": {
+        "title": "Sessions multijoueurs optionnelles",
+        "paragraphs": [
+          "{app_name} fonctionne hors ligne. Si vous choisissez de créer ou rejoindre une session multijoueur optionnelle, seules les données techniques minimales de session et le pseudonyme choisi sont échangés pendant la partie. L’état de la partie n’est pas conservé après la fin ; lorsque des fonctionnalités sociales ou classements optionnels sont utilisés, seuls les identifiants techniques pseudonymisés strictement nécessaires sont conservés.",
+          "Le mode multijoueur local optionnel peut demander l’accès à l’appareil photo uniquement pour scanner des codes QR de table ainsi que les autorisations réseau local du système. Aucune image ni donnée de localisation n’est enregistrée ni transmise."
+        ]
+      }
+    },
+    "financial_policy": {
+      "en": {
+        "title": "Financial Services Statement",
+        "paragraphs": [
+          "{app_name} is strictly a standalone mathematical calculation and simulation tool for informational purposes.",
+          "JarmSoft is not a bank, lender, or financial broker. The application does not offer, arrange, or facilitate personal loans, mortgages, or credit products, and does not collect banking, income, or credit application data."
+        ]
+      },
+      "es": {
+        "title": "Declaración sobre servicios financieros",
+        "paragraphs": [
+          "{app_name} es exclusivamente una herramienta independiente de cálculo y simulación matemática con fines informativos.",
+          "JarmSoft no es una entidad bancaria, prestamista ni intermediario financiero. La aplicación no ofrece, gestiona ni facilita préstamos personales, hipotecas ni créditos, y no recopila datos bancarios, de ingresos ni solicitudes de financiación."
+        ]
+      },
+      "pt": {
+        "title": "Declaração sobre serviços financeiros",
+        "paragraphs": [
+          "{app_name} é estritamente uma ferramenta independente de cálculo e simulação matemática para fins informativos.",
+          "A JarmSoft não é um banco, entidade credora nem intermediário financeiro. A aplicação não oferece, gere nem facilita empréstimos, créditos habitação ou produtos de crédito, e não recolhe dados bancários ou pedidos de financiamento."
+        ]
+      },
+      "fr": {
+        "title": "Déclaration relative aux services financiers",
+        "paragraphs": [
+          "{app_name} est exclusivement un outil autonome de calcul et de simulation mathématique à but informatif.",
+          "JarmSoft n’est ni une banque, ni un prêteur, ni un courtier financier. L’application ne propose, n’organise et ne facilite aucun prêt ou crédit, et ne collecte aucune donnée bancaire ni demande de financement."
+        ]
+      }
+    },
+    "public_reference_data": {
+      "en": {
+        "title": "Public Reference Data",
+        "paragraphs": [
+          "To keep reference figures up to date, {app_name} may fetch publicly available financial reference indicators over an encrypted connection without sending personal information."
+        ]
+      },
+      "es": {
+        "title": "Datos públicos de referencia",
+        "paragraphs": [
+          "Para mantener actualizados los valores de referencia, {app_name} puede consultar indicadores financieros públicos mediante conexión cifrada sin enviar datos personales."
+        ]
+      },
+      "pt": {
+        "title": "Dados públicos de referência",
+        "paragraphs": [
+          "Para manter atualizados os valores de referência, {app_name} pode consultar indicadores financeiros públicos através de ligação cifrada, sem enviar dados pessoais."
+        ]
+      },
+      "fr": {
+        "title": "Données publiques de référence",
+        "paragraphs": [
+          "Pour tenir à jour les indicateurs de référence, {app_name} peut consulter des données financières publiques via une connexion chiffrée, sans transmettre aucune donnée personnelle."
+        ]
+      }
+    },
+    "ads_admob": {
+      "en": {
+        "title": "Advertising and Consent (Google AdMob)",
+        "paragraphs": [
+          "Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics."
+        ],
+        "bullets": [
+          "In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.",
+          "You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings."
+        ],
+        "links": [
+          { "label": "Google Privacy Policy", "href": "https://policies.google.com/privacy" },
+          { "label": "Google Ad Settings", "href": "https://myadcenter.google.com/" }
+        ]
+      },
+      "es": {
+        "title": "Publicidad y consentimiento (Google AdMob)",
+        "paragraphs": [
+          "Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios."
+        ],
+        "bullets": [
+          "En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.",
+          "Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo."
+        ],
+        "links": [
+          { "label": "Política de privacidad de Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Configuración de anuncios de Google", "href": "https://myadcenter.google.com/" }
+        ]
+      },
+      "pt": {
+        "title": "Publicidade e consentimento (Google AdMob)",
+        "paragraphs": [
+          "As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios."
+        ],
+        "bullets": [
+          "No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.",
+          "Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo."
+        ],
+        "links": [
+          { "label": "Política de privacidade da Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Definições de anúncios da Google", "href": "https://myadcenter.google.com/" }
+        ]
+      },
+      "fr": {
+        "title": "Publicité et consentement (Google AdMob)",
+        "paragraphs": [
+          "Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces."
+        ],
+        "bullets": [
+          "Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.",
+          "Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil."
+        ],
+        "links": [
+          { "label": "Politique de confidentialité de Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Paramètres des annonces Google", "href": "https://myadcenter.google.com/" }
+        ]
+      }
+    },
+    "no_ads": {
+      "en": {
+        "title": "No Advertising",
+        "paragraphs": [
+          "{app_name} does not display third-party advertisements and does not share personal data with advertising networks."
+        ]
+      },
+      "es": {
+        "title": "Sin publicidad",
+        "paragraphs": [
+          "{app_name} no muestra publicidad de terceros ni comparte datos personales con redes publicitarias."
+        ]
+      },
+      "pt": {
+        "title": "Sem publicidade",
+        "paragraphs": [
+          "{app_name} não apresenta publicidade de terceiros nem partilha dados pessoais com redes publicitárias."
+        ]
+      },
+      "fr": {
+        "title": "Aucune publicité",
+        "paragraphs": [
+          "{app_name} n’affiche aucune publicité tierce et ne partage aucune donnée personnelle avec des réseaux publicitaires."
+        ]
+      }
+    },
+    "iap_billing": {
+      "en": {
+        "title": "In-App Purchases and Subscriptions",
+        "paragraphs": [
+          "Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.",
+          "JarmSoft never receives, accesses, or stores your payment card details or billing credentials."
+        ],
+        "links": [
+          { "label": "RevenueCat Privacy Policy", "href": "https://www.revenuecat.com/privacy/" }
+        ]
+      },
+      "es": {
+        "title": "Compras integradas y suscripciones",
+        "paragraphs": [
+          "Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.",
+          "JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago."
+        ],
+        "links": [
+          { "label": "Política de privacidad de RevenueCat", "href": "https://www.revenuecat.com/privacy/" }
+        ]
+      },
+      "pt": {
+        "title": "Compras na aplicação e subscrições",
+        "paragraphs": [
+          "As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.",
+          "A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento."
+        ],
+        "links": [
+          { "label": "Política de privacidade da RevenueCat", "href": "https://www.revenuecat.com/privacy/" }
+        ]
+      },
+      "fr": {
+        "title": "Achats intégrés et abonnements",
+        "paragraphs": [
+          "Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.",
+          "JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement."
+        ],
+        "links": [
+          { "label": "Politique de confidentialité de RevenueCat", "href": "https://www.revenuecat.com/privacy/" }
+        ]
+      }
+    },
+    "firebase_core": {
+      "en": {
+        "title": "Diagnostics and Anonymous Analytics (Firebase)",
+        "paragraphs": [
+          "We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability."
+        ],
+        "links": [
+          { "label": "Firebase Privacy and Security", "href": "https://firebase.google.com/support/privacy" }
+        ]
+      },
+      "es": {
+        "title": "Diagnóstico y analítica anónima (Firebase)",
+        "paragraphs": [
+          "Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad."
+        ],
+        "links": [
+          { "label": "Privacidad y seguridad de Firebase", "href": "https://firebase.google.com/support/privacy" }
+        ]
+      },
+      "pt": {
+        "title": "Diagnóstico e analítica anónima (Firebase)",
+        "paragraphs": [
+          "Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade."
+        ],
+        "links": [
+          { "label": "Privacidade e segurança do Firebase", "href": "https://firebase.google.com/support/privacy" }
+        ]
+      },
+      "fr": {
+        "title": "Diagnostics et statistiques anonymes (Firebase)",
+        "paragraphs": [
+          "Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service."
+        ],
+        "links": [
+          { "label": "Confidentialité et sécurité Firebase", "href": "https://firebase.google.com/support/privacy" }
+        ]
+      }
+    },
+    "feedback_optional": {
+      "en": {
+        "title": "Optional User Feedback",
+        "paragraphs": [
+          "If you voluntarily send a comment, suggestion, or issue report from inside the application, only the message you submit and basic technical context needed to investigate it are processed."
+        ]
+      },
+      "es": {
+        "title": "Comentarios voluntarios del usuario",
+        "paragraphs": [
+          "Si decides enviar voluntariamente un comentario, sugerencia o aviso de incidencia desde la aplicación, únicamente se trata el mensaje que envías junto con el contexto técnico básico necesario para atenderlo."
+        ]
+      },
+      "pt": {
+        "title": "Comentários voluntários do utilizador",
+        "paragraphs": [
+          "Se enviar voluntariamente um comentário, sugestão ou relatório de problema a partir da aplicação, apenas são tratados a mensagem enviada e o contexto técnico básico necessário para análise."
+        ]
+      },
+      "fr": {
+        "title": "Retours volontaires de l’utilisateur",
+        "paragraphs": [
+          "Si vous envoyez volontairement un commentaire, une suggestion ou un signalement depuis l’application, seuls votre message et le contexte technique minimal nécessaire à son traitement sont utilisés."
+        ]
+      }
+    },
+    "play_games": {
+      "en": {
+        "title": "Google Play Games Services (Optional)",
+        "paragraphs": [
+          "If you choose to sign in to Google Play Games Services, Google manages your player profile, achievements, or leaderboards according to Google’s Privacy Policy. Signing in is optional."
+        ]
+      },
+      "es": {
+        "title": "Google Play Games Services (opcional)",
+        "paragraphs": [
+          "Si decides iniciar sesión con Google Play Games Services, Google gestiona tu perfil de jugador, logros o clasificaciones conforme a la Política de privacidad de Google. Este inicio de sesión es opcional."
+        ]
+      },
+      "pt": {
+        "title": "Google Play Games Services (opcional)",
+        "paragraphs": [
+          "Se optar por iniciar sessão no Google Play Games Services, a Google gere o seu perfil de jogador, conquistas ou classificações de acordo com a Política de privacidade da Google. O início de sessão é opcional."
+        ]
+      },
+      "fr": {
+        "title": "Google Play Jeux (optionnel)",
+        "paragraphs": [
+          "Si vous choisissez de vous connecter à Google Play Jeux, Google gère votre profil joueur, vos succès ou classements conformément à sa Politique de confidentialité. Cette connexion reste facultative."
+        ]
+      }
+    },
+    "retention_control": {
+      "en": {
+        "title": "Data Security, Retention, and Deletion",
+        "paragraphs": [
+          "Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.",
+          "Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies."
+        ]
+      },
+      "es": {
+        "title": "Seguridad, conservación y borrado de datos",
+        "paragraphs": [
+          "Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.",
+          "Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación."
+        ]
+      },
+      "pt": {
+        "title": "Segurança, retenção e eliminação de dados",
+        "paragraphs": [
+          "As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.",
+          "Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção."
+        ]
+      },
+      "fr": {
+        "title": "Sécurité, conservation et suppression",
+        "paragraphs": [
+          "Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.",
+          "Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation."
+        ]
+      }
+    },
+    "children": {
+      "en": {
+        "title": "Children’s Privacy",
+        "paragraphs": [
+          "Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly."
+        ]
+      },
+      "es": {
+        "title": "Privacidad de menores",
+        "paragraphs": [
+          "Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato."
+        ]
+      },
+      "pt": {
+        "title": "Privacidade de menores",
+        "paragraphs": [
+          "As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato."
+        ]
+      },
+      "fr": {
+        "title": "Protection des mineurs",
+        "paragraphs": [
+          "Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement."
+        ]
+      }
+    },
+    "rights_gdpr_ccpa": {
+      "en": {
+        "title": "Your Privacy Rights (GDPR and CCPA)",
+        "paragraphs": [
+          "Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.",
+          "Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.",
+          "JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email."
+        ]
+      },
+      "es": {
+        "title": "Tus derechos de privacidad (RGPD y CCPA)",
+        "paragraphs": [
+          "Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.",
+          "Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.",
+          "JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico."
+        ]
+      },
+      "pt": {
+        "title": "Os seus direitos de privacidade (RGPD e CCPA)",
+        "paragraphs": [
+          "Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.",
+          "Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.",
+          "A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail."
+        ]
+      },
+      "fr": {
+        "title": "Vos droits (RGPD et CCPA)",
+        "paragraphs": [
+          "Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.",
+          "Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.",
+          "JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail."
+        ]
+      }
+    },
+    "changes": {
+      "en": {
+        "title": "Changes to This Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date."
+        ]
+      },
+      "es": {
+        "title": "Cambios en esta política",
+        "paragraphs": [
+          "Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada."
+        ]
+      },
+      "pt": {
+        "title": "Alterações a esta política",
+        "paragraphs": [
+          "Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista."
+        ]
+      },
+      "fr": {
+        "title": "Modifications de cette politique",
+        "paragraphs": [
+          "Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page."
+        ]
+      }
+    },
+    "contact": {
+      "en": {
+        "title": "Contact",
+        "paragraphs": [
+          "If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email."
+        ]
+      },
+      "es": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico."
+        ]
+      },
+      "pt": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail."
+        ]
+      },
+      "fr": {
+        "title": "Contact",
+        "paragraphs": [
+          "Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail."
+        ]
+      }
+    }
+  },
+  "terms_sections": {
+    "acceptance": {
+      "en": {
+        "title": "Acceptance of Terms",
+        "paragraphs": [
+          "These Terms of Use govern your access to and use of {app_name}, developed and published by JarmSoft.",
+          "By downloading, installing, or using {app_name}, you agree to these Terms. If you do not agree, do not use the application."
+        ]
+      },
+      "es": {
+        "title": "Aceptación de los términos",
+        "paragraphs": [
+          "Estos Términos de uso regulan el acceso y uso de {app_name}, desarrollada y publicada por JarmSoft.",
+          "Al descargar, instalar o utilizar {app_name}, aceptas estos Términos. Si no estás de acuerdo, no utilices la aplicación."
+        ]
+      },
+      "pt": {
+        "title": "Aceitação dos termos",
+        "paragraphs": [
+          "Estes Termos de uso regulam o acesso e a utilização de {app_name}, desenvolvida e publicada pela JarmSoft.",
+          "Ao transferir, instalar ou utilizar {app_name}, concorda com estes Termos. Caso não concorde, não utilize a aplicação."
+        ]
+      },
+      "fr": {
+        "title": "Acceptation des conditions",
+        "paragraphs": [
+          "Les présentes Conditions d’utilisation régissent l’accès et l’utilisation de {app_name}, développée et publiée par JarmSoft.",
+          "En téléchargeant, installant ou utilisant {app_name}, vous acceptez ces Conditions. En cas de désaccord, n’utilisez pas l’application."
+        ]
+      }
+    },
+    "not_medical": {
+      "en": {
+        "title": "Wellness Purpose Only (Not a Medical Device)",
+        "paragraphs": [
+          "{app_name} is a personal fitness and wellness utility. It is not a medical device and must not be used for medical diagnosis, treatment, or clinical monitoring.",
+          "You are solely responsible for the accuracy of the activity information you enter or synchronize with third-party health platforms, and for complying with their respective terms."
+        ]
+      },
+      "es": {
+        "title": "Uso personal de bienestar (no es un dispositivo médico)",
+        "paragraphs": [
+          "{app_name} es una utilidad personal de actividad y bienestar. No es un dispositivo médico ni debe utilizarse para diagnóstico, tratamiento o seguimiento clínico.",
+          "Eres el único responsable de la exactitud de los datos de actividad que introduzcas o sincronices con plataformas de salud de terceros, así como de cumplir sus condiciones."
+        ]
+      },
+      "pt": {
+        "title": "Apenas bem-estar pessoal (não é dispositivo médico)",
+        "paragraphs": [
+          "{app_name} é uma ferramenta pessoal de atividade e bem-estar. Não é um dispositivo médico e não deve ser utilizada para diagnóstico, tratamento ou acompanhamento clínico.",
+          "É o único responsável pela exatidão dos dados de atividade introduzidos ou sincronizados com plataformas de saúde de terceiros e pelo cumprimento dos respetivos termos."
+        ]
+      },
+      "fr": {
+        "title": "Bien-être personnel uniquement (pas un dispositif médical)",
+        "paragraphs": [
+          "{app_name} est un outil personnel de suivi et de bien-être. Il ne constitue pas un dispositif médical et ne doit pas être utilisé à des fins de diagnostic, de traitement ou de suivi clinique.",
+          "Vous êtes seul responsable de l’exactitude des données d’activité que vous saisissez ou synchronisez avec des plateformes de santé tierces."
+        ]
+      }
+    },
+    "not_veterinary": {
+      "en": {
+        "title": "Informational Purpose Only (Not Veterinary Advice)",
+        "paragraphs": [
+          "{app_name} is a personal organization tool for pet care records. Any summaries, reminders, or reference tools are provided for informational purposes only and do not constitute veterinary medical advice, diagnosis, or treatment. Always consult a licensed veterinarian."
+        ]
+      },
+      "es": {
+        "title": "Carácter informativo (no sustituye consulta veterinaria)",
+        "paragraphs": [
+          "{app_name} es una herramienta personal de organización para el cuidado de mascotas. Los resúmenes, recordatorios o utilidades de referencia tienen carácter meramente informativo y no constituyen diagnóstico, tratamiento ni asesoramiento veterinario. Consulta siempre con un veterinario titulado."
+        ]
+      },
+      "pt": {
+        "title": "Apenas informativo (não constitui aconselhamento veterinário)",
+        "paragraphs": [
+          "{app_name} é uma ferramenta pessoal de organização de cuidados com animais de estimação. Quaisquer resumos, lembretes ou referências destinam-se apenas a fins informativos e não constituem diagnóstico, tratamento ou aconselhamento veterinário. Consulte sempre um veterinário habilitado."
+        ]
+      },
+      "fr": {
+        "title": "Usage informatif uniquement (pas d’avis vétérinaire)",
+        "paragraphs": [
+          "{app_name} est un outil personnel d’organisation pour le suivi des animaux. Les résumés, rappels ou repères fournis sont strictement informatifs et ne remplacent ni un diagnostic, ni un traitement, ni l’avis d’un vétérinaire diplômé."
+        ]
+      }
+    },
+    "not_financial": {
+      "en": {
+        "title": "Informational Purpose Only (Not Financial Advice)",
+        "paragraphs": [
+          "{app_name} provides mathematical calculations and simulations strictly for informational and educational purposes. Nothing in the application constitutes financial, investment, legal, or tax advice.",
+          "Results depend on the values you enter and public reference figures that may change or differ from real market or lender conditions. Verify all figures independently before making financial decisions."
+        ]
+      },
+      "es": {
+        "title": "Carácter informativo (no es asesoramiento financiero)",
+        "paragraphs": [
+          "{app_name} ofrece cálculos y simulaciones matemáticas con fines estrictamente informativos y educativos. Nada en la aplicación constituye asesoramiento financiero, de inversión, legal ni fiscal.",
+          "Los resultados dependen de los valores introducidos y de cifras públicas de referencia que pueden variar respecto a condiciones reales de mercado o entidades. Verifica siempre los datos antes de tomar decisiones financieras."
+        ]
+      },
+      "pt": {
+        "title": "Apenas informativo (não é aconselhamento financeiro)",
+        "paragraphs": [
+          "{app_name} fornece cálculos e simulações matemáticas estritamente para fins informativos e educativos. Nada na aplicação constitui aconselhamento financeiro, de investimento, jurídico ou fiscal.",
+          "Os resultados dependem dos valores introduzidos e de dados públicos de referência que podem divergir das condições reais de mercado ou instituições. Verifique sempre todos os valores antes de tomar decisões financeiras."
+        ]
+      },
+      "fr": {
+        "title": "Usage informatif uniquement (pas de conseil financier)",
+        "paragraphs": [
+          "{app_name} propose des calculs et simulations mathématiques à titre strictement informatif et éducatif. Aucun contenu de l’application ne constitue un conseil financier, d’investissement, juridique ou fiscal.",
+          "Les résultats dépendent des valeurs saisies et d’indicateurs publics susceptibles d’évoluer. Vérifiez toujours vos chiffres de manière indépendante avant toute décision financière."
+        ]
+      }
+    },
+    "not_affiliated_mojang": {
+      "en": {
+        "title": "Independent Application (No Trademark Affiliation)",
+        "paragraphs": [
+          "{app_name} is an independent reference application developed by JarmSoft. It is not affiliated with, endorsed by, sponsored by, or officially connected to Mojang AB or Microsoft Corporation. Minecraft is a trademark of Mojang Synergies AB."
+        ]
+      },
+      "es": {
+        "title": "Aplicación independiente (sin afiliación oficial)",
+        "paragraphs": [
+          "{app_name} es una aplicación de consulta independiente desarrollada por JarmSoft. No está afiliada, respaldada, patrocinada ni conectada oficialmente con Mojang AB ni Microsoft Corporation. Minecraft es una marca registrada de Mojang Synergies AB."
+        ]
+      },
+      "pt": {
+        "title": "Aplicação independente (sem afiliação oficial)",
+        "paragraphs": [
+          "{app_name} é uma aplicação de referência independente desenvolvida pela JarmSoft. Não é afiliada, endossada, patrocinada nem oficialmente ligada à Mojang AB ou à Microsoft Corporation. Minecraft é uma marca registada da Mojang Synergies AB."
+        ]
+      },
+      "fr": {
+        "title": "Application indépendante (sans affiliation officielle)",
+        "paragraphs": [
+          "{app_name} est une application de référence indépendante développée par JarmSoft. Elle n’est ni affiliée, ni approuvée, ni parrainée par Mojang AB ou Microsoft Corporation. Minecraft est une marque déposée de Mojang Synergies AB."
+        ]
+      }
+    },
+    "not_affiliated_relogic": {
+      "en": {
+        "title": "Independent Application (No Trademark Affiliation)",
+        "paragraphs": [
+          "{app_name} is an independent companion application developed by JarmSoft. It is not affiliated with, endorsed by, or sponsored by Re-Logic or 505 Games. Terraria is a trademark of Re-Logic."
+        ]
+      },
+      "es": {
+        "title": "Aplicación independiente (sin afiliación oficial)",
+        "paragraphs": [
+          "{app_name} es una aplicación complementaria independiente desarrollada por JarmSoft. No está afiliada, respaldada ni patrocinada por Re-Logic ni 505 Games. Terraria es una marca registrada de Re-Logic."
+        ]
+      },
+      "pt": {
+        "title": "Aplicação independente (sem afiliação oficial)",
+        "paragraphs": [
+          "{app_name} é uma aplicação complementar independente desenvolvida pela JarmSoft. Não é afiliada, endossada nem patrocinada pela Re-Logic ou pela 505 Games. Terraria é uma marca registada da Re-Logic."
+        ]
+      },
+      "fr": {
+        "title": "Application indépendante (sans affiliation officielle)",
+        "paragraphs": [
+          "{app_name} est une application compagnon indépendante développée par JarmSoft. Elle n’est ni affiliée, ni approuvée, ni parrainée par Re-Logic ou 505 Games. Terraria est une marque déposée de Re-Logic."
+        ]
+      }
+    },
+    "file_deletion": {
+      "en": {
+        "title": "File Management and User Responsibility",
+        "paragraphs": [
+          "You are solely responsible for reviewing and confirming any image or file you choose to delete or modify using {app_name}. JarmSoft is not liable for accidental deletion or loss of files on your device."
+        ]
+      },
+      "es": {
+        "title": "Gestión de archivos y responsabilidad del usuario",
+        "paragraphs": [
+          "Eres el único responsable de revisar y confirmar cualquier imagen o archivo que decidas eliminar o modificar con {app_name}. JarmSoft no se responsabiliza de borrados accidentales ni de pérdida de archivos en tu dispositivo."
+        ]
+      },
+      "pt": {
+        "title": "Gestão de ficheiros e responsabilidade do utilizador",
+        "paragraphs": [
+          "É o único responsável por rever e confirmar qualquer imagem ou ficheiro que decida eliminar ou modificar com {app_name}. A JarmSoft não se responsabiliza por eliminações acidentais ou perda de ficheiros no seu dispositivo."
+        ]
+      },
+      "fr": {
+        "title": "Gestion des fichiers et responsabilité",
+        "paragraphs": [
+          "Vous êtes seul responsable de la vérification et de la confirmation de toute image ou de tout fichier que vous choisissez de supprimer ou de modifier avec {app_name}. JarmSoft ne saurait être tenue responsable d’une suppression accidentelle ou d’une perte de fichiers."
+        ]
+      }
+    },
+    "entertainment_only": {
+      "en": {
+        "title": "Entertainment Purpose Only",
+        "paragraphs": [
+          "{app_name} is provided strictly for casual entertainment. It does not offer real-money gambling, wagering, or prizes of monetary value. Any optional multiplayer session must be used respectfully and fairly."
+        ]
+      },
+      "es": {
+        "title": "Solo para entretenimiento",
+        "paragraphs": [
+          "{app_name} se ofrece exclusivamente con fines de entretenimiento. No incluye apuestas con dinero real ni premios de valor monetario. Cualquier partida multijugador opcional debe utilizarse de forma respetuosa y leal."
+        ]
+      },
+      "pt": {
+        "title": "Apenas para entretenimento",
+        "paragraphs": [
+          "{app_name} destina-se exclusivamente a entretenimento. Não inclui apostas com dinheiro real nem prémios de valor monetário. Qualquer sessão multijogador opcional deve ser utilizada de forma respeitosa e justa."
+        ]
+      },
+      "fr": {
+        "title": "Divertissement uniquement",
+        "paragraphs": [
+          "{app_name} est proposée exclusivement à des fins de divertissement. Elle ne comporte aucun jeu d’argent réel ni gain monétaire. Toute session multijoueur optionnelle doit être utilisée de manière respectueuse et loyale."
+        ]
+      }
+    },
+    "local_backups": {
+      "en": {
+        "title": "Local Data and Backups",
+        "paragraphs": [
+          "Because application data is stored locally on your device, you are responsible for keeping personal backups before changing, resetting, or uninstalling the application on your device."
+        ]
+      },
+      "es": {
+        "title": "Datos locales y copias de seguridad",
+        "paragraphs": [
+          "Dado que los datos de la aplicación se almacenan localmente en tu dispositivo, eres responsable de conservar copias de seguridad personales antes de cambiar de dispositivo, restablecerlo o desinstalar la aplicación."
+        ]
+      },
+      "pt": {
+        "title": "Dados locais e cópias de segurança",
+        "paragraphs": [
+          "Uma vez que os dados da aplicação são guardados localmente no seu dispositivo, é responsável por manter cópias de segurança pessoais antes de trocar, repor o dispositivo ou desinstalar a aplicação."
+        ]
+      },
+      "fr": {
+        "title": "Données locales et sauvegardes",
+        "paragraphs": [
+          "Les données de l’application étant enregistrées localement sur votre appareil, il vous appartient de conserver vos sauvegardes personnelles avant de changer ou réinitialiser votre appareil, ou de désinstaller l’application."
+        ]
+      }
+    },
+    "acceptable_use": {
+      "en": {
+        "title": "License and Acceptable Use",
+        "paragraphs": [
+          "JarmSoft grants you a limited, personal, non-exclusive, revocable license to use {app_name} for lawful personal purposes. You agree not to:"
+        ],
+        "bullets": [
+          "Use the application in violation of applicable laws or third-party rights.",
+          "Reverse engineer, decompile, copy, or attempt to extract source code except where permitted by law.",
+          "Circumvent technical protections, abuse automated requests, or interfere with the normal operation of the service."
+        ]
+      },
+      "es": {
+        "title": "Licencia y uso aceptable",
+        "paragraphs": [
+          "JarmSoft te concede una licencia limitada, personal, no exclusiva y revocable para utilizar {app_name} con fines personales lícitos. Te comprometes a no:"
+        ],
+        "bullets": [
+          "Utilizar la aplicación infringiendo leyes aplicables o derechos de terceros.",
+          "Aplicar ingeniería inversa, descompilar, copiar o intentar extraer el código fuente salvo en los casos permitidos por la ley.",
+          "Eludir protecciones técnicas, realizar usos automatizados abusivos o interferir en el funcionamiento normal del servicio."
+        ]
+      },
+      "pt": {
+        "title": "Licença e utilização aceitável",
+        "paragraphs": [
+          "A JarmSoft concede-lhe uma licença limitada, pessoal, não exclusiva e revogável para utilizar {app_name} para fins pessoais lícitos. Concorda em não:"
+        ],
+        "bullets": [
+          "Utilizar a aplicação em violação das leis aplicáveis ou de direitos de terceiros.",
+          "Efetuar engenharia inversa, descompilar, copiar ou tentar extrair o código-fonte, salvo quando permitido por lei.",
+          "Contornar proteções técnicas, abusar de pedidos automatizados ou interferir no funcionamento normal do serviço."
+        ]
+      },
+      "fr": {
+        "title": "Licence et utilisation acceptable",
+        "paragraphs": [
+          "JarmSoft vous accorde une licence limitée, personnelle, non exclusive et révocable pour utiliser {app_name} à des fins personnelles licites. Vous vous engagez à ne pas :"
+        ],
+        "bullets": [
+          "Utiliser l’application en violation des lois applicables ou des droits de tiers.",
+          "Procéder à l’ingénierie inverse, décompiler, copier ou tenter d’extraire le code source, sauf disposition légale impérative.",
+          "Contourner les protections techniques, abuser des requêtes automatisées ou perturber le fonctionnement normal du service."
+        ]
+      }
+    },
+    "iap_terms": {
+      "en": {
+        "title": "In-App Purchases and Subscriptions",
+        "paragraphs": [
+          "{app_name} may offer optional paid features, unlocks, or auto-renewing subscriptions billed exclusively through Google Play."
+        ],
+        "bullets": [
+          "Prices, billing cycles, renewals, and cancellations are managed directly through your Google Play account settings.",
+          "Refund requests are handled in accordance with Google Play’s refund policies."
+        ]
+      },
+      "es": {
+        "title": "Compras integradas y suscripciones",
+        "paragraphs": [
+          "{app_name} puede ofrecer funciones de pago opcionales o suscripciones con renovación automática facturadas exclusivamente a través de Google Play."
+        ],
+        "bullets": [
+          "Los precios, ciclos de cobro, renovaciones y cancelaciones se gestionan directamente desde los ajustes de tu cuenta de Google Play.",
+          "Las solicitudes de reembolso se tramitan conforme a las políticas de reembolso de Google Play."
+        ]
+      },
+      "pt": {
+        "title": "Compras na aplicação e subscrições",
+        "paragraphs": [
+          "{app_name} pode disponibilizar funcionalidades pagas opcionais ou subscrições com renovação automática faturadas exclusivamente pelo Google Play."
+        ],
+        "bullets": [
+          "Os preços, ciclos de faturação, renovações e cancelamentos são geridos diretamente nas definições da sua conta Google Play.",
+          "Os pedidos de reembolso são tratados de acordo com as políticas de reembolso do Google Play."
+        ]
+      },
+      "fr": {
+        "title": "Achats intégrés et abonnements",
+        "paragraphs": [
+          "{app_name} peut proposer des fonctionnalités payantes optionnelles ou des abonnements à renouvellement automatique facturés exclusivement par Google Play."
+        ],
+        "bullets": [
+          "Les tarifs, renouvellements et résiliations se gèrent directement depuis les paramètres de votre compte Google Play.",
+          "Les demandes de remboursement sont traitées selon les conditions de Google Play."
+        ]
+      }
+    },
+    "ads_terms": {
+      "en": {
+        "title": "Advertising",
+        "paragraphs": [
+          "Free access to {app_name} may include advertisements provided by third-party networks such as Google AdMob. Ad preferences can be adjusted through the consent options or device settings."
+        ]
+      },
+      "es": {
+        "title": "Publicidad",
+        "paragraphs": [
+          "El acceso gratuito a {app_name} puede incluir anuncios proporcionados por redes de terceros como Google AdMob. Puedes ajustar tus preferencias publicitarias desde las opciones de consentimiento o los ajustes del dispositivo."
+        ]
+      },
+      "pt": {
+        "title": "Publicidade",
+        "paragraphs": [
+          "O acesso gratuito a {app_name} pode incluir anúncios fornecidos por redes de terceiros como a Google AdMob. Pode ajustar as preferências de anúncios nas opções de consentimento ou nas definições do dispositivo."
+        ]
+      },
+      "fr": {
+        "title": "Publicité",
+        "paragraphs": [
+          "L’accès gratuit à {app_name} peut inclure des annonces fournies par des réseaux tiers tels que Google AdMob. Vous pouvez ajuster vos préférences dans les options de consentement ou les paramètres de votre appareil."
+        ]
+      }
+    },
+    "intellectual_property": {
+      "en": {
+        "title": "Intellectual Property and Third-Party Services",
+        "paragraphs": [
+          "All rights, title, and interest in {app_name}, including its design, graphics, text, and software, belong to JarmSoft or its licensors. Any third-party services integrated with the application remain subject to their own terms."
+        ]
+      },
+      "es": {
+        "title": "Propiedad intelectual y servicios de terceros",
+        "paragraphs": [
+          "Todos los derechos sobre {app_name}, incluidos su diseño, gráficos, textos y software, pertenecen a JarmSoft o a sus licenciantes. Los servicios de terceros integrados en la aplicación se rigen por sus propios términos."
+        ]
+      },
+      "pt": {
+        "title": "Propriedade intelectual e serviços de terceiros",
+        "paragraphs": [
+          "Todos os direitos relativos a {app_name}, incluindo design, gráficos, textos e software, pertencem à JarmSoft ou aos seus licenciadores. Os serviços de terceiros integrados na aplicação regem-se pelos respetivos termos."
+        ]
+      },
+      "fr": {
+        "title": "Propriété intellectuelle et services tiers",
+        "paragraphs": [
+          "Tous les droits relatifs à {app_name}, y compris son design, ses graphismes, ses textes et son logiciel, appartiennent à JarmSoft ou à ses concédants. Les services tiers intégrés restent soumis à leurs propres conditions."
+        ]
+      }
+    },
+    "liability": {
+      "en": {
+        "title": "Disclaimer and Limitation of Liability",
+        "paragraphs": [
+          "{app_name} is provided on an \"as is\" and \"as available\" basis without warranties of uninterrupted availability or fitness for a particular purpose. We may update, modify, or discontinue features at any time.",
+          "To the maximum extent permitted by applicable law, JarmSoft shall not be liable for indirect, incidental, consequential, or data-loss damages arising from the use or inability to use the application."
+        ]
+      },
+      "es": {
+        "title": "Exención de garantías y limitación de responsabilidad",
+        "paragraphs": [
+          "{app_name} se ofrece \"tal cual\" y \"según disponibilidad\", sin garantías de disponibilidad ininterrumpida ni de adecuación a un fin concreto. Podemos actualizar, modificar o retirar funciones en cualquier momento.",
+          "En la máxima medida permitida por la ley aplicable, JarmSoft no será responsable de daños indirectos, incidentales, consecuentes ni de pérdida de datos derivados del uso o la imposibilidad de uso de la aplicación."
+        ]
+      },
+      "pt": {
+        "title": "Isenção de garantias e limitação de responsabilidade",
+        "paragraphs": [
+          "{app_name} é fornecida \"tal como está\" e \"conforme disponível\", sem garantias de disponibilidade ininterrupta ou adequação a um fim específico. Podemos atualizar, modificar ou descontinuar funcionalidades a qualquer momento.",
+          "Na medida máxima permitida pela lei aplicável, a JarmSoft não será responsável por danos indiretos, incidentais, consequentes ou perda de dados resultantes da utilização ou impossibilidade de utilização da aplicação."
+        ]
+      },
+      "fr": {
+        "title": "Exclusion de garanties et limitation de responsabilité",
+        "paragraphs": [
+          "{app_name} est fournie « en l’état » et « selon disponibilité », sans garantie de disponibilité ininterrompue ni d’adéquation à un usage particulier. Nous pouvons mettre à jour, modifier ou interrompre des fonctionnalités à tout moment.",
+          "Dans toute la mesure permise par la loi applicable, JarmSoft ne pourra être tenue responsable des dommages indirects, accessoires, consécutifs ou des pertes de données liés à l’utilisation ou à l’impossibilité d’utiliser l’application."
+        ]
+      }
+    },
+    "changes": {
+      "en": {
+        "title": "Changes to These Terms",
+        "paragraphs": [
+          "We may revise these Terms of Use periodically. Revised terms take effect upon publication on this page, and continued use of {app_name} indicates acceptance of the updated Terms."
+        ]
+      },
+      "es": {
+        "title": "Cambios en estos términos",
+        "paragraphs": [
+          "Podemos revisar estos Términos de uso periódicamente. Las modificaciones entran en vigor desde su publicación en esta página y el uso continuado de {app_name} implica su aceptación."
+        ]
+      },
+      "pt": {
+        "title": "Alterações a estes termos",
+        "paragraphs": [
+          "Podemos rever estes Termos de uso periodicamente. As alterações entram em vigor após publicação nesta página e a utilização continuada de {app_name} implica a sua aceitação."
+        ]
+      },
+      "fr": {
+        "title": "Modifications des conditions",
+        "paragraphs": [
+          "Nous pouvons réviser ces Conditions d’utilisation périodiquement. Les modifications prennent effet dès leur publication sur cette page et la poursuite de l’utilisation de {app_name} vaut acceptation."
+        ]
+      }
+    },
+    "contact": {
+      "en": {
+        "title": "Contact",
+        "paragraphs": [
+          "For support or questions regarding these Terms of Use, please contact JarmSoft by email."
+        ]
+      },
+      "es": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Para soporte o consultas sobre estos Términos de uso, puedes escribir a JarmSoft por correo electrónico."
+        ]
+      },
+      "pt": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Para suporte ou questões sobre estes Termos de uso, contacte a JarmSoft por e-mail."
+        ]
+      },
+      "fr": {
+        "title": "Contact",
+        "paragraphs": [
+          "Pour toute demande d’assistance ou question concernant ces Conditions d’utilisation, contactez JarmSoft par e-mail."
+        ]
+      }
+    }
+  }
+}

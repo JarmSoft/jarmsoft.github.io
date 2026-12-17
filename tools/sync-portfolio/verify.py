@@ -43,7 +43,6 @@ REQUIRED_LOCALES = (
 UNTOUCHED_PREVIOUS_FILES = {
     "bigtwo/mesa/index.html",
     "crazyeights/mesa/index.html",
-    "terms-crazyeights.html",
 }
 
 NOSCRIPT_RE = re.compile(r"<!-- NOSCRIPT_APPS_START -->(.*?)<!-- NOSCRIPT_APPS_END -->", re.S)
@@ -210,6 +209,17 @@ def main() -> int:
         txt = target.read_text(encoding="utf-8", errors="ignore")
         if user_path_re.search(txt):
             errors.append(f"[PRIVACIDAD] Ruta de usuario detectada en {target.relative_to(REPO_ROOT)}")
+
+    # Verificación integral de las 32 páginas legales (4 idiomas, 0 emojis, 0 fugas, enlaces Home)
+    legal_tools_dir = REPO_ROOT / "tools" / "legal"
+    if str(legal_tools_dir) not in sys.path:
+        sys.path.insert(0, str(legal_tools_dir))
+    try:
+        import verify_legal
+
+        errors.extend(verify_legal.verify_all(REPO_ROOT))
+    except Exception as exc:
+        errors.append(f"[LEGAL] No se pudo ejecutar verify_legal: {exc}")
 
     print(
         f"[RESUMEN] {len(apps)} apps | {len(REQUIRED_LOCALES)} perfiles regionales | "

@@ -426,7 +426,7 @@
         "assets/apps/mindicoat/shot-913d9a08b8.webp"
       ],
       "privacy": "privacy-mindicoat.html",
-      "terms": null,
+      "terms": "terms-mindicoat.html",
       "aliases": [
         "mendikot"
       ],
@@ -627,7 +627,7 @@
         "assets/apps/walkingpad/shot-f8deab8a02.webp"
       ],
       "privacy": "privacy-walkingpadstepcounter.html",
-      "terms": null,
+      "terms": "terms-walkingpadstepcounter.html",
       "aliases": [
         "walkingpadstepcounter"
       ],
@@ -829,7 +829,7 @@
         "assets/apps/president/shot-491454e5b9.webp"
       ],
       "privacy": "privacy-presi.html",
-      "terms": null,
+      "terms": "terms-presi.html",
       "aliases": [
         "presi"
       ],
@@ -1031,7 +1031,7 @@
         "assets/apps/loancalculator/shot-e5d8d7aae8.webp"
       ],
       "privacy": "privacy-loancalculator.html",
-      "terms": null,
+      "terms": "terms-loancalculator.html",
       "aliases": [
         "loan_calculator",
         "loan"

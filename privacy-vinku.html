@@ -1,254 +1,448 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Vinku</title>
-    <style>
-        :root {
-            --bg: #0A0A0A;
-            --surface: #141414;
-            --border: #2A2A2A;
-            --accent: #4F46E5;
-            --accent-light: #6366F1;
-            --text: #FFFFFF;
-            --subtext: #A0A0B0;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Vinku | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for Vinku by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        body {
-            font-family: 'Inter', 'Segoe UI', sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            margin: 0;
-            padding: 0;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        header {
-            text-align: center;
-            margin-bottom: 50px;
-            background-color: var(--surface);
-            padding: 40px 20px;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-        }
-
-        h1 {
-            color: var(--accent);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        h2 {
-            color: var(--accent);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 40px;
-            font-weight: 600;
-        }
-
-        h3 {
-            color: var(--text);
-            margin-top: 25px;
-            font-weight: 600;
-        }
-
-        p, li {
-            color: var(--subtext);
-            font-size: 1.05rem;
-        }
-
-        a {
-            color: var(--accent-light);
-            text-decoration: none;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.8;
-            text-decoration: underline;
-        }
-
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 25px;
-            margin-top: 20px;
-        }
-
-        .last-updated {
-            font-size: 0.9rem;
-            color: var(--subtext);
-            font-style: italic;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        .highlight {
-            color: var(--text);
-            font-weight: 600;
-        }
-
-        .contact-box {
-            border-left: 4px solid var(--accent);
-            padding-left: 15px;
-            margin-top: 20px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--accent);
-            color: #fff;
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 2px 10px;
-            border-radius: 20px;
-            letter-spacing: 0.05em;
-            vertical-align: middle;
-            margin-left: 6px;
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Privacy Policy</h1>
-            <p class="highlight">Vinku — Mortgage Comparison Calculator</p>
-            <p class="last-updated">Last Updated: April 17, 2026</p>
-        </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-        <!-- 1. INTRODUCTION -->
-        <h2>1. Introduction</h2>
-        <p>Welcome to <span class="highlight">Vinku</span>, developed by JarmSoft. We deeply respect your privacy and are committed to protecting it. This Privacy Policy governs your use of the <span class="highlight">Vinku — Mortgage Comparison Calculator</span> mobile application on Android and iOS, and explains what information is collected, how it is used, and how it is protected.</p>
-        <p>By using the Application, you agree to the collection and use of information in accordance with this Policy. This policy complies with <span class="highlight">Google Play Store and Apple App Store</span> guidelines, the <span class="highlight">General Data Protection Regulation (GDPR)</span>, the <span class="highlight">Spanish Organic Law on Data Protection (LOPDGDD)</span>, the <span class="highlight">California Consumer Privacy Act (CCPA)</span>, and other applicable international data protection standards.</p>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
 
-        <!-- 2. DATA COLLECTION -->
-        <h2>2. Data Collection and Usage</h2>
-        <p>Vinku is designed to function <span class="highlight">primarily offline and locally</span>. All mortgage calculations are performed entirely on your device. The financial data you enter (loan amounts, terms, interest rates, insurance costs) is <span class="highlight">never sent to our servers</span> and is not accessible by JarmSoft. However, to provide free access, manage premium subscriptions, and retrieve public Euribor data, we use the following third-party services.</p>
-
-        <h3>A. Data Stored Locally</h3>
-        <div class="card">
-            <ul>
-                <li><span class="highlight">User Preferences:</span> Your selected theme (light/dark) and onboarding status are saved locally on your device using SharedPreferences. They are never transmitted to any server.</li>
-                <li><span class="highlight">Mortgage Comparison Data:</span> All data you enter in the comparison tool (loan capital, term, interest rate, bonuses, insurance, bank name, opening fees) is stored exclusively on your device and is not synced or shared with any third party.</li>
-                <li><span class="highlight">Euribor Cache:</span> The 12-month Euribor rate is downloaded from the European Central Bank (ECB) and cached locally for 24 hours to minimize mobile data usage. This data is publicly available and contains no personal information.</li>
-            </ul>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h3>B. Advertising Data (Google AdMob) <span class="badge">Free version only</span></h3>
-        <p>We use Google AdMob to fund free access to the application. Users with an active subscription <span class="highlight">do not see any ads</span>. AdMob may automatically collect certain device information, such as:</p>
-        <ul>
-            <li>Advertising Identifiers (Google Ad ID / Apple IDFA).</li>
-            <li>Device Information (IP address, operating system, network type).</li>
-            <li>Usage Data (ad interactions and app launch metrics).</li>
-        </ul>
-        <p>For users in the European Economic Area (EEA) and the United Kingdom, we implement <span class="highlight">Google's User Messaging Platform (UMP)</span> to obtain your explicit consent before showing personalized ads, in compliance with the GDPR.</p>
-
-        <h3>C. Usage Analytics (Firebase Analytics)</h3>
-        <p>We use <span class="highlight">Firebase Analytics</span> (by Google) to understand how users interact with the application. This helps us improve performance, identify friction points, and prioritize new features. Firebase Analytics may collect:</p>
-        <ul>
-            <li>App instance ID and Firebase installation ID (anonymous, non-personal).</li>
-            <li>Device information: model, operating system version, screen resolution, language.</li>
-            <li>Usage events: screens viewed, app opens and session duration, feature interactions.</li>
-            <li>Approximate geographic location (country/region level, derived from IP address and discarded immediately).</li>
-            <li>App version and crash-free session rate.</li>
-        </ul>
-        <p><span class="highlight">No financial data you enter in the app is ever sent to Firebase</span>. Analytics data is aggregated and anonymised. For EEA/UK users, analytics data is only processed on the basis of your explicit consent, obtained via Google's User Messaging Platform (UMP) on first launch.</p>
-        <p>You can opt out of Firebase Analytics at any time from your device settings (Android: <em>Google → Ads → Delete advertising ID</em>; iOS: <em>Privacy &amp; Security → Tracking → disable tracking</em>) or by contacting us.</p>
-
-        <h3>D. In-App Purchases &amp; Subscriptions (RevenueCat) <span class="badge">Premium</span></h3>
-        <p>To securely manage annual subscriptions and one-time purchases, we integrate RevenueCat. This service collects:</p>
-        <ul>
-            <li>Anonymous App User IDs generated upon installation.</li>
-            <li>Purchase and active subscription history.</li>
-        </ul>
-        <p><em>Note: All payment processing is handled natively by the <span class="highlight">Google Play Store</span> and <span class="highlight">Apple App Store</span>. JarmSoft does not have access to, nor does it store, your credit card details or billing information.</em></p>
-
-        <h3>E. Public External Data (European Central Bank API)</h3>
-        <p>The application queries the ECB's public API to retrieve the 12-month Euribor rate. This request includes no personal data — only a public financial data point is requested. Your device's IP address may be visible to ECB servers during the request, as is standard with any internet connection.</p>
-
-        <h3>F. Typography (Google Fonts)</h3>
-        <p>The application uses the <span class="highlight">DM Sans</span> typeface via Google Fonts. Google Fonts may receive a network request when the font is loaded, which may include your device's IP address. See the <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts Privacy FAQ</a> for more details.</p>
-
-        <!-- 3. PERMISSIONS -->
-        <h2>3. Device Permissions</h2>
-        <div class="card">
-            <ul>
-                <li><span class="highlight">INTERNET:</span> Required to fetch the current Euribor rate from the ECB, load advertisements (AdMob), and manage subscriptions (RevenueCat).</li>
-                <li><span class="highlight">ACCESS_NETWORK_STATE:</span> Allows the app to check for an active internet connection before making network requests.</li>
-                <li><span class="highlight">POST_NOTIFICATIONS:</span> Required to send you local annual mortgage review reminders. You can deny or revoke this permission at any time from your device settings.</li>
-                <li><span class="highlight">SCHEDULE_EXACT_ALARM:</span> Allows the app to schedule your annual reminder at a precise date and time.</li>
-                <li><span class="highlight">RECEIVE_BOOT_COMPLETED:</span> Allows scheduled reminders to be automatically restored if you restart your device.</li>
-                <li><span class="highlight">com.google.android.gms.permission.AD_ID:</span> Allows Google AdMob to use the device's advertising identifier to serve relevant ads (free version users only).</li>
-            </ul>
-        </div>
-
-        <!-- 4. THIRD-PARTY SERVICES -->
-        <h2>4. Third-Party Services</h2>
-        <p>The Application uses the following third-party services. We strongly recommend reviewing their respective privacy policies:</p>
-        <ul>
-            <li><a href="https://policies.google.com/privacy">Google Play Services, AdMob &amp; Firebase Analytics</a></li>
-            <li><a href="https://www.apple.com/legal/privacy/en-ww/">Apple App Store (iOS only)</a></li>
-            <li><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></li>
-            <li><a href="https://www.ecb.europa.eu/home/disclaimer/html/index.en.html">European Central Bank (Public Euribor API)</a></li>
-            <li><a href="https://developers.google.com/fonts/faq/privacy">Google Fonts</a></li>
-        </ul>
-
-        <!-- 5. GDPR -->
-        <h2>5. European Union Privacy Compliance (GDPR / LOPDGDD)</h2>
-        <p>If you reside in the European Economic Area, the United Kingdom, or Spain, you are protected by the GDPR and the LOPDGDD. We apply the following measures:</p>
-        <ul>
-            <li><span class="highlight">Legal Basis for Processing:</span> Advertising (AdMob) and analytics (Firebase Analytics) data are only processed based on your <span class="highlight">explicit consent</span>, obtained through Google's User Messaging Platform (UMP) when you first launch the application.</li>
-            <li><span class="highlight">Your Rights:</span> You have the right to access, rectify, or erase your personal data. You also have the right to data portability, the right to object to processing, and the right to restrict processing.</li>
-            <li><span class="highlight">Withdrawal of Consent:</span> You can manage and revoke your advertising and analytics consent at any time from your device's system settings (Android: "Ad Settings" → "Opt out of Ads Personalization"; iOS: "Privacy &amp; Security" → "Tracking"), or by contacting us directly.</li>
-            <li><span class="highlight">Data Controller:</span> JarmSoft — <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></li>
-        </ul>
-
-        <!-- 6. CCPA -->
-        <h2>6. US State Privacy Compliance (CCPA / CalOPPA / CPRA)</h2>
-        <p>If you are a resident of California or another U.S. state with applicable privacy legislation, you have specific rights regarding your personal information:</p>
-        <ul>
-            <li><span class="highlight">Do Not Sell My Info:</span> JarmSoft does not sell personal data to third parties. We share data only with Google AdMob (advertising), Firebase Analytics (usage analytics), and RevenueCat (subscriptions), strictly to provide the service.</li>
-            <li><span class="highlight">Right to Know &amp; Delete:</span> You may request information about what data has been collected or request its deletion by contacting us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-            <li><span class="highlight">Opt-Out of Personalized Advertising:</span> You can disable ad personalization at any time from your device settings.</li>
-        </ul>
-
-        <!-- 7. CHILDREN -->
-        <h2>7. Children's Privacy (COPPA)</h2>
-        <p>Vinku is a mortgage analysis and comparison tool intended exclusively for adults. <span class="highlight">It is not directed at children under the age of 16</span> (or under 13 under U.S. law). We do not knowingly collect personal information from children. If we discover that a child has provided us with personal data, we will delete it immediately. If you are a parent or guardian and become aware of such a situation, please contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <!-- 8. SECURITY -->
-        <h2>8. Data Security</h2>
-        <p>Your trust matters to us. Your financial data is processed and stored <span class="highlight">exclusively on your device</span>, with no transmission to external servers. For operations requiring internet access (advertising, analytics, and purchase management), we rely on Google (AdMob, Firebase) and RevenueCat, all of which implement industry-grade encryption and secure HTTPS connections.</p>
-
-        <!-- 9. RETENTION -->
-        <h2>9. Data Retention</h2>
-        <p>Data stored locally (preferences, mortgage comparisons) remains on your device until you uninstall the application or delete it manually. Purchase history data held by RevenueCat is retained in accordance with their own retention policy. Advertising identifier and usage analytics data are managed according to Google's data retention policies (Firebase Analytics data is retained for a maximum of 14 months by default).</p>
-
-        <!-- 10. CHANGES -->
-        <h2>10. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy periodically to reflect new legal requirements or application features. We will notify you of any changes by updating the "Last Updated" date at the top of this page and, when legally required, through the Google UMP consent form within the application.</p>
-
-        <!-- 11. CONTACT -->
-        <h2>11. Contact Us</h2>
-        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:</p>
-        <div class="contact-box">
-            <p><span class="highlight">Email:</span> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            <p><span class="highlight">Developer:</span> JarmSoft</p>
-            <p><span class="highlight">Application:</span> Vinku — Mortgage Comparison Calculator</p>
-        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
+
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Vinku</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">Vinku</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-vinku.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Public Reference Data</a></li>
+              <li><a href="#sec-en-4">4. Advertising and Consent (Google AdMob)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. Optional User Feedback</a></li>
+              <li><a href="#sec-en-7">7. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-8">8. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-9">9. Children’s Privacy</a></li>
+              <li><a href="#sec-en-10">10. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-11">11. Changes to This Policy</a></li>
+              <li><a href="#sec-en-12">12. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — Vinku | JarmSoft" data-description="Privacy Policy for Vinku by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to Vinku, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+            <p>By using Vinku, you agree to the practices described in this policy.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>Vinku does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.</p>
+            <p>JarmSoft does not operate user-profile servers and does not upload your local records to our own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Public Reference Data</h2>
+            <p>To keep reference figures up to date, Vinku may fetch publicly available financial reference indicators over an encrypted connection without sending personal information.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob)</h2>
+            <p>Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.</li>
+              <li>You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</h2>
+            <p>We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Optional User Feedback</h2>
+            <p>If you voluntarily send a comment, suggestion, or issue report from inside the application, only the message you submit and basic technical context needed to investigate it are processed.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. In-App Purchases and Subscriptions</h2>
+            <p>Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.</p>
+            <p>JarmSoft never receives, accesses, or stores your payment card details or billing credentials.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. Data Security, Retention, and Deletion</h2>
+            <p>Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.</p>
+            <p>Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies.</p>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Children’s Privacy</h2>
+            <p>Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.</p>
+            <p>Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+            <p>JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-12">
+            <h2 id="sec-en-12">12. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — Vinku | JarmSoft" data-description="Política de privacidad de Vinku, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a Vinku, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.</p>
+            <p>Al utilizar Vinku, aceptas las prácticas descritas en esta política.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>Vinku no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.</p>
+            <p>JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Datos públicos de referencia</h2>
+            <p>Para mantener actualizados los valores de referencia, Vinku puede consultar indicadores financieros públicos mediante conexión cifrada sin enviar datos personales.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y consentimiento (Google AdMob)</h2>
+            <p>Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.</li>
+              <li>Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica anónima (Firebase)</h2>
+            <p>Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Comentarios voluntarios del usuario</h2>
+            <p>Si decides enviar voluntariamente un comentario, sugerencia o aviso de incidencia desde la aplicación, únicamente se trata el mensaje que envías junto con el contexto técnico básico necesario para atenderlo.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Compras integradas y suscripciones</h2>
+            <p>Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.</p>
+            <p>JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Seguridad, conservación y borrado de datos</h2>
+            <p>Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.</p>
+            <p>Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación.</p>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Privacidad de menores</h2>
+            <p>Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Tus derechos de privacidad (RGPD y CCPA)</h2>
+            <p>Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.</p>
+            <p>Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.</p>
+            <p>JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada.</p>
+          </section>
+          <section aria-labelledby="sec-es-12">
+            <h2 id="sec-es-12">12. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — Vinku | JarmSoft" data-description="Política de privacidade de Vinku, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se à aplicação Vinku, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.</p>
+            <p>Ao utilizar Vinku, concorda com as práticas descritas nesta política.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Informação guardada no seu dispositivo</h2>
+            <p>Vinku não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.</p>
+            <p>A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Dados públicos de referência</h2>
+            <p>Para manter atualizados os valores de referência, Vinku pode consultar indicadores financeiros públicos através de ligação cifrada, sem enviar dados pessoais.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e consentimento (Google AdMob)</h2>
+            <p>As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios.</p>
+            <ul>
+              <li>No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.</li>
+              <li>Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade da Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Definições de anúncios da Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e analítica anónima (Firebase)</h2>
+            <p>Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidade e segurança do Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Comentários voluntários do utilizador</h2>
+            <p>Se enviar voluntariamente um comentário, sugestão ou relatório de problema a partir da aplicação, apenas são tratados a mensagem enviada e o contexto técnico básico necessário para análise.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Compras na aplicação e subscrições</h2>
+            <p>As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.</p>
+            <p>A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidade da RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Segurança, retenção e eliminação de dados</h2>
+            <p>As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.</p>
+            <p>Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção.</p>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Privacidade de menores</h2>
+            <p>As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato.</p>
+          </section>
+          <section aria-labelledby="sec-pt-10">
+            <h2 id="sec-pt-10">10. Os seus direitos de privacidade (RGPD e CCPA)</h2>
+            <p>Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.</p>
+            <p>Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.</p>
+            <p>A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-pt-11">
+            <h2 id="sec-pt-11">11. Alterações a esta política</h2>
+            <p>Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista.</p>
+          </section>
+          <section aria-labelledby="sec-pt-12">
+            <h2 id="sec-pt-12">12. Contacto</h2>
+            <p>Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — Vinku | JarmSoft" data-description="Politique de confidentialité de Vinku, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>La présente Politique de confidentialité s’applique à Vinku, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.</p>
+            <p>En utilisant Vinku, vous acceptez les pratiques décrites dans cette politique.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Informations stockées sur votre appareil</h2>
+            <p>Vinku ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.</p>
+            <p>JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Données publiques de référence</h2>
+            <p>Pour tenir à jour les indicateurs de référence, Vinku peut consulter des données financières publiques via une connexion chiffrée, sans transmettre aucune donnée personnelle.</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Publicité et consentement (Google AdMob)</h2>
+            <p>Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces.</p>
+            <ul>
+              <li>Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.</li>
+              <li>Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Diagnostics et statistiques anonymes (Firebase)</h2>
+            <p>Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Confidentialité et sécurité Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Retours volontaires de l’utilisateur</h2>
+            <p>Si vous envoyez volontairement un commentaire, une suggestion ou un signalement depuis l’application, seuls votre message et le contexte technique minimal nécessaire à son traitement sont utilisés.</p>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Achats intégrés et abonnements</h2>
+            <p>Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.</p>
+            <p>JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Sécurité, conservation et suppression</h2>
+            <p>Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.</p>
+            <p>Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Protection des mineurs</h2>
+            <p>Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement.</p>
+          </section>
+          <section aria-labelledby="sec-fr-10">
+            <h2 id="sec-fr-10">10. Vos droits (RGPD et CCPA)</h2>
+            <p>Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.</p>
+            <p>Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.</p>
+            <p>JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-fr-11">
+            <h2 id="sec-fr-11">11. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page.</p>
+          </section>
+          <section aria-labelledby="sec-fr-12">
+            <h2 id="sec-fr-12">12. Contact</h2>
+            <p>Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-vinku.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>
-
-

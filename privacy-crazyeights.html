@@ -1,578 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Crazy Eights</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg:          #071913;
-            --surface:     #0E261E;
-            --surface-hi:  #15382D;
-            --border:      #1C4B3D;
-            --border-hi:   #D4A24C;
-            --accent:      #D4A24C;
-            --accent-hi:   #F0C36D;
-            --coral:       #E2483D;
-            --text:        #F6F1E7;
-            --subtext:     rgba(246, 241, 231, 0.85);
-            --text-mute:   rgba(246, 241, 231, 0.55);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Crazy Eights | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for Crazy Eights by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
 
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-        html {
-            scroll-behavior: smooth;
-        }
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.65;
-            margin: 0;
-            padding: 0;
-            background-image: radial-gradient(circle at 50% 0%, #11362B 0%, #071913 75%);
-        }
-
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 40px 20px 80px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-            background-color: var(--surface);
-            padding: 48px 24px 36px;
-            border-radius: 24px;
-            border: 1px solid var(--border);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-        }
-
-        header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--coral), var(--accent), var(--coral));
-        }
-
-        .app-icon {
-            font-size: 3.2rem;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        h1 {
-            color: var(--accent-hi);
-            font-size: 2.3rem;
-            margin: 0 0 8px;
-            font-weight: 700;
-            font-family: 'Fraunces', Georgia, serif;
-            letter-spacing: 0.5px;
-        }
-
-        .app-subtitle {
-            color: var(--text-mute);
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            font-weight: 500;
-        }
-
-        .nav-lang {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 24px;
-        }
-
-        .nav-lang a {
-            display: inline-block;
-            background: var(--surface-hi);
-            color: var(--accent-hi);
-            border: 1px solid var(--border);
-            padding: 8px 16px;
-            border-radius: 999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        .nav-lang a:hover {
-            border-color: var(--accent);
-            background: var(--accent);
-            color: #071913;
-            transform: translateY(-1px);
-        }
-
-        h2 {
-            color: var(--accent);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-top: 48px;
-            font-weight: 700;
-            font-size: 1.55rem;
-            font-family: 'Fraunces', Georgia, serif;
-        }
-
-        h3 {
-            color: var(--accent-hi);
-            margin-top: 26px;
-            font-weight: 600;
-            font-size: 1.2rem;
-        }
-
-        p, li {
-            color: var(--subtext);
-            font-size: 1.02rem;
-        }
-
-        a {
-            color: var(--accent-hi);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            transition: opacity 0.2s;
-        }
-
-        a:hover {
-            opacity: 0.85;
-            color: var(--text);
-        }
-
-        .card {
-            background-color: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 28px;
-            margin-top: 24px;
-            box-shadow: 0 6px 24px rgba(0,0,0,0.25);
-        }
-
-        .card h2 {
-            margin-top: 0;
-        }
-
-        .last-updated {
-            font-size: 0.9rem;
-            color: var(--text-mute);
-            font-style: italic;
-            margin-top: 6px;
-        }
-
-        ul {
-            padding-left: 24px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--surface-hi);
-            border: 1px solid var(--border-hi);
-            color: var(--accent-hi);
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin-top: 8px;
-        }
-
-        .contact-box {
-            border-left: 4px solid var(--accent);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 16px 20px;
-            margin-top: 20px;
-        }
-
-        .contact-box p {
-            margin: 6px 0;
-        }
-
-        .highlight-box {
-            border-left: 4px solid var(--coral);
-            background-color: var(--surface-hi);
-            border-radius: 0 12px 12px 0;
-            padding: 14px 18px;
-            margin: 18px 0;
-        }
-
-        .lang-section {
-            padding-top: 20px;
-        }
-
-        .summary-box {
-            background-color: rgba(21, 56, 45, 0.65);
-            border: 1px dashed var(--border-hi);
-            border-radius: 16px;
-            padding: 24px;
-            margin-top: 30px;
-        }
-
-        strong {
-            color: var(--text);
-        }
-
-        code {
-            background: rgba(0, 0, 0, 0.35);
-            padding: 2px 6px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            color: var(--accent-hi);
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 60px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--text-mute);
-            font-size: 0.9rem;
-        }
-    </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
 
-<div class="container">
-    <header>
-        <span class="app-icon" aria-hidden="true">♠ ♥ ♦ ♣</span>
-        <h1>Crazy Eights</h1>
-        <p class="app-subtitle">Crazy Eights &bull; Mau-Mau &bull; Switch &bull; Chúpate 2 &bull; JarmSoft</p>
-        <span class="badge">Privacy Policy / Política de Privacidad</span>
-        <p class="last-updated">Last Updated: 14 December 2026 / Última actualización: 14 de diciembre de 2026</p>
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
 
-        <nav class="nav-lang">
-            <a href="#english">English</a>
-            <a href="#espanol">Español</a>
-        </nav>
-    </header>
-
-    <!-- ======================================================== -->
-    <!-- ENGLISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="english" class="lang-section" lang="en">
-        <div class="card">
-            <h2>Privacy Policy (English)</h2>
-            <p>Welcome to <strong>Crazy Eights</strong>, a card game for Android and iOS with the Crazy Eights, Mau-Mau, Switch and Chúpate 2 rule sets, developed and published by <strong>JarmSoft</strong> ("we", "us", or "our"). This Privacy Policy explains how data is handled when you use the app.</p>
-            <p>By using the app you accept the practices described here. We follow the policies of Google Play and the Apple App Store, the European Union <strong>General Data Protection Regulation (GDPR)</strong>, the UK GDPR and the <strong>California Consumer Privacy Act (CCPA)</strong>.</p>
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
         </div>
 
-        <h2>1. Overview</h2>
-        <ul>
-            <li><strong>No accounts, no servers of our own:</strong> The app does not ask you to register or sign in, and we do not run any servers of our own. In solo play and local Wi-Fi group mode, your cards never leave your phone (or the phones at your local table). The only data that leaves your device is processed by the third-party services listed in section 3 or, if you choose to use the <strong>optional online multiplayer mode</strong>, transmitted encrypted (TLS) through <strong>Firebase Realtime Database (<code>europe-west1</code>)</strong> for match state and preset quick messages, and stored in <strong>Cloud Firestore (<code>eur3</code>)</strong> for player reports (see section 4).</li>
-            <li><strong>Fair play:</strong> Cards are dealt at random. In solo play, computer players run locally on your device and never see your cards.</li>
-            <li><strong>No real money:</strong> The game is for entertainment only. There is no betting, gambling, real money or real-world prizes.</li>
-        </ul>
-
-        <h2>2. Data Stored Locally on Your Device</h2>
-        <p>The app uses your device's local storage (<code>shared_preferences</code>) to save:</p>
-        <ul>
-            <li><strong>Game progress:</strong> the match in progress so you can resume it.</li>
-            <li><strong>Statistics and progress rewards:</strong> games played, wins, streaks, badges, daily challenges and unlocked cosmetics.</li>
-            <li><strong>Settings:</strong> language, game variant and rules, speed, sound, music, vibration, accessibility options, table and card-back designs.</li>
-        </ul>
-        <p><em>This data stays on your device (except, in local group mode, the name, avatar, game moves, quick reactions and whether the host has Pro shared directly with the phones at the same table, and, in optional online multiplayer, your online profile, match state and preset quick messages relayed via Firebase; see section 4). Uninstalling the app or clearing its storage deletes local data.</em></p>
-
-        <h2>3. Third-Party Services and Data Handling</h2>
-        <p>To offer the game for free, keep it stable and process the optional ad-removal purchase, the app uses the following services.</p>
-
-        <h3>A. Google AdMob and Google UMP (advertising and consent)</h3>
-        <ul>
-            <li>We use <strong>Google AdMob</strong> to show ads. AdMob may collect the advertising identifier of your device (the Android Advertising ID, AAID, or the Apple Identifier for Advertisers, IDFA), IP address, device model, operating system version and general connection type, for ad delivery, frequency capping, fraud prevention and, with your consent, personalised ads.</li>
-            <li>Full-screen ads appear only between hands or games, never during the tutorial or your first welcome match. Banners appear only in menus and in a fixed strip at the top of the table, never during the tutorial and never over cards or buttons. Rewarded ads are optional. Players who buy Pro see no ads.</li>
-            <li><strong>Google User Messaging Platform (UMP):</strong> where the law requires it (for example the EEA and the UK), UMP asks for your consent before personalised ads are requested.</li>
-            <li><strong>On iPhone and iPad:</strong> the system may also ask whether the app may track you across other companies' apps and websites (App Tracking Transparency). If you decline, only non-personalised ads are shown; the game works the same.</li>
-            <li>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from sites or apps</a>.</li>
-        </ul>
-
-        <h3>B. In-app purchases (Google Play, Apple App Store and RevenueCat)</h3>
-        <ul>
-            <li>The app offers an optional one-time purchase (<strong>Pro</strong>) that removes ads. Payments are processed by <strong>Google Play</strong> (Google Play Billing) on Android and by the <strong>Apple App Store</strong> (In-App Purchase) on iOS; we never see or store your payment details.</li>
-            <li><strong>RevenueCat</strong> manages the purchase so it can be restored after a reinstall. It receives an anonymous app user ID and the purchase receipt. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
-            <li><strong>Google Play</strong> and the <strong>Apple App Store</strong> also handle installation and updates of the app under their own privacy policies (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>).</li>
-        </ul>
-
-        <h3>C. Firebase Analytics, Crashlytics and Remote Config</h3>
-        <ul>
-            <li><strong>Firebase Analytics:</strong> anonymous usage events (for example, a game finished, a variant chosen or a setting changed) to understand which features are used. Events carry only short labels and numbers; we never record the cards you play or hold, and never any text you write.</li>
-            <li><strong>Firebase Crashlytics:</strong> crash reports with the error trace, device model, operating system version and an installation identifier, to fix technical problems.</li>
-            <li><strong>Firebase Remote Config:</strong> downloads configuration values (for example how often ads appear). The service receives an installation identifier and basic device information to deliver them.</li>
-            <li>See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</li>
-        </ul>
-
-        <h3>D. Optional feedback form (Cloud Firestore and Firebase Authentication)</h3>
-        <ul>
-            <li>The app includes an optional form to send suggestions or bug reports. Sending it is your choice. The form does not ask for an email address, so we cannot reply unless you write to us.</li>
-            <li>The message, its category (suggestion, bug or other), the app version and build, and the operating system name and version are stored in <strong>Google Cloud Firestore</strong>, together with an anonymous identifier created by an <strong>anonymous Firebase Authentication</strong> session (no account, no password). If there is no connection, the message is kept on your device and sent the next time the app starts.</li>
-            <li>They are used only to improve the game. They are not sold, shared with third parties or used for advertising.</li>
-            <li>You can ask us to delete what you sent by writing to <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-        </ul>
-
-        <h3>E. Google Play Games Services (optional, Android)</h3>
-        <ul>
-            <li>On Android, you may optionally connect your <strong>Google Play Games</strong> account to sync your game progress (statistics, badges, daily streak and unlocked milestones) via <strong>Saved Games</strong>, unlock achievements and submit scores to leaderboards.</li>
-            <li>Connecting is entirely voluntary and the game works offline without it. JarmSoft does not store your Google account details; this data is handled by Google under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-        </ul>
-
-        <h2>4. Playing with Friends (Group Mode)</h2>
-        <p>Crazy Eights lets you play at the same table with friends who are nearby, each on their own phone. This mode is optional and available on Android; on iPhone it is coming soon. This is what it uses:</p>
-        <ul>
-            <li><strong>Camera:</strong> used only to read the table's QR code so you can join it. Images are not stored or sent anywhere.</li>
-            <li><strong>Local Wi-Fi network:</strong> the host's phone creates a local Wi-Fi network that does not need internet. Everyone can also use a Wi-Fi network they already share.</li>
-            <li><strong>What travels between the phones at the table:</strong> only the name and avatar each player has chosen, the game moves, the quick reactions (drawn icons, no free text), and whether the host has Pro (so the other phones can show an ad-free table). Nothing goes through JarmSoft servers.</li>
-            <li><strong>Location (Android 8&ndash;12 only):</strong> this permission is requested only on those versions, because Android requires it to create that local network; on Android 8&ndash;9 it may also be requested to join a table. Location is never read or stored.</li>
-            <li><strong>&ldquo;Nearby Wi-Fi devices&rdquo; (Android 13 and newer):</strong> on these versions Android uses this permission to connect the phones at the table.</li>
-            <li><strong>Notification:</strong> while you host a table, a &ldquo;table open&rdquo; notification is shown.</li>
-            <li><strong>Invitation by link:</strong> joining through a link uses the Google Play install referrer, which the app reads once after installing to find a table invitation, only to join that table.</li>
-        </ul>
-        <p>If you have any questions, write to us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h3>Online Multiplayer (Optional)</h3>
-        <p>Crazy Eights also lets you play online in private rooms (via a 6-character code) or in Quick Match against other players. This mode is completely optional:</p>
-        <ul>
-            <li><strong>Anonymous Firebase Authentication:</strong> when you use online features, the app creates an anonymous session identifier (no email, no password, no personal account required).</li>
-            <li><strong>Firebase Realtime Database (europe-west1):</strong> used to coordinate online game rooms, quick matchmaking queues, your chosen display name, avatar, League division, friend code, friends list, direct room invitations, and blocked players list.</li>
-            <li><strong>Cloud Firestore (<code>eur3</code>, player reports):</strong> if you report a player for inappropriate behavior or an offensive name, the report (anonymous reporter ID, reported player ID and display name, selected reason, optional room code, app version, and timestamp) is stored in Cloud Firestore (European multi-region <code>eur3</code>) solely for moderation.</li>
-            <li><strong>No free-text chat:</strong> online tables do not allow free-text messages. Players can only communicate with 6 drawn reaction icons and 6 preset quick phrases, and you can mute reactions or block any player at any time.</li>
-            <li><strong>Deleting your online data:</strong> you can permanently delete your online profile, friend code, friends list, recent rivals, and blocked players at any time in the app under <strong>Settings &rarr; Pro &amp; Privacy &rarr; Delete my online data</strong> (your local stats and Pro purchase are not affected).</li>
-        </ul>
-
-        <h2>5. Legal Basis for Processing</h2>
-        <p>The data controller for the processing described here is <strong>JarmSoft</strong>, an independent developer based in Spain (contact in section 12). Where the GDPR applies, we rely on:</p>
-        <ul>
-            <li><strong>Consent</strong> (Art. 6(1)(a) GDPR) for personalised ads (via Google UMP) and for the optional feedback form. You can withdraw consent at any time in <em>Privacy options</em> without affecting prior processing.</li>
-            <li><strong>Performance of a contract</strong> (Art. 6(1)(b) GDPR) for the optional Pro purchase (handled by Google Play, Apple App Store and RevenueCat so it can be delivered and restored) and to provide the <strong>optional online multiplayer service</strong> requested by the user (rooms, matchmaking, online profile, friends list and invitations).</li>
-            <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR) for usage analytics (Firebase Analytics, without cards or free text), crash reports (Firebase Crashlytics), configuration values (Remote Config), non-personalised ad delivery (frequency capping and fraud prevention), and <strong>moderation and community safety through player reports</strong>.</li>
-        </ul>
-
-        <h2>6. How Long Data Is Kept</h2>
-        <ul>
-            <li><strong>On your device:</strong> until you uninstall the app or clear its storage.</li>
-            <li><strong>Online rooms and matchmaking queues:</strong> ephemeral; they are deleted automatically when the room closes or expires.</li>
-            <li><strong>Online profile, friends list and blocked players:</strong> your online profile, friend code, friends list, recent rivals and blocked players list are kept until you delete them in the app under <strong>Settings &rarr; Pro &amp; Privacy &rarr; Delete my online data</strong>.</li>
-            <li><strong>Player moderation reports:</strong> kept for up to <strong>12 months</strong> (or only for as long as strictly necessary to handle safety incidents).</li>
-            <li><strong>Firebase Analytics:</strong> event data is kept for <strong>14 months</strong> and then deleted automatically.</li>
-            <li><strong>Firebase Crashlytics:</strong> crash reports are kept for <strong>90 days</strong>.</li>
-            <li><strong>Optional feedback messages:</strong> kept for up to <strong>24 months</strong> and then deleted (or earlier if you ask).</li>
-            <li><strong>Purchases (Google Play, Apple App Store, RevenueCat) and ads (AdMob):</strong> kept by those providers for as long as their own policies and legal obligations (for example tax records) require.</li>
-        </ul>
-
-        <h2>7. International Transfers</h2>
-        <p>Optional online multiplayer data in Firebase Realtime Database is hosted in <strong>Europe (<code>europe-west1</code>)</strong>, and optional feedback and player moderation reports in Cloud Firestore are stored in the <strong>European multi-region (<code>eur3</code>)</strong>. Global services from Google / Firebase (AdMob, Analytics, Crashlytics, Remote Config, Google Play), Apple App Store and RevenueCat may process data on servers outside the European Economic Area (including the United States); those transfers rely on the <strong>EU-US Data Privacy Framework</strong> where the provider is certified, or on the European Commission's <strong>Standard Contractual Clauses (SCC)</strong>.</p>
-
-        <h2>8. User Rights and Privacy Controls</h2>
-
-        <div class="highlight-box">
-            <p><strong>Managing consent:</strong> you can review, change or withdraw your advertising consent at any time in the app under <strong>Settings &rarr; Pro &amp; Privacy &rarr; Privacy options</strong> (shown where consent applies).</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Android Advertising ID (AAID):</strong> you can reset or delete it in your device settings:</p>
-            <ul>
-                <li><strong>Android 12 and later:</strong> <em>Settings &rarr; Google &rarr; All services &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>), then <strong>"Delete advertising ID"</strong> or <strong>"Reset advertising ID"</strong>.</li>
-                <li><strong>Older versions:</strong> <em>Settings &rarr; Google &rarr; Ads</em>, then <strong>"Opt out of Ads Personalization"</strong>.</li>
-            </ul>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Apple Identifier for Advertisers (IDFA), iPhone and iPad:</strong> you can stop apps from asking to track you in <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>, and reset the advertising identifier or limit ad personalisation in <em>Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising</em>.</p>
-        </div>
-
-        <p><strong>GDPR / CCPA rights:</strong> if you live in the EEA, the UK, California or another place with data protection laws, you may ask for access to or deletion of your data and object to its use for personalised advertising. You can delete your online multiplayer data directly in <strong>Settings &rarr; Pro &amp; Privacy &rarr; Delete my online data</strong>. For any other data held by the services in section 3 or feedback/moderation records, contact us at <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a> and we will help you. You may also lodge a complaint with the Spanish data protection authority (<strong>AEPD</strong>, <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>) or your local authority.</p>
-
-        <h2>9. Children's Privacy</h2>
-        <p>Crazy Eights is a general-audience game and is <strong>not directed at children under 13</strong> (or under 16 in the EEA). We do not knowingly collect personal information from them. If you believe a child has provided us with personal information, contact us and we will help delete it.</p>
-
-        <h2>10. Security of Your Data</h2>
-        <p>In solo play and local Wi-Fi group mode, your cards never leave your phone (in group mode, only your name, avatar, game moves, quick reactions and whether the host has Pro travel directly between the phones at your local table; see section 4), and local game data stays in your device's private app storage protected by the Android and iOS sandboxes. In the <strong>optional online multiplayer mode</strong>, match states and preset quick messages transit encrypted over HTTPS / TLS through <strong>Firebase Realtime Database (<code>europe-west1</code>)</strong>, and player moderation reports are stored in <strong>Cloud Firestore (<code>eur3</code>)</strong>. All communication with Google, Firebase, Apple and RevenueCat services uses HTTPS / TLS encryption.</p>
-
-        <h2>11. Changes to This Privacy Policy</h2>
-        <p>We may update this policy from time to time. Changes will be posted on this page with a new "Last Updated" date.</p>
-
-        <div class="card">
-            <h2>12. Contact Information</h2>
-            <div class="contact-box">
-                <p><strong>Developer:</strong> JarmSoft</p>
-                <p><strong>Application:</strong> Crazy Eights</p>
-                <p><strong>Email:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ======================================================== -->
-    <!-- SPANISH VERSION                                          -->
-    <!-- ======================================================== -->
-    <section id="espanol" class="lang-section" lang="es">
-        <div class="card">
-            <h2>Política de Privacidad (Español)</h2>
-            <p>Bienvenido a <strong>Crazy Eights</strong>, un juego de cartas para Android e iOS con las reglas de Crazy Eights, Mau-Mau, Switch y Chúpate 2, desarrollado y publicado por <strong>JarmSoft</strong> («nosotros»). Esta Política de Privacidad explica cómo se tratan los datos al usar la aplicación.</p>
-            <p>Al usar la aplicación aceptas lo descrito aquí. Seguimos las políticas de <strong>Google Play</strong> y de la <strong>App Store de Apple</strong>, el Reglamento General de Protección de Datos de la Unión Europea (<strong>RGPD</strong>), el RGPD del Reino Unido y la ley de California (<strong>CCPA</strong>).</p>
-        </div>
-
-        <h2>1. Resumen</h2>
-        <ul>
-            <li><strong>Sin cuentas ni servidores propios:</strong> la aplicación no te pide registrarte ni iniciar sesión, y no gestionamos servidores propios. En el juego en solitario o en Wi-Fi local, tus cartas no salen del teléfono (en modo grupo solo viajan entre los móviles de tu mesa). Los únicos datos que salen de tu dispositivo los tratan los servicios de terceros del apartado 3 o, si eliges usar el <strong>modo online opcional</strong>, los estados de partida y mensajes rápidos predefinidos transitan cifrados (TLS) a través de <strong>Firebase Realtime Database (<code>europe-west1</code>)</strong> y los reportes de jugadores se guardan en <strong>Cloud Firestore (<code>eur3</code>)</strong> (ver apartado 4).</li>
-            <li><strong>Juego limpio:</strong> el reparto es aleatorio. En solitario, los jugadores controlados por el móvil funcionan en tu dispositivo y nunca ven tus cartas.</li>
-            <li><strong>Sin dinero real:</strong> el juego es solo de entretenimiento. No hay apuestas, dinero real ni premios.</li>
-        </ul>
-
-        <h2>2. Datos Almacenados Localmente</h2>
-        <p>La aplicación usa el almacenamiento local de tu dispositivo (<code>shared_preferences</code>) para guardar:</p>
-        <ul>
-            <li><strong>Progreso de la partida:</strong> la partida en curso, para que puedas retomarla.</li>
-            <li><strong>Estadísticas y recompensas de progreso:</strong> partidas jugadas, victorias, rachas, insignias, retos diarios y cosméticos desbloqueados.</li>
-            <li><strong>Ajustes:</strong> idioma, variante y reglas, velocidad, sonido, música, vibración, accesibilidad, diseños de mesa y de reverso de cartas.</li>
-        </ul>
-        <p><em>Estos datos se quedan en tu dispositivo (salvo, en el modo grupo local, el nombre, el avatar, las jugadas, las reacciones rápidas y si el anfitrión tiene Pro, que se comparten directamente con los móviles de la misma mesa, y, en el modo online opcional, tu perfil online, el estado de la partida y los mensajes rápidos que transitan por Firebase; ver apartado 4). Si desinstalas la aplicación o borras sus datos, desaparecen los datos locales.</em></p>
-
-        <h2>3. Servicios de Terceros</h2>
-        <p>Para ofrecer el juego gratis, mantenerlo estable y gestionar la compra opcional para quitar anuncios, la aplicación usa estos servicios.</p>
-
-        <h3>A. Google AdMob y Google UMP (publicidad y consentimiento)</h3>
-        <ul>
-            <li>Usamos <strong>Google AdMob</strong> para mostrar anuncios. AdMob puede recoger el identificador de publicidad de tu dispositivo (el ID de publicidad de Android, AAID, o el Identificador para Anunciantes de Apple, IDFA), la dirección IP, el modelo del dispositivo, la versión del sistema y el tipo de conexión, para servir anuncios, limitar su frecuencia, evitar fraudes y, con tu consentimiento, personalizarlos.</li>
-            <li>Los anuncios a pantalla completa aparecen solo entre manos o partidas, nunca en el tutorial ni en tu 1.ª partida de bienvenida. Los banners aparecen solo en los menús y en una franja fija en la parte superior de la mesa, nunca durante el tutorial ni sobre cartas o botones. Los anuncios con premio son opcionales. Quien compra Pro no ve anuncios.</li>
-            <li><strong>Google User Messaging Platform (UMP):</strong> donde la ley lo exige (por ejemplo el EEE y el Reino Unido), UMP pide tu consentimiento antes de solicitar anuncios personalizados.</li>
-            <li><strong>En iPhone y iPad:</strong> el sistema también puede preguntarte si la app puede hacer seguimiento de tu actividad en apps y sitios web de otras empresas (App Tracking Transparency). Si lo rechazas, solo se muestran anuncios no personalizados; el juego funciona igual.</li>
-            <li>Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">cómo usa Google la información de sitios y apps</a>.</li>
-        </ul>
-
-        <h3>B. Compras dentro de la app (Google Play, App Store de Apple y RevenueCat)</h3>
-        <ul>
-            <li>La aplicación ofrece una compra única opcional (<strong>Pro</strong>) que quita los anuncios. Los pagos los procesa <strong>Google Play</strong> (Google Play Billing) en Android y la <strong>App Store de Apple</strong> (compras dentro de la app) en iOS; nosotros nunca vemos ni guardamos tus datos de pago.</li>
-            <li><strong>RevenueCat</strong> gestiona la compra para poder restaurarla tras reinstalar. Recibe un identificador anónimo de usuario de la app y el recibo de la compra. Consulta la <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">política de privacidad de RevenueCat</a>.</li>
-            <li><strong>Google Play</strong> y la <strong>App Store de Apple</strong> también gestionan la instalación y las actualizaciones según sus propias políticas de privacidad (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/es-ww/" target="_blank" rel="noopener">Apple</a>).</li>
-        </ul>
-
-        <h3>C. Firebase Analytics, Crashlytics y Remote Config</h3>
-        <ul>
-            <li><strong>Firebase Analytics:</strong> eventos de uso anónimos (por ejemplo, una partida terminada, una variante elegida o un ajuste cambiado) para saber qué funciones se usan. Los eventos llevan solo etiquetas cortas y números; nunca registramos las cartas que juegas ni que tienes, ni ningún texto que escribas.</li>
-            <li><strong>Firebase Crashlytics:</strong> informes de fallos con la traza del error, el modelo del dispositivo, la versión del sistema y un identificador de instalación, para corregir problemas técnicos.</li>
-            <li><strong>Firebase Remote Config:</strong> descarga valores de configuración (por ejemplo, la frecuencia de los anuncios). El servicio recibe un identificador de instalación y datos básicos del dispositivo para entregarlos.</li>
-            <li>Consulta <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidad y seguridad en Firebase</a>.</li>
-        </ul>
-
-        <h3>D. Formulario de comentarios opcional (Cloud Firestore y Firebase Authentication)</h3>
-        <ul>
-            <li>La aplicación incluye un formulario opcional para enviar sugerencias o fallos. Enviarlo es decisión tuya. El formulario no pide correo electrónico, así que no podemos responderte salvo que nos escribas tú.</li>
-            <li>El mensaje, su categoría (sugerencia, fallo u otro), la versión y compilación de la app y el nombre y versión del sistema operativo se guardan en <strong>Google Cloud Firestore</strong>, junto con un identificador anónimo creado por una sesión de <strong>Firebase Authentication anónima</strong> (sin cuenta ni contraseña). Si no hay conexión, el mensaje se guarda en tu dispositivo y se envía la próxima vez que se abra la app.</li>
-            <li>Se usan solo para mejorar el juego. No se venden, no se ceden a terceros ni se usan para publicidad.</li>
-            <li>Puedes pedirnos que borremos lo que enviaste escribiendo a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</li>
-        </ul>
-
-        <h3>E. Servicios de Juegos de Google Play (opcional, Android)</h3>
-        <ul>
-            <li>En Android puedes conectar de forma opcional tu cuenta de <strong>Google Play Games</strong> para sincronizar tu progreso de juego (estadísticas, insignias, racha diaria y hitos desbloqueados) mediante <strong>Juegos guardados</strong>, desbloquear logros y enviar puntuaciones a los marcadores.</li>
-            <li>Conectarse es totalmente voluntario y el juego funciona sin conexión aunque no lo hagas. JarmSoft no almacena los datos de tu cuenta de Google; esos datos los gestiona Google conforme a la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.</li>
-        </ul>
-
-        <h2>4. Jugar con Amigos (Modo Grupo)</h2>
-        <p>Crazy Eights permite jugar en la misma mesa con amigos que están cerca, cada uno en su móvil. Este modo es opcional y está disponible en Android; en iPhone llegará próximamente. Esto es lo que usa:</p>
-        <ul>
-            <li><strong>Cámara:</strong> solo se usa para leer el código QR de la mesa y entrar en ella. Las imágenes no se guardan ni se envían a ningún sitio.</li>
-            <li><strong>Red Wi-Fi local:</strong> el móvil del anfitrión crea una red Wi-Fi local que no necesita internet. También se puede usar una Wi-Fi que todos compartan.</li>
-            <li><strong>Qué viaja entre los móviles de la mesa:</strong> solo el nombre y el avatar que cada jugador ha elegido, las jugadas de la partida, las reacciones rápidas (iconos dibujados, sin texto libre) y si el anfitrión tiene Pro (para que los demás móviles muestren una mesa sin anuncios). Nada pasa por servidores de JarmSoft.</li>
-            <li><strong>Ubicación (solo en Android 8&ndash;12):</strong> se pide este permiso únicamente en esas versiones, porque Android lo exige para crear esa red local; en Android 8&ndash;9 también se puede pedir para unirse a una mesa. La ubicación nunca se lee ni se guarda.</li>
-            <li><strong>«Dispositivos Wi-Fi cercanos» (Android 13 o superior):</strong> en estas versiones Android usa este permiso para conectar los móviles de la mesa.</li>
-            <li><strong>Notificación:</strong> mientras abres una mesa como anfitrión, aparece una notificación de «mesa abierta».</li>
-            <li><strong>Invitación por enlace:</strong> al entrar con un enlace se usa el <em>referrer</em> de instalación de Google Play, que la app lee una sola vez tras instalarse para buscar una invitación a una mesa, solo para unirse a esa mesa.</li>
-        </ul>
-        <p>Si tienes dudas, escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>.</p>
-
-        <h3>Juego en línea (Opcional)</h3>
-        <p>Crazy Eights también permite jugar en línea en salas privadas (mediante un código de 6 caracteres) o en Partida rápida contra otros jugadores. Este modo es totalmente opcional:</p>
-        <ul>
-            <li><strong>Sesión anónima de Firebase Authentication:</strong> al usar funciones en línea, la aplicación crea un identificador de sesión anónimo (sin correo electrónico, sin contraseña y sin cuenta personal).</li>
-            <li><strong>Firebase Realtime Database (europe-west1):</strong> se utiliza para coordinar las salas en línea, las colas de partida rápida, tu nombre visible elegido, avatar, división de Liga, código de amigo, lista de amigos, invitaciones directas y lista de jugadores bloqueados.</li>
-            <li><strong>Cloud Firestore (<code>eur3</code>, reportes de jugadores):</strong> si reportas a un jugador por comportamiento inadecuado o nombre ofensivo, el reporte (identificador anónimo de quien reporta, identificador y nombre del jugador reportado, motivo seleccionado, código de sala opcional, versión de la app y fecha) se guarda en Cloud Firestore (multirregión europea <code>eur3</code>) únicamente para moderación.</li>
-            <li><strong>Sin chat libre:</strong> las mesas en línea no permiten escribir mensajes de texto libre. Los jugadores solo pueden comunicarse con 6 iconos de reacción y 6 frases rápidas predefinidas, y puedes silenciar reacciones o bloquear a cualquier jugador en cualquier momento.</li>
-            <li><strong>Borrado de tus datos en línea:</strong> puedes eliminar de forma permanente tu perfil en línea, código de amigo, lista de amigos, rivales recientes y jugadores bloqueados en cualquier momento desde la app en <strong>Ajustes &rarr; Pro y Privacidad &rarr; Borrar mis datos en línea</strong> (tus estadísticas locales y tu compra Pro no se ven afectadas).</li>
-        </ul>
-
-        <h2>5. Base Jurídica del Tratamiento</h2>
-        <p>El responsable del tratamiento descrito aquí es <strong>JarmSoft</strong>, desarrollador independiente con sede en España (contacto en el apartado 12). Donde se aplica el RGPD, nos basamos en:</p>
-        <ul>
-            <li><strong>Consentimiento</strong> (art. 6.1.a RGPD) para los anuncios personalizados (mediante Google UMP) y para el formulario de comentarios opcional. Puedes retirarlo en cualquier momento en <em>Opciones de privacidad</em> sin que afecte a lo tratado antes.</li>
-            <li><strong>Ejecución de un contrato</strong> (art. 6.1.b RGPD) para la compra opcional de Pro (gestionada por Google Play, App Store de Apple y RevenueCat para poder entregarla y restaurarla) y para prestar el <strong>servicio multijugador online opcional</strong> solicitado por el usuario (salas, emparejamiento, perfil online, lista de amigos e invitaciones).</li>
-            <li><strong>Interés legítimo</strong> (art. 6.1.f RGPD) para la analítica de uso (Firebase Analytics, sin cartas ni texto libre), los informes de fallos (Firebase Crashlytics), los valores de configuración (Remote Config), la entrega de anuncios no personalizados (limitación de frecuencia y prevención del fraude) y la <strong>moderación y seguridad de la comunidad mediante reportes de jugadores</strong>.</li>
-        </ul>
-
-        <h2>6. Plazos de Conservación</h2>
-        <ul>
-            <li><strong>En tu dispositivo:</strong> hasta que desinstales la aplicación o borres sus datos.</li>
-            <li><strong>Salas online y colas de emparejamiento:</strong> son efímeras y se borran automáticamente al cerrarse o expirar.</li>
-            <li><strong>Perfil online, lista de amigos y bloqueos:</strong> tu perfil en línea, código de amigo, lista de amigos, rivales recientes y lista de bloqueados se conservan hasta que los borres desde la app en <strong>Ajustes &rarr; Pro y Privacidad &rarr; Borrar mis datos en línea</strong>.</li>
-            <li><strong>Reportes de moderación:</strong> se conservan hasta <strong>12 meses</strong> (o el tiempo estrictamente necesario para gestionar incidencias de seguridad).</li>
-            <li><strong>Firebase Analytics:</strong> los datos de eventos se conservan <strong>14 meses</strong> y después se eliminan automáticamente.</li>
-            <li><strong>Firebase Crashlytics:</strong> los informes de fallos se conservan <strong>90 días</strong>.</li>
-            <li><strong>Mensajes de comentarios opcionales:</strong> se conservan hasta <strong>24 meses</strong> y después se eliminan (o antes, si lo pides).</li>
-            <li><strong>Compras (Google Play, App Store de Apple, RevenueCat) y anuncios (AdMob):</strong> los conservan esos proveedores el tiempo que exijan sus propias políticas y las obligaciones legales (por ejemplo, fiscales).</li>
-        </ul>
-
-        <h2>7. Transferencias Internacionales</h2>
-        <p>Los datos del modo multijugador online en Firebase Realtime Database se alojan en <strong>Europa (<code>europe-west1</code>)</strong>, y el formulario de comentarios y los reportes de jugadores en Cloud Firestore se guardan en la <strong>multirregión europea (<code>eur3</code>)</strong>. Los servicios globales de Google / Firebase (AdMob, Analytics, Crashlytics, Remote Config, Google Play), la App Store de Apple y RevenueCat pueden tratar datos fuera del Espacio Económico Europeo (incluidos Estados Unidos), al amparo del <strong>Marco de Privacidad de Datos UE-EE. UU.</strong> cuando el proveedor esté certificado o mediante las <strong>cláusulas contractuales tipo (SCC)</strong> de la Comisión Europea.</p>
-
-        <h2>8. Derechos del Usuario y Controles de Privacidad</h2>
-
-        <div class="highlight-box">
-            <p><strong>Gestión del consentimiento:</strong> puedes revisar, cambiar o retirar tu consentimiento de publicidad en cualquier momento dentro de la aplicación, en <strong>Ajustes &rarr; Pro y Privacidad &rarr; Opciones de privacidad</strong> (aparece donde el consentimiento es aplicable).</p>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>ID de publicidad de Android (AAID):</strong> puedes restablecerlo o eliminarlo en los ajustes del dispositivo:</p>
-            <ul>
-                <li><strong>Android 12 o posterior:</strong> <em>Ajustes &rarr; Google &rarr; Todos los servicios &rarr; Anuncios</em> (o <em>Ajustes &rarr; Privacidad &rarr; Anuncios</em>) y <strong>«Eliminar ID de publicidad»</strong> o <strong>«Restablecer ID de publicidad»</strong>.</li>
-                <li><strong>Versiones anteriores:</strong> <em>Ajustes &rarr; Google &rarr; Anuncios</em> y <strong>«Inhabilitar la personalización de anuncios»</strong>.</li>
-            </ul>
-        </div>
-
-        <div class="highlight-box">
-            <p><strong>Identificador para Anunciantes de Apple (IDFA), iPhone y iPad:</strong> puedes impedir que las apps te pidan seguimiento en <em>Ajustes &rarr; Privacidad y seguridad &rarr; Seguimiento</em>, y restablecer el identificador de publicidad o limitar la personalización en <em>Ajustes &rarr; Privacidad y seguridad &rarr; Publicidad de Apple</em>.</p>
-        </div>
-
-        <p><strong>Derechos RGPD / CCPA:</strong> si resides en el EEE, el Reino Unido, California u otro lugar con leyes de protección de datos, puedes pedir acceso a tus datos o su eliminación y oponerte a su uso para publicidad personalizada. Puedes borrar tus datos del modo online directamente desde <strong>Ajustes &rarr; Pro y Privacidad &rarr; Borrar mis datos en línea</strong>. Para cualquier otro dato tratado por los servicios del apartado 3 o registros de comentarios/moderación, escríbenos a <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a> y te ayudaremos. También puedes reclamar ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>) o la autoridad de tu país.</p>
-
-        <h2>9. Privacidad de Menores</h2>
-        <p>Crazy Eights es un juego para todos los públicos y <strong>no está dirigido a menores de 13 años</strong> (ni de 16 en el EEE). No recogemos conscientemente información personal de menores. Si crees que un menor nos ha facilitado datos personales, contacta con nosotros y te ayudaremos a eliminarlos.</p>
-
-        <h2>10. Seguridad de los Datos</h2>
-        <p>En el juego en solitario o en Wi-Fi local, tus cartas no salen del teléfono (en modo grupo solo el nombre, el avatar, las jugadas, las reacciones rápidas y si el anfitrión tiene Pro viajan directamente entre los móviles de tu mesa; ver apartado 4), y los datos locales permanecen en el almacenamiento privado de la aplicación protegido por el aislamiento (sandbox) de Android e iOS. En el <strong>modo online opcional</strong>, los estados de partida y los mensajes rápidos predefinidos transitan cifrados mediante HTTPS / TLS a través de <strong>Firebase Realtime Database (<code>europe-west1</code>)</strong>, y los reportes de jugadores se guardan en <strong>Cloud Firestore (<code>eur3</code>)</strong>. Toda comunicación con los servicios de Google, Firebase, Apple y RevenueCat usa cifrado HTTPS / TLS.</p>
-
-        <h2>11. Cambios en esta Política</h2>
-        <p>Podemos actualizar esta política de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de «Última actualización».</p>
-
-        <div class="card">
-            <h2>12. Contacto</h2>
-            <div class="contact-box">
-                <p><strong>Desarrollador:</strong> JarmSoft</p>
-                <p><strong>Juego:</strong> Crazy Eights</p>
-                <p><strong>Correo electrónico:</strong> <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a></p>
-            </div>
-        </div>
-    </section>
-
-    <div class="footer">
-        <p>&copy; 2026 JarmSoft</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
     </div>
-</div>
+  </header>
 
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Crazy Eights</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">Crazy Eights</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-crazyeights.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Optional Multiplayer Sessions</a></li>
+              <li><a href="#sec-en-4">4. Advertising and Consent (Google AdMob)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. Optional User Feedback</a></li>
+              <li><a href="#sec-en-7">7. Google Play Games Services (Optional)</a></li>
+              <li><a href="#sec-en-8">8. In-App Purchases and Subscriptions</a></li>
+              <li><a href="#sec-en-9">9. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-10">10. Children’s Privacy</a></li>
+              <li><a href="#sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-12">12. Changes to This Policy</a></li>
+              <li><a href="#sec-en-13">13. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — Crazy Eights | JarmSoft" data-description="Privacy Policy for Crazy Eights by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to Crazy Eights, developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+            <p>By using Crazy Eights, you agree to the practices described in this policy.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>Crazy Eights does not require an account or login. Settings, preferences, and user entries created within the application are stored locally on your device.</p>
+            <p>JarmSoft does not operate user-profile servers and does not upload your local records to our own servers.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Optional Multiplayer Sessions</h2>
+            <p>Crazy Eights can be played offline. If you choose to join or host an optional multiplayer session with other players, only the minimal technical session data and display name you choose are exchanged while the match is active. Active match state is not retained after the game ends; where optional social or leaderboard features are enabled, only minimal pseudonymous identifiers needed to operate them are stored.</p>
+            <p>Optional local multiplayer may request camera permission solely to scan table QR codes and system local-network permissions to discover nearby devices. Neither camera images nor location data are stored or transmitted.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob)</h2>
+            <p>Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.</li>
+              <li>You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Anonymous Analytics (Firebase)</h2>
+            <p>We use Google Firebase services to monitor application stability, diagnose technical errors, and understand general, aggregated usage patterns. These diagnostics rely on pseudonymous technical identifiers and device metadata (such as OS version and crash logs) solely to maintain and improve reliability.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Optional User Feedback</h2>
+            <p>If you voluntarily send a comment, suggestion, or issue report from inside the application, only the message you submit and basic technical context needed to investigate it are processed.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Google Play Games Services (Optional)</h2>
+            <p>If you choose to sign in to Google Play Games Services, Google manages your player profile, achievements, or leaderboards according to Google’s Privacy Policy. Signing in is optional.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. In-App Purchases and Subscriptions</h2>
+            <p>Optional paid features, unlocks, or subscriptions are billed securely through Google Play and validated using RevenueCat with anonymous app identifiers.</p>
+            <p>JarmSoft never receives, accesses, or stores your payment card details or billing credentials.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Data Security, Retention, and Deletion</h2>
+            <p>Network communications with third-party service providers are encrypted in transit (HTTPS/TLS). Local application data stays on your device until you clear app storage, reset data in settings, or uninstall the application.</p>
+            <p>Technical data processed by third-party providers (such as Google or RevenueCat) is governed by their respective retention and security policies.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Children’s Privacy</h2>
+            <p>Our applications are not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where the GDPR applies (EEA and the United Kingdom), processing relies on the performance of the requested app features, your consent (for advertising preferences or optional permissions), or legitimate interest in maintaining technical stability and preventing abuse. Third-party providers (such as Google and RevenueCat) may process technical data outside the EEA under recognized legal safeguards.</p>
+            <p>Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+            <p>JarmSoft does not sell personal information. Because we do not maintain user accounts, most controls are available directly in the application or your Android settings; for any request, you may contact us by email.</p>
+          </section>
+          <section aria-labelledby="sec-en-12">
+            <h2 id="sec-en-12">12. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect legal, operational, or service changes. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-13">
+            <h2 id="sec-en-13">13. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — Crazy Eights | JarmSoft" data-description="Política de privacidad de Crazy Eights, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a Crazy Eights, desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y de qué opciones dispones para gestionar tu privacidad.</p>
+            <p>Al utilizar Crazy Eights, aceptas las prácticas descritas en esta política.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>Crazy Eights no exige crear una cuenta ni iniciar sesión. Los ajustes, preferencias y registros que creas dentro de la aplicación se guardan de forma local en tu dispositivo.</p>
+            <p>JarmSoft no mantiene servidores propios de perfiles de usuario ni sube tus datos locales a servidores propios.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Partidas multijugador opcionales</h2>
+            <p>Crazy Eights se puede utilizar sin conexión. Si decides crear o unirte a una partida multijugador opcional, únicamente se intercambian los datos técnicos mínimos de sesión y el alias que elijas mientras dura la partida. El estado de la partida no se conserva al finalizar; si la app ofrece funciones sociales o clasificaciones opcionales, solo se guardan los identificadores técnicos seudónimos mínimos necesarios para su funcionamiento.</p>
+            <p>El modo multijugador local opcional puede solicitar permiso de cámara únicamente para escanear códigos QR de mesa y permisos de red local del sistema para detectar dispositivos cercanos. No se almacenan ni transmiten imágenes ni datos de ubicación.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y consentimiento (Google AdMob)</h2>
+            <p>Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.</li>
+              <li>Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica anónima (Firebase)</h2>
+            <p>Utilizamos servicios de Google Firebase para supervisar la estabilidad de la aplicación, diagnosticar errores técnicos y comprender patrones de uso agregados. Estos diagnósticos emplean identificadores técnicos seudónimos y datos del dispositivo (como versión del sistema e informes de fallos) exclusivamente para mantener y mejorar la fiabilidad.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Comentarios voluntarios del usuario</h2>
+            <p>Si decides enviar voluntariamente un comentario, sugerencia o aviso de incidencia desde la aplicación, únicamente se trata el mensaje que envías junto con el contexto técnico básico necesario para atenderlo.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Google Play Games Services (opcional)</h2>
+            <p>Si decides iniciar sesión con Google Play Games Services, Google gestiona tu perfil de jugador, logros o clasificaciones conforme a la Política de privacidad de Google. Este inicio de sesión es opcional.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Compras integradas y suscripciones</h2>
+            <p>Las funciones de pago opcionales o suscripciones se facturan de forma segura a través de Google Play y se validan mediante RevenueCat con identificadores anónimos de la aplicación.</p>
+            <p>JarmSoft nunca recibe, consulta ni almacena los datos de tu tarjeta bancaria ni credenciales de pago.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Seguridad, conservación y borrado de datos</h2>
+            <p>Las comunicaciones de red con proveedores externos viajan cifradas en tránsito (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la aplicación, los restablezcas en ajustes o la desinstales.</p>
+            <p>Los datos técnicos tratados por proveedores externos (como Google o RevenueCat) se rigen por sus respectivas políticas de seguridad y conservación.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Privacidad de menores</h2>
+            <p>Nuestras aplicaciones no están dirigidas a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu país). No recopilamos de forma consciente datos personales identificables de menores. Si crees que un menor ha proporcionado datos personales, escríbenos para atenderlo de inmediato.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Tus derechos de privacidad (RGPD y CCPA)</h2>
+            <p>Cuando resulta aplicable el RGPD (EEE y Reino Unido), el tratamiento se basa en la prestación de las funciones solicitadas, en tu consentimiento (preferencias de anuncios o permisos opcionales) o en el interés legítimo de mantener la estabilidad técnica y prevenir abusos. Los proveedores externos (como Google y RevenueCat) pueden tratar datos técnicos fuera del EEE con las garantías legales aplicables.</p>
+            <p>Según tu lugar de residencia, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes ejercer derechos de acceso, rectificación, supresión o limitación del tratamiento, retirar tu consentimiento en cualquier momento y presentar una reclamación ante la autoridad de control de protección de datos competente.</p>
+            <p>JarmSoft no vende datos personales. Al no mantener cuentas de usuario, la mayoría de controles están disponibles directamente en la aplicación o en los ajustes de Android; para cualquier solicitud puedes escribirnos por correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-12">
+            <h2 id="sec-es-12">12. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios legales, operativos o del servicio. Las modificaciones entran en vigor al publicarse en esta página con la fecha actualizada.</p>
+          </section>
+          <section aria-labelledby="sec-es-13">
+            <h2 id="sec-es-13">13. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — Crazy Eights | JarmSoft" data-description="Política de privacidade de Crazy Eights, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se à aplicação Crazy Eights, desenvolvida e publicada pela JarmSoft. Explica que informações são tratadas ao utilizar a aplicação e quais são as suas opções de privacidade.</p>
+            <p>Ao utilizar Crazy Eights, concorda com as práticas descritas nesta política.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Informação guardada no seu dispositivo</h2>
+            <p>Crazy Eights não exige criação de conta nem início de sessão. As definições, preferências e registos criados na aplicação são guardados localmente no seu dispositivo.</p>
+            <p>A JarmSoft não mantém servidores próprios de perfis de utilizador nem envia os seus registos locais para servidores próprios.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Sessões multijogador opcionais</h2>
+            <p>Crazy Eights pode ser utilizado sem ligação à internet. Se optar por criar ou participar numa sessão multijogador opcional, apenas são trocados os dados técnicos mínimos da sessão e o nome de exibição escolhido enquanto a partida decorre. O estado da partida não é mantido após o término; quando existam funcionalidades sociais ou classificações opcionais, apenas são guardados os identificadores técnicos pseudónimos mínimos necessários.</p>
+            <p>O modo multijogador local opcional pode solicitar permissão de câmara apenas para ler códigos QR de mesa e permissões de rede local do sistema para detetar dispositivos próximos. Não são guardadas nem transmitidas imagens nem dados de localização.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e consentimento (Google AdMob)</h2>
+            <p>As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios.</p>
+            <ul>
+              <li>No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.</li>
+              <li>Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade da Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Definições de anúncios da Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e analítica anónima (Firebase)</h2>
+            <p>Utilizamos serviços do Google Firebase para monitorizar a estabilidade da aplicação, diagnosticar falhas técnicas e compreender padrões de utilização agregados. Estes diagnósticos utilizam identificadores técnicos pseudónimos e dados do dispositivo (como versão do sistema e relatórios de erro) exclusivamente para melhorar a fiabilidade.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidade e segurança do Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Comentários voluntários do utilizador</h2>
+            <p>Se enviar voluntariamente um comentário, sugestão ou relatório de problema a partir da aplicação, apenas são tratados a mensagem enviada e o contexto técnico básico necessário para análise.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Google Play Games Services (opcional)</h2>
+            <p>Se optar por iniciar sessão no Google Play Games Services, a Google gere o seu perfil de jogador, conquistas ou classificações de acordo com a Política de privacidade da Google. O início de sessão é opcional.</p>
+          </section>
+          <section aria-labelledby="sec-pt-8">
+            <h2 id="sec-pt-8">8. Compras na aplicação e subscrições</h2>
+            <p>As funcionalidades pagas opcionais ou subscrições são faturadas com segurança através do Google Play e validadas pela RevenueCat com identificadores anónimos da aplicação.</p>
+            <p>A JarmSoft nunca recebe, acede nem armazena dados do seu cartão bancário ou credenciais de pagamento.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidade da RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-pt-9">
+            <h2 id="sec-pt-9">9. Segurança, retenção e eliminação de dados</h2>
+            <p>As comunicações de rede com fornecedores externos são cifradas em trânsito (HTTPS/TLS). Os dados locais permanecem no seu dispositivo até limpar o armazenamento da aplicação, repor os dados nas definições ou desinstalar a aplicação.</p>
+            <p>Os dados técnicos tratados por terceiros (como Google ou RevenueCat) regem-se pelas respetivas políticas de segurança e retenção.</p>
+          </section>
+          <section aria-labelledby="sec-pt-10">
+            <h2 id="sec-pt-10">10. Privacidade de menores</h2>
+            <p>As nossas aplicações não se destinam a menores de 13 anos (ou à idade mínima legal de consentimento digital no seu país). Não recolhemos intencionalmente dados pessoais identificáveis de menores. Se acreditar que um menor forneceu dados pessoais, contacte-nos para atuarmos de imediato.</p>
+          </section>
+          <section aria-labelledby="sec-pt-11">
+            <h2 id="sec-pt-11">11. Os seus direitos de privacidade (RGPD e CCPA)</h2>
+            <p>Quando o RGPD é aplicável (EEE e Reino Unido), o tratamento baseia-se na prestação das funcionalidades solicitadas, no seu consentimento (preferências de anúncios ou permissões opcionais) ou no interesse legítimo de manter a estabilidade técnica e prevenir abusos. Fornecedores externos (como Google e RevenueCat) podem tratar dados técnicos fora do EEE ao abrigo de garantias legais reconhecidas.</p>
+            <p>Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode exercer direitos de acesso, retificação, eliminação ou limitação do tratamento, retirar o consentimento a qualquer momento e apresentar reclamação junto da autoridade de controlo competente.</p>
+            <p>A JarmSoft não vende dados pessoais. Como não mantemos contas de utilizador, a maioria dos controlos está disponível diretamente na aplicação ou nas definições do Android; para qualquer pedido, contacte-nos por e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-pt-12">
+            <h2 id="sec-pt-12">12. Alterações a esta política</h2>
+            <p>Podemos atualizar esta Política de privacidade periodicamente para refletir alterações legais, operacionais ou do serviço. As atualizações entram em vigor quando publicadas nesta página com a data revista.</p>
+          </section>
+          <section aria-labelledby="sec-pt-13">
+            <h2 id="sec-pt-13">13. Contacto</h2>
+            <p>Se tiver alguma questão sobre esta Política de privacidade, pode contactar a JarmSoft por e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Tem alguma questão sobre este documento? Contacte a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — Crazy Eights | JarmSoft" data-description="Politique de confidentialité de Crazy Eights, développée par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>La présente Politique de confidentialité s’applique à Crazy Eights, développée et publiée par JarmSoft. Elle explique quelles informations sont traitées lors de l’utilisation de l’application et comment gérer vos préférences de confidentialité.</p>
+            <p>En utilisant Crazy Eights, vous acceptez les pratiques décrites dans cette politique.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Informations stockées sur votre appareil</h2>
+            <p>Crazy Eights ne nécessite ni création de compte ni connexion. Les réglages, préférences et données créés dans l’application sont enregistrés localement sur votre appareil.</p>
+            <p>JarmSoft n’exploite pas de serveurs propres de profils utilisateurs et ne transfère pas vos enregistrements locaux vers ses propres serveurs.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Sessions multijoueurs optionnelles</h2>
+            <p>Crazy Eights fonctionne hors ligne. Si vous choisissez de créer ou rejoindre une session multijoueur optionnelle, seules les données techniques minimales de session et le pseudonyme choisi sont échangés pendant la partie. L’état de la partie n’est pas conservé après la fin ; lorsque des fonctionnalités sociales ou classements optionnels sont utilisés, seuls les identifiants techniques pseudonymisés strictement nécessaires sont conservés.</p>
+            <p>Le mode multijoueur local optionnel peut demander l’accès à l’appareil photo uniquement pour scanner des codes QR de table ainsi que les autorisations réseau local du système. Aucune image ni donnée de localisation n’est enregistrée ni transmise.</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Publicité et consentement (Google AdMob)</h2>
+            <p>Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces.</p>
+            <ul>
+              <li>Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.</li>
+              <li>Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Paramètres des annonces Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Diagnostics et statistiques anonymes (Firebase)</h2>
+            <p>Nous utilisons les services Google Firebase pour suivre la stabilité de l’application, diagnostiquer les erreurs techniques et mesurer l’utilisation de manière agrégée. Ces données techniques pseudonymisées (version du système, rapports de plantage) servent uniquement à améliorer la fiabilité du service.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Confidentialité et sécurité Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-6">
+            <h2 id="sec-fr-6">6. Retours volontaires de l’utilisateur</h2>
+            <p>Si vous envoyez volontairement un commentaire, une suggestion ou un signalement depuis l’application, seuls votre message et le contexte technique minimal nécessaire à son traitement sont utilisés.</p>
+          </section>
+          <section aria-labelledby="sec-fr-7">
+            <h2 id="sec-fr-7">7. Google Play Jeux (optionnel)</h2>
+            <p>Si vous choisissez de vous connecter à Google Play Jeux, Google gère votre profil joueur, vos succès ou classements conformément à sa Politique de confidentialité. Cette connexion reste facultative.</p>
+          </section>
+          <section aria-labelledby="sec-fr-8">
+            <h2 id="sec-fr-8">8. Achats intégrés et abonnements</h2>
+            <p>Les fonctionnalités payantes optionnelles ou abonnements sont facturés de manière sécurisée par Google Play et validés via RevenueCat à l’aide d’identifiants anonymes.</p>
+            <p>JarmSoft ne reçoit, n’accède et ne stocke jamais vos coordonnées bancaires ou informations de carte de paiement.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-fr-9">
+            <h2 id="sec-fr-9">9. Sécurité, conservation et suppression</h2>
+            <p>Les communications réseau avec les prestataires tiers sont chiffrées en transit (HTTPS/TLS). Les données locales restent sur votre appareil jusqu’à la suppression du stockage de l’application, la réinitialisation dans les paramètres ou la désinstallation.</p>
+            <p>Les données techniques traitées par les prestataires tiers (tels que Google ou RevenueCat) sont soumises à leurs propres politiques de sécurité et de conservation.</p>
+          </section>
+          <section aria-labelledby="sec-fr-10">
+            <h2 id="sec-fr-10">10. Protection des mineurs</h2>
+            <p>Nos applications ne s’adressent pas aux enfants de moins de 13 ans (ou à l’âge minimum légal applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles identifiantes auprès de mineurs. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous rapidement.</p>
+          </section>
+          <section aria-labelledby="sec-fr-11">
+            <h2 id="sec-fr-11">11. Vos droits (RGPD et CCPA)</h2>
+            <p>Lorsque le RGPD s’applique (EEE et Royaume-Uni), le traitement repose sur la fourniture des fonctionnalités demandées, votre consentement (préférences publicitaires ou autorisations optionnelles) ou l’intérêt légitime lié à la stabilité technique et à la prévention des abus. Les prestataires tiers (tels que Google et RevenueCat) peuvent traiter des données techniques hors de l’EEE avec les garanties légales requises.</p>
+            <p>Selon votre lieu de résidence, notamment dans l’EEE, au Royaume-Uni ou en Californie (CCPA/CPRA), vous disposez de droits d’accès, de rectification, de suppression, de limitation du traitement, de retrait du consentement à tout moment et du droit d’introduire une réclamation auprès de votre autorité de contrôle compétente.</p>
+            <p>JarmSoft ne vend pas de données personnelles. Comme nous ne gérons pas de comptes utilisateurs, la plupart des réglages sont accessibles directement dans l’application ou les paramètres Android ; pour toute demande, écrivez-nous par e-mail.</p>
+          </section>
+          <section aria-labelledby="sec-fr-12">
+            <h2 id="sec-fr-12">12. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette Politique de confidentialité afin de refléter des évolutions légales ou techniques. Toute mise à jour prend effet dès sa publication sur cette page.</p>
+          </section>
+          <section aria-labelledby="sec-fr-13">
+            <h2 id="sec-fr-13">13. Contact</h2>
+            <p>Pour toute question relative à cette Politique de confidentialité, vous pouvez contacter JarmSoft par e-mail.</p>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-crazyeights.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
 </body>
 </html>
