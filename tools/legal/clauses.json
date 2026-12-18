@@ -367,58 +367,62 @@
     },
     "ads_admob": {
       "en": {
-        "title": "Advertising and Consent (Google AdMob)",
+        "title": "Advertising and Consent (Google AdMob & Unity Ads)",
         "paragraphs": [
-          "Free versions of the application may display advertisements served by Google AdMob. Depending on your region and consent choices, Google may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics."
+          "Free versions of the application may display advertisements served by Google AdMob and mediation partners such as Unity Ads (Unity Technologies). Depending on your region and consent choices, these advertising networks may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics."
         ],
         "bullets": [
           "In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences.",
-          "You can manage or opt out of personalized advertising at any time through Google Ad Settings or your device settings."
+          "You can manage or opt out of personalized advertising at any time through the in-app privacy options, Google Ad Settings, or your device settings."
         ],
         "links": [
           { "label": "Google Privacy Policy", "href": "https://policies.google.com/privacy" },
+          { "label": "Unity Privacy Policy", "href": "https://unity.com/legal/privacy-policy" },
           { "label": "Google Ad Settings", "href": "https://myadcenter.google.com/" }
         ]
       },
       "es": {
-        "title": "Publicidad y consentimiento (Google AdMob)",
+        "title": "Publicidad y consentimiento (Google AdMob y Unity Ads)",
         "paragraphs": [
-          "Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob. Según tu región y preferencias de consentimiento, Google puede tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios."
+          "Las versiones gratuitas de la aplicación pueden mostrar anuncios proporcionados por Google AdMob y socios de mediación como Unity Ads (Unity Technologies). Según tu región y preferencias de consentimiento, estas redes publicitarias pueden tratar identificadores del dispositivo (como el ID de publicidad de Android), ubicación aproximada y diagnósticos de interacción con anuncios."
         ],
         "bullets": [
           "En el Espacio Económico Europeo (EEE) y el Reino Unido, un formulario de consentimiento (Google UMP) te permite elegir o modificar tus preferencias publicitarias.",
-          "Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde la Configuración de anuncios de Google o los ajustes de tu dispositivo."
+          "Puedes gestionar o desactivar la publicidad personalizada en cualquier momento desde las opciones de privacidad de la app, la Configuración de anuncios de Google o los ajustes de tu dispositivo."
         ],
         "links": [
           { "label": "Política de privacidad de Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Política de privacidad de Unity", "href": "https://unity.com/legal/privacy-policy" },
           { "label": "Configuración de anuncios de Google", "href": "https://myadcenter.google.com/" }
         ]
       },
       "pt": {
-        "title": "Publicidade e consentimento (Google AdMob)",
+        "title": "Publicidade e consentimento (Google AdMob e Unity Ads)",
         "paragraphs": [
-          "As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob. Consoante a sua região e escolhas de consentimento, a Google pode tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios."
+          "As versões gratuitas da aplicação podem apresentar anúncios fornecidos pela Google AdMob e parceiros de mediação como a Unity Ads (Unity Technologies). Consoante a sua região e escolhas de consentimento, estas redes publicitárias podem tratar identificadores do dispositivo (como o ID de publicidade do Android), localização aproximada e diagnósticos de interação com anúncios."
         ],
         "bullets": [
           "No Espaço Económico Europeu (EEE) e no Reino Unido, um aviso de consentimento (Google UMP) permite escolher ou atualizar as suas preferências de anúncios.",
-          "Pode gerir ou desativar anúncios personalizados a qualquer momento nas Definições de anúncios da Google ou nas definições do dispositivo."
+          "Pode gerir ou desativar anúncios personalizados a qualquer momento nas opções de privacidade da aplicação, nas Definições de anúncios da Google ou nas definições do dispositivo."
         ],
         "links": [
           { "label": "Política de privacidade da Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Política de privacidade da Unity", "href": "https://unity.com/legal/privacy-policy" },
           { "label": "Definições de anúncios da Google", "href": "https://myadcenter.google.com/" }
         ]
       },
       "fr": {
-        "title": "Publicité et consentement (Google AdMob)",
+        "title": "Publicité et consentement (Google AdMob et Unity Ads)",
         "paragraphs": [
-          "Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob. Selon votre région et vos choix de consentement, Google peut traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces."
+          "Les versions gratuites de l’application peuvent afficher des annonces fournies par Google AdMob et des partenaires de médiation tels que Unity Ads (Unity Technologies). Selon votre région et vos choix de consentement, ces réseaux publicitaires peuvent traiter des identifiants d’appareil (tels que l’identifiant publicitaire Android), une localisation approximative et des données techniques liées aux annonces."
         ],
         "bullets": [
           "Dans l’Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement (Google UMP) vous permet de choisir ou de modifier vos préférences publicitaires.",
-          "Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les paramètres d’annonces Google ou les paramètres de votre appareil."
+          "Vous pouvez gérer ou désactiver la publicité personnalisée à tout moment depuis les options de confidentialité de l’application, les paramètres d’annonces Google ou les paramètres de votre appareil."
         ],
         "links": [
           { "label": "Politique de confidentialité de Google", "href": "https://policies.google.com/privacy" },
+          { "label": "Politique de confidentialité d’Unity", "href": "https://unity.com/legal/privacy-policy" },
           { "label": "Paramètres des annonces Google", "href": "https://myadcenter.google.com/" }
         ]
       }

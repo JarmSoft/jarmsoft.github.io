@@ -257,6 +257,17 @@ class TestLegalData(unittest.TestCase):
             ).lower()
             self.assertIn(kw, mp_text, f"Falta mención a escaneo QR/cámara en multiplayer.{lang}")
 
+        for lang in ("en", "es", "pt", "fr"):
+            ads_sec = clauses["privacy_sections"]["ads_admob"][lang]
+            ads_text = " ".join(ads_sec.get("paragraphs", []) + ads_sec.get("bullets", [])).lower()
+            ads_hrefs = [lnk["href"] for lnk in ads_sec.get("links", [])]
+            self.assertIn("unity ads", ads_text, f"Falta mención a Unity Ads en ads_admob.{lang}")
+            self.assertIn(
+                "https://unity.com/legal/privacy-policy",
+                ads_hrefs,
+                f"Falta enlace a política de Unity en ads_admob.{lang}",
+            )
+
 
 class TestBuildLegal(unittest.TestCase):
     def test_build_legal_relative_prefixes_for_all_depths(self) -> None:
