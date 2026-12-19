@@ -25,7 +25,7 @@ EMOJI_RE = re.compile(
     r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u2300-\u23FF\u2B00-\u2BFF\uFE0F\u200D]"
 )
 USER_PATH_RE = re.compile(r"[A-Za-z]:\\Users\\|/Users/|/home/[a-zA-Z0-9._-]+/", re.I)
-EXPECTED_32_PATHS = {
+EXPECTED_34_PATHS = {
     "privacy.html",
     "privacy-addmysteps.html",
     "terms-addmysteps.html",
@@ -50,6 +50,8 @@ EXPECTED_32_PATHS = {
     "myvetlog/terms/index.html",
     "privacy-presi.html",
     "terms-presi.html",
+    "privacy-rewindsleeptimer.html",
+    "terms-rewindsleeptimer.html",
     "privacy-terrakit.html",
     "terms-terrakit.html",
     "privacy-vinku.html",
@@ -144,15 +146,15 @@ console.log(JSON.stringify(results));
 
 
 class TestLegalData(unittest.TestCase):
-    def test_catalog_covers_exact_32_output_paths(self) -> None:
+    def test_catalog_covers_exact_34_output_paths(self) -> None:
         self.assertTrue(CATALOG_JSON.exists(), "Falta tools/legal/catalog.json")
         catalog = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
         paths = [catalog["general_privacy"]["path"]]
         for app in catalog["apps"]:
             paths.extend(app["privacy_paths"])
             paths.append(app["terms_path"])
-        self.assertEqual(len(paths), 32)
-        self.assertEqual(set(paths), EXPECTED_32_PATHS)
+        self.assertEqual(len(paths), 34)
+        self.assertEqual(set(paths), EXPECTED_34_PATHS)
 
     def test_clauses_complete_in_four_languages(self) -> None:
         self.assertTrue(CLAUSES_JSON.exists(), "Falta tools/legal/clauses.json")
@@ -234,6 +236,16 @@ class TestLegalData(unittest.TestCase):
         self.assertIn("camera_media", by_id["wipeshot"]["privacy_sections"])
         self.assertIn("file_deletion", by_id["wipeshot"]["terms_sections"])
 
+        # Rewind Sleep Timer (pruebas cerradas): sin internet, anuncios, analítica ni compras.
+        rewind = by_id["rewindsleeptimer"]
+        for sec in ("notification_media_control", "no_ads", "offline_retention", "rights_no_collection"):
+            self.assertIn(sec, rewind["privacy_sections"])
+        for sec in ("ads_admob", "firebase_core", "iap_billing", "retention_control", "rights_gdpr_ccpa"):
+            self.assertNotIn(sec, rewind["privacy_sections"])
+        self.assertIn("third_party_media_apps", rewind["terms_sections"])
+        for sec in ("ads_terms", "iap_terms"):
+            self.assertNotIn(sec, rewind["terms_sections"])
+
         # Hallazgos de cumplimiento real de Google Play (Critical 1, Important 1 y 2)
         self.assertIn("firebase_core", by_id["boxyield"]["privacy_sections"])
         self.assertIn("public_reference_data", by_id["boxyield"]["privacy_sections"])
@@ -276,7 +288,7 @@ class TestBuildLegal(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out_root = Path(tmp)
             generated = build_legal.build_all(out_root)
-            self.assertEqual(len(generated), 32)
+            self.assertEqual(len(generated), 34)
 
             root_html = (out_root / "privacy-addmysteps.html").read_text(encoding="utf-8")
             self.assertIn('href="assets/css/styles.css"', root_html)
@@ -323,7 +335,7 @@ class TestBuildLegal(unittest.TestCase):
             r2 = Path(tmp2)
             build_legal.build_all(r1)
             build_legal.build_all(r2)
-            for rel in EXPECTED_32_PATHS:
+            for rel in EXPECTED_34_PATHS:
                 self.assertEqual(
                     (r1 / rel).read_bytes(),
                     (r2 / rel).read_bytes(),

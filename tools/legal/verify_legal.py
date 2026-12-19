@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verificador automático integral de las 32 páginas legales de JarmSoft."""
+"""Verificador automático integral de las 34 páginas legales de JarmSoft."""
 
 from __future__ import annotations
 
@@ -105,8 +105,8 @@ def verify_all(repo_root: Path = REPO_ROOT) -> list[str]:
             pages.append((priv_rel, app["id"], app, "privacy"))
         pages.append((app["terms_path"], app["id"], app, "terms"))
 
-    if len(pages) != 32:
-        errors.append(f"Se esperaban 32 páginas legales, se encontraron {len(pages)}")
+    if len(pages) != 34:
+        errors.append(f"Se esperaban 34 páginas legales, se encontraron {len(pages)}")
 
     for rel, app_id, entry, doc_type in pages:
         page_path = repo_root / rel
@@ -170,7 +170,7 @@ def main() -> int:
         for e in errors:
             print(" -", e)
         return 1
-    print("[VERIFICACIÓN LEGAL COMPLETA EN VERDE] 32 páginas | 4 idiomas | 0 emojis | 0 fugas")
+    print("[VERIFICACIÓN LEGAL COMPLETA EN VERDE] 34 páginas | 4 idiomas | 0 emojis | 0 fugas")
     return 0
 
 

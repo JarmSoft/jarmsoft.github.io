@@ -363,6 +363,32 @@
       ]
     },
     {
+      "id": "rewindsleeptimer",
+      "name": "Rewind Sleep Timer",
+      "privacy_paths": ["privacy-rewindsleeptimer.html"],
+      "terms_path": "terms-rewindsleeptimer.html",
+      "privacy_sections": [
+        "intro",
+        "local_first",
+        "notification_media_control",
+        "no_ads",
+        "offline_retention",
+        "children",
+        "rights_no_collection",
+        "changes",
+        "contact"
+      ],
+      "terms_sections": [
+        "acceptance",
+        "third_party_media_apps",
+        "acceptable_use",
+        "intellectual_property",
+        "liability",
+        "changes",
+        "contact"
+      ]
+    },
+    {
       "id": "terrakit",
       "name": "TerraKit",
       "privacy_paths": ["privacy-terrakit.html"],

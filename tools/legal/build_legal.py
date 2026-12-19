@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generador estático de las 32 páginas legales de JarmSoft en 4 idiomas (EN, ES, PT, FR)."""
+"""Generador estático de las 34 páginas legales de JarmSoft en 4 idiomas (EN, ES, PT, FR)."""
 
 from __future__ import annotations
 

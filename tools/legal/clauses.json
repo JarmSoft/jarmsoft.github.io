@@ -365,6 +365,104 @@
         ]
       }
     },
+    "notification_media_control": {
+      "en": {
+        "title": "Notification Access and Media Control",
+        "paragraphs": [
+          "{app_name} asks you to allow notification access. Android only lets an app see and control what other apps are playing through this permission. {app_name} uses it only to see which app is playing, the title, and the playback position, and to pause and rewind that app during a sleep session you started.",
+          "{app_name} does not read, store, or send the content of your notifications (messages, emails, or anything else). You can turn notification access off at any time in your Android settings.",
+          "To show you when you fell asleep and where playback stopped, {app_name} keeps a history of your sleep sessions on your device: start and end times, the length you chose, how each session ended, the name of the app and the title that were playing, and the playback positions before and after the rewind. This history never leaves your device.",
+          "During a session, {app_name} shows an ongoing notification, lowers the media volume gradually before pausing and restores it afterwards, and briefly checks the motion sensor to notice whether you are still awake. Motion readings are used only in the moment and are never stored."
+        ]
+      },
+      "es": {
+        "title": "Acceso a notificaciones y control de la reproducción",
+        "paragraphs": [
+          "{app_name} te pide permitir el acceso a notificaciones. Android solo deja que una app vea y controle lo que reproducen otras apps a través de este permiso. {app_name} lo usa únicamente para saber qué app está sonando, el título y la posición de reproducción, y para pausar y rebobinar esa app durante una sesión de sueño que tú has iniciado.",
+          "{app_name} no lee, no guarda ni envía el contenido de tus notificaciones (mensajes, correos ni nada más). Puedes desactivar el acceso a notificaciones cuando quieras en los ajustes de Android.",
+          "Para mostrarte a qué hora te dormiste y dónde se quedó la reproducción, {app_name} guarda en tu dispositivo un historial de tus sesiones de sueño: hora de inicio y de fin, la duración elegida, cómo terminó cada sesión, el nombre de la app y el título que sonaban, y las posiciones de reproducción antes y después del rebobinado. Este historial nunca sale de tu dispositivo.",
+          "Durante una sesión, {app_name} muestra una notificación permanente, baja poco a poco el volumen multimedia antes de pausar y después lo restablece, y consulta brevemente el sensor de movimiento para notar si aún no te has dormido. Las lecturas de movimiento solo se usan en el momento y nunca se guardan."
+        ]
+      },
+      "pt": {
+        "title": "Acesso a notificações e controlo da reprodução",
+        "paragraphs": [
+          "{app_name} pede-lhe que permita o acesso a notificações. O Android só deixa uma aplicação ver e controlar o que outras aplicações estão a reproduzir através desta permissão. {app_name} usa-a apenas para saber que aplicação está a tocar, o título e a posição de reprodução, e para pausar e recuar essa aplicação durante uma sessão de sono iniciada por si.",
+          "{app_name} não lê, não guarda nem envia o conteúdo das suas notificações (mensagens, e-mails ou qualquer outra coisa). Pode desativar o acesso a notificações a qualquer momento nas definições do Android.",
+          "Para lhe mostrar a que horas adormeceu e onde parou a reprodução, {app_name} guarda no seu dispositivo um histórico das suas sessões de sono: hora de início e de fim, a duração escolhida, como terminou cada sessão, o nome da aplicação e o título que estavam a tocar, e as posições de reprodução antes e depois de recuar. Este histórico nunca sai do seu dispositivo.",
+          "Durante uma sessão, {app_name} mostra uma notificação contínua, baixa gradualmente o volume multimédia antes de pausar e repõe-no depois, e consulta brevemente o sensor de movimento para perceber se ainda não adormeceu. As leituras de movimento são usadas apenas no momento e nunca são guardadas."
+        ]
+      },
+      "fr": {
+        "title": "Accès aux notifications et contrôle de la lecture",
+        "paragraphs": [
+          "{app_name} vous demande d’autoriser l’accès aux notifications. Android ne permet à une application de voir et de contrôler ce que lisent les autres applications qu’au moyen de cette autorisation. {app_name} l’utilise uniquement pour savoir quelle application est en cours de lecture, le titre et la position de lecture, et pour mettre en pause et faire revenir en arrière cette application pendant une session de sommeil que vous avez lancée.",
+          "{app_name} ne lit, n’enregistre ni n’envoie le contenu de vos notifications (messages, e-mails ou autre). Vous pouvez désactiver l’accès aux notifications à tout moment dans les paramètres d’Android.",
+          "Pour vous indiquer l’heure de votre endormissement et l’endroit où la lecture s’est arrêtée, {app_name} conserve sur votre appareil un historique de vos sessions de sommeil : heures de début et de fin, durée choisie, manière dont chaque session s’est terminée, nom de l’application et titre en cours de lecture, et positions de lecture avant et après le retour en arrière. Cet historique ne quitte jamais votre appareil.",
+          "Pendant une session, {app_name} affiche une notification permanente, baisse progressivement le volume multimédia avant la pause puis le rétablit, et consulte brièvement le capteur de mouvement pour repérer si vous ne dormez pas encore. Les mesures de mouvement ne servent que sur le moment et ne sont jamais enregistrées."
+        ]
+      }
+    },
+    "offline_retention": {
+      "en": {
+        "title": "Data Security, Retention, and Deletion",
+        "paragraphs": [
+          "This version of {app_name} does not connect to the internet and does not send data to JarmSoft or to any third-party service provider. Everything it keeps stays in the app’s private storage on your device, which other apps cannot read, until you clear the app’s data or uninstall it.",
+          "If you have turned on Android’s own device backup, Android may include this data in the backup of your device stored in your Google account. That backup belongs to you and is managed by Google under its own terms; JarmSoft cannot access it."
+        ]
+      },
+      "es": {
+        "title": "Seguridad, conservación y borrado de datos",
+        "paragraphs": [
+          "Esta versión de {app_name} no se conecta a internet y no envía datos a JarmSoft ni a ningún proveedor externo. Todo lo que guarda se queda en el almacenamiento privado de la app en tu dispositivo, que las demás apps no pueden leer, hasta que borres los datos de la app o la desinstales.",
+          "Si tienes activada la copia de seguridad del propio Android, Android puede incluir estos datos en la copia de tu dispositivo guardada en tu cuenta de Google. Esa copia es tuya y la gestiona Google según sus propias condiciones; JarmSoft no puede acceder a ella."
+        ]
+      },
+      "pt": {
+        "title": "Segurança, retenção e eliminação de dados",
+        "paragraphs": [
+          "Esta versão de {app_name} não se liga à internet e não envia dados à JarmSoft nem a qualquer fornecedor externo. Tudo o que guarda fica no armazenamento privado da aplicação no seu dispositivo, que as outras aplicações não conseguem ler, até apagar os dados da aplicação ou a desinstalar.",
+          "Se tiver ativado a cópia de segurança do próprio Android, o Android pode incluir estes dados na cópia do seu dispositivo guardada na sua conta Google. Essa cópia pertence-lhe e é gerida pela Google segundo os seus próprios termos; a JarmSoft não lhe pode aceder."
+        ]
+      },
+      "fr": {
+        "title": "Sécurité, conservation et suppression",
+        "paragraphs": [
+          "Cette version de {app_name} ne se connecte pas à Internet et n’envoie aucune donnée à JarmSoft ni à aucun prestataire tiers. Tout ce qu’elle conserve reste dans le stockage privé de l’application sur votre appareil, que les autres applications ne peuvent pas lire, jusqu’à ce que vous effaciez les données de l’application ou la désinstalliez.",
+          "Si vous avez activé la sauvegarde intégrée d’Android, Android peut inclure ces données dans la sauvegarde de votre appareil stockée dans votre compte Google. Cette sauvegarde vous appartient et est gérée par Google selon ses propres conditions ; JarmSoft ne peut pas y accéder."
+        ]
+      }
+    },
+    "rights_no_collection": {
+      "en": {
+        "title": "Your Privacy Rights (GDPR and CCPA)",
+        "paragraphs": [
+          "Because {app_name} does not collect or share personal data, JarmSoft holds no personal information about you to access, correct, delete, or sell. The information the app keeps stays under your control on your device: you can delete it at any time by clearing the app’s data or uninstalling the application.",
+          "Depending on your location, including the EEA, the United Kingdom, and California (CCPA/CPRA), you may have rights over your personal data and the right to lodge a complaint with your local data protection supervisory authority. For any question or request, you may contact us by email."
+        ]
+      },
+      "es": {
+        "title": "Tus derechos de privacidad (RGPD y CCPA)",
+        "paragraphs": [
+          "Como {app_name} no recoge ni comparte datos personales, JarmSoft no tiene información personal tuya que consultar, corregir, borrar o vender. La información que guarda la app sigue bajo tu control en tu dispositivo: puedes borrarla cuando quieras eliminando los datos de la app o desinstalándola.",
+          "Según dónde vivas, incluidos el EEE, el Reino Unido y California (CCPA/CPRA), puedes tener derechos sobre tus datos personales y el derecho a presentar una reclamación ante la autoridad de protección de datos de tu país. Para cualquier duda o solicitud, puedes escribirnos por correo electrónico."
+        ]
+      },
+      "pt": {
+        "title": "Os seus direitos de privacidade (RGPD e CCPA)",
+        "paragraphs": [
+          "Como {app_name} não recolhe nem partilha dados pessoais, a JarmSoft não detém informação pessoal sua para consultar, retificar, eliminar ou vender. A informação que a aplicação guarda continua sob o seu controlo no seu dispositivo: pode eliminá-la a qualquer momento apagando os dados da aplicação ou desinstalando-a.",
+          "Consoante a sua residência, incluindo o EEE, o Reino Unido e a Califórnia (CCPA/CPRA), pode ter direitos sobre os seus dados pessoais e o direito de apresentar reclamação junto da autoridade de controlo competente. Para qualquer questão ou pedido, pode contactar-nos por e-mail."
+        ]
+      },
+      "fr": {
+        "title": "Vos droits (RGPD et CCPA)",
+        "paragraphs": [
+          "Comme {app_name} ne collecte ni ne partage aucune donnée personnelle, JarmSoft ne détient aucune information personnelle vous concernant à consulter, rectifier, supprimer ou vendre. Les informations conservées par l’application restent sous votre contrôle sur votre appareil : vous pouvez les supprimer à tout moment en effaçant les données de l’application ou en la désinstallant.",
+          "Selon votre lieu de résidence, notamment l’EEE, le Royaume-Uni et la Californie (CCPA/CPRA), vous pouvez disposer de droits sur vos données personnelles et du droit d’introduire une réclamation auprès de l’autorité de protection des données compétente. Pour toute question ou demande, vous pouvez nous contacter par e-mail."
+        ]
+      }
+    },
     "ads_admob": {
       "en": {
         "title": "Advertising and Consent (Google AdMob & Unity Ads)",
@@ -972,6 +1070,36 @@
         "title": "Données locales et sauvegardes",
         "paragraphs": [
           "Les données de l’application étant enregistrées localement sur votre appareil, il vous appartient de conserver vos sauvegardes personnelles avant de changer ou réinitialiser votre appareil, ou de désinstaller l’application."
+        ]
+      }
+    },
+    "third_party_media_apps": {
+      "en": {
+        "title": "Other Apps’ Playback",
+        "paragraphs": [
+          "{app_name} pauses and rewinds media played by other apps using the controls those apps make available to Android. Some apps do not support every command (for example, live radio can be paused but not rewound), and their behavior may change with their updates, so results may vary from one app to another.",
+          "{app_name} is not affiliated with, endorsed by, or sponsored by the developers of the media apps it controls. All product names and trademarks belong to their respective owners."
+        ]
+      },
+      "es": {
+        "title": "Reproducción de otras apps",
+        "paragraphs": [
+          "{app_name} pausa y rebobina lo que reproducen otras apps usando los controles que esas apps ofrecen a Android. Algunas apps no admiten todas las órdenes (por ejemplo, la radio en directo se puede pausar pero no rebobinar) y su comportamiento puede cambiar con sus actualizaciones, por lo que el resultado puede variar de una app a otra.",
+          "{app_name} no está afiliada, respaldada ni patrocinada por los desarrolladores de las apps multimedia que controla. Todos los nombres de productos y marcas pertenecen a sus respectivos propietarios."
+        ]
+      },
+      "pt": {
+        "title": "Reprodução de outras aplicações",
+        "paragraphs": [
+          "{app_name} pausa e recua o que outras aplicações reproduzem, usando os controlos que essas aplicações disponibilizam ao Android. Algumas aplicações não suportam todos os comandos (por exemplo, a rádio em direto pode ser pausada mas não recuada) e o seu comportamento pode mudar com as atualizações, pelo que o resultado pode variar de uma aplicação para outra.",
+          "{app_name} não está afiliada, aprovada nem patrocinada pelos programadores das aplicações multimédia que controla. Todos os nomes de produtos e marcas pertencem aos respetivos proprietários."
+        ]
+      },
+      "fr": {
+        "title": "Lecture des autres applications",
+        "paragraphs": [
+          "{app_name} met en pause et fait revenir en arrière les contenus lus par d’autres applications grâce aux commandes que ces applications mettent à la disposition d’Android. Certaines applications ne prennent pas en charge toutes les commandes (par exemple, une radio en direct peut être mise en pause mais pas rembobinée) et leur comportement peut changer avec leurs mises à jour ; le résultat peut donc varier d’une application à l’autre.",
+          "{app_name} n’est ni affiliée, ni approuvée, ni sponsorisée par les développeurs des applications multimédias qu’elle contrôle. Tous les noms de produits et marques appartiennent à leurs propriétaires respectifs."
         ]
       }
     },
