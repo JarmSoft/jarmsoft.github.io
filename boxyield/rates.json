@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T11:32:31.213Z",
+  "updatedAt": "2026-12-20T11:41:41.912Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
@@ -53,8 +53,8 @@
     },
     "ILS": {
       "name": "SHIR",
-      "value": 3.25,
-      "date": "2026-12-18",
+      "value": 0,
+      "date": "2026-12-20",
       "source": "Bank of Israel",
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/?format=csv&lastNObservations=1"
     },
