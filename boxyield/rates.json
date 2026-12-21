@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T11:41:41.912Z",
+  "updatedAt": "2026-12-21T14:22:20.705Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
@@ -19,14 +19,14 @@
     "CAD": {
       "name": "CORRA",
       "value": 2.75,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=1"
     },
     "CHF": {
       "name": "SARON",
       "value": -0.04,
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "source": "SNB",
       "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid"
     },
@@ -39,29 +39,29 @@
     },
     "GBP": {
       "name": "SONIA",
-      "value": 3.9867,
-      "date": "2026-12-16",
+      "value": 3.9875,
+      "date": "2026-12-17",
       "source": "Bank of England",
       "url": "https://www.bankofengland.co.uk/markets/sonia-benchmark"
     },
     "HKD": {
       "name": "HIBOR O/N",
-      "value": 3.57,
-      "date": "2026-12-18",
+      "value": 4.1,
+      "date": "2026-12-21",
       "source": "HKMA",
       "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?pagesize=1"
     },
     "ILS": {
       "name": "SHIR",
-      "value": 0,
-      "date": "2026-12-20",
+      "value": 3.25,
+      "date": "2026-12-21",
       "source": "Bank of Israel",
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/?format=csv&lastNObservations=1"
     },
     "JPY": {
       "name": "TONA",
       "value": 1.228,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "Bank of Japan",
       "url": "https://www.stat-search.boj.or.jp/index_en.html"
     },
@@ -75,14 +75,14 @@
     "RUB": {
       "name": "RUONIA",
       "value": 13.87,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Bank of Russia",
       "url": "https://www.cbr.ru/DailyInfoWebServ/DailyInfo.asmx"
     },
     "USD": {
       "name": "SOFR",
-      "value": 4.17,
-      "date": "2026-12-17",
+      "value": 4.18,
+      "date": "2026-12-18",
       "source": "NY Fed",
       "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
     }
