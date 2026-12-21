@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-19T12:53:57Z",
+  "generatedAt": "2026-12-21T16:30:43Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -823,10 +823,10 @@
       "rating": null,
       "icon": "assets/apps/president/icon-ffa34ab00f.webp",
       "screenshots": [
-        "assets/apps/president/shot-bc8556d833.webp",
-        "assets/apps/president/shot-49ede9c02e.webp",
-        "assets/apps/president/shot-fe7f01b7f3.webp",
-        "assets/apps/president/shot-491454e5b9.webp"
+        "assets/apps/president/shot-7fd8a14b51.webp",
+        "assets/apps/president/shot-d780b72c4c.webp",
+        "assets/apps/president/shot-e6364b0659.webp",
+        "assets/apps/president/shot-cbfd8fc7c1.webp"
       ],
       "privacy": "privacy-presi.html",
       "terms": "terms-presi.html",
@@ -846,10 +846,10 @@
           ],
           "icon": "assets/apps/president/icon-b698a410aa.webp",
           "screenshots": [
-            "assets/apps/president/shot-a9ba1da1be.webp",
-            "assets/apps/president/shot-313d9898e3.webp",
-            "assets/apps/president/shot-16c886d41a.webp",
-            "assets/apps/president/shot-5e25d2f2e5.webp"
+            "assets/apps/president/shot-19699f4674.webp",
+            "assets/apps/president/shot-ddf2000662.webp",
+            "assets/apps/president/shot-4570d2f7eb.webp",
+            "assets/apps/president/shot-ee464cd969.webp"
           ]
         },
         "es-419": {
@@ -864,10 +864,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-0e1d7c5462.webp",
-            "assets/apps/president/shot-c8741c21e2.webp",
-            "assets/apps/president/shot-899ced0a4e.webp",
-            "assets/apps/president/shot-bba1059618.webp"
+            "assets/apps/president/shot-a368725956.webp",
+            "assets/apps/president/shot-8417334e9e.webp",
+            "assets/apps/president/shot-46ed62e2a9.webp",
+            "assets/apps/president/shot-e568157d1b.webp"
           ]
         },
         "en-US": {
@@ -882,10 +882,10 @@
           ],
           "icon": "assets/apps/president/icon-ffa34ab00f.webp",
           "screenshots": [
-            "assets/apps/president/shot-bc8556d833.webp",
-            "assets/apps/president/shot-49ede9c02e.webp",
-            "assets/apps/president/shot-fe7f01b7f3.webp",
-            "assets/apps/president/shot-491454e5b9.webp"
+            "assets/apps/president/shot-7fd8a14b51.webp",
+            "assets/apps/president/shot-d780b72c4c.webp",
+            "assets/apps/president/shot-e6364b0659.webp",
+            "assets/apps/president/shot-cbfd8fc7c1.webp"
           ]
         },
         "en-GB": {
@@ -900,10 +900,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-bc8556d833.webp",
-            "assets/apps/president/shot-49ede9c02e.webp",
-            "assets/apps/president/shot-fe7f01b7f3.webp",
-            "assets/apps/president/shot-491454e5b9.webp"
+            "assets/apps/president/shot-42aebff2ae.webp",
+            "assets/apps/president/shot-f81703c3e7.webp",
+            "assets/apps/president/shot-7b8735a79a.webp",
+            "assets/apps/president/shot-49cfbf2c57.webp"
           ]
         },
         "en-IN": {
@@ -918,10 +918,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-bc8556d833.webp",
-            "assets/apps/president/shot-49ede9c02e.webp",
-            "assets/apps/president/shot-fe7f01b7f3.webp",
-            "assets/apps/president/shot-491454e5b9.webp"
+            "assets/apps/president/shot-ebddea361b.webp",
+            "assets/apps/president/shot-ca268c6de9.webp",
+            "assets/apps/president/shot-8a3c7f4e4b.webp",
+            "assets/apps/president/shot-056172925c.webp"
           ]
         },
         "fr-FR": {
@@ -936,10 +936,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-a98a207c93.webp",
-            "assets/apps/president/shot-faecf4245a.webp",
-            "assets/apps/president/shot-bcba1ae175.webp",
-            "assets/apps/president/shot-d9a88f8820.webp"
+            "assets/apps/president/shot-315b1e903c.webp",
+            "assets/apps/president/shot-fa2488e1a8.webp",
+            "assets/apps/president/shot-759fef18e0.webp",
+            "assets/apps/president/shot-3813702c04.webp"
           ]
         },
         "de-DE": {
@@ -954,10 +954,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-b5c2fc2788.webp",
-            "assets/apps/president/shot-a479b7e999.webp",
-            "assets/apps/president/shot-ba6a587689.webp",
-            "assets/apps/president/shot-2ee1f3aad1.webp"
+            "assets/apps/president/shot-fa1a0de822.webp",
+            "assets/apps/president/shot-8cccde32b8.webp",
+            "assets/apps/president/shot-c13a91ad66.webp",
+            "assets/apps/president/shot-91a1754cf9.webp"
           ]
         },
         "pt-BR": {
@@ -973,9 +973,9 @@
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
             "assets/apps/president/shot-5f841a89b3.webp",
-            "assets/apps/president/shot-3bd5793c5e.webp",
-            "assets/apps/president/shot-10ddc5a22f.webp",
-            "assets/apps/president/shot-3445d6d805.webp"
+            "assets/apps/president/shot-6ca472c434.webp",
+            "assets/apps/president/shot-0c0a4c5453.webp",
+            "assets/apps/president/shot-8ff4d5b31e.webp"
           ]
         },
         "pt-PT": {
@@ -991,9 +991,9 @@
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
             "assets/apps/president/shot-5f841a89b3.webp",
-            "assets/apps/president/shot-cebc564a79.webp",
-            "assets/apps/president/shot-37eea473ef.webp",
-            "assets/apps/president/shot-abc64d86bc.webp"
+            "assets/apps/president/shot-ab5a465dc7.webp",
+            "assets/apps/president/shot-2e9de9f4c1.webp",
+            "assets/apps/president/shot-d87e44de7c.webp"
           ]
         },
         "it-IT": {
@@ -1008,10 +1008,10 @@
           ],
           "icon": "assets/apps/president/icon-4c14990240.webp",
           "screenshots": [
-            "assets/apps/president/shot-462917800b.webp",
-            "assets/apps/president/shot-094af3edda.webp",
-            "assets/apps/president/shot-d77efc1282.webp",
-            "assets/apps/president/shot-aebcbcc90c.webp"
+            "assets/apps/president/shot-b65c24f5fe.webp",
+            "assets/apps/president/shot-73aac7c125.webp",
+            "assets/apps/president/shot-618a1c888a.webp",
+            "assets/apps/president/shot-03c099d190.webp"
           ]
         }
       }
@@ -1619,6 +1619,210 @@
             "assets/apps/vinku/shot-4704619695.webp",
             "assets/apps/vinku/shot-6529bc7acd.webp",
             "assets/apps/vinku/shot-967659a845.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bigtwo",
+      "package": "com.jarmsoft.bigtwo",
+      "category": "games",
+      "order": 11,
+      "accent": "#0F766E",
+      "rating": null,
+      "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+      "screenshots": [
+        "assets/apps/bigtwo/shot-d92d1e152b.webp",
+        "assets/apps/bigtwo/shot-32637728ce.webp",
+        "assets/apps/bigtwo/shot-7fa7d44412.webp",
+        "assets/apps/bigtwo/shot-388b9a40f7.webp"
+      ],
+      "privacy": "privacy-bigtwo.html",
+      "terms": "terms-bigtwo.html",
+      "aliases": [
+        "big_two",
+        "daidi",
+        "pusoy",
+        "capsa"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Big Two: Cartas Dai Di y Pusoy",
+          "short": "Juega a Big Two (Dai Di, Pusoy Dos) sin internet, en grupo Wi-Fi u online.",
+          "summary": "Juega a Big Two (también conocido como Big 2, Dai Di, Pusoy Dos y Capsa Banting) sin conexión contra una IA justa, con amigos cercanos por Wi-Fi local o Pasa y Juega, o en multijugador online gratuito opcional.",
+          "highlights": [
+            "Solitario sin conexión: partidas rápidas de 4 jugadores cuando quieras, sin internet, contra IA Fácil, Normal o Difícil.",
+            "Google Play Games opcional: guardado en la nube, logros y marcadores.",
+            "Ordenación en 1 toque: cambia al instante entre orden por valor (3..2) y por palo (♦♣♥♠, ♣♠♥♦ o ♣♦♥♠).",
+            "Abanico adaptable de 1 o 2 filas: en pantallas estrechas las 13 cartas se reparten en dos filas cómodas para pulsar sin errores."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-9349ed55af.webp",
+            "assets/apps/bigtwo/shot-53cf3df0cb.webp",
+            "assets/apps/bigtwo/shot-214351e4c0.webp",
+            "assets/apps/bigtwo/shot-650747af61.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Big Two: Juego de Cartas",
+          "short": "Big Two (Dai Di, Pusoy Dos) offline vs IA justa, Wi-Fi local u online.",
+          "summary": "Juega Big Two (también conocido como Big 2, Dai Di, Gran Dos, Pusoy Dos y Capsa Banting) sin conexión contra una IA justa, con amigos cercanos por Wi-Fi local o Pasa y Juega, o en multijugador online gratuito opcional.",
+          "highlights": [
+            "Solitario sin conexión: partidas rápidas de 4 jugadores cuando quieras, sin internet, contra IA Fácil, Normal o Difícil.",
+            "Google Play Games opcional: guardado en la nube, logros y tablas de posiciones.",
+            "Ordenamiento en 1 toque: cambia al instante entre orden por valor (3..2) y por palo (♦♣♥♠, ♣♠♥♦ o ♣♦♥♠).",
+            "Abanico adaptable de 1 o 2 filas: en pantallas angostas las 13 cartas se acomodan en dos filas claras para tocar sin equivocarse."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-ecda005e6b.webp",
+            "assets/apps/bigtwo/shot-05279dbfb6.webp",
+            "assets/apps/bigtwo/shot-214351e4c0.webp",
+            "assets/apps/bigtwo/shot-77ade373da.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Play Big Two (Dai Di, Pusoy Dos) offline vs fair AI, Wi-Fi group, or online!",
+          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos, and Capsa Banting) offline against fair computer opponents, with nearby friends over local Wi-Fi or Pass & Play, or in free optional online multiplayer!",
+          "highlights": [
+            "Offline Solo: play 4-player matches anytime with no internet required against Easy, Normal, or Hard AI.",
+            "Local Group Mode: host or join a table with nearby friends over local Wi-Fi (QR code or link) or Pass & Play on one phone.",
+            "Optional Google Play Games: cloud save sync, achievements, and leaderboards.",
+            "1-Tap Hand Sorting: switch instantly between Rank order (3 to 2) and Suit order (♦♣♥♠, ♣♠♥♦, or ♣♦♥♠)."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Play Big Two (Dai Di, Pusoy Dos) offline vs fair AI, Wi-Fi group, or online!",
+          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos, and Capsa Banting) offline against fair computer opponents, with nearby friends over local Wi-Fi or Pass & Play, or in free optional online multiplayer!",
+          "highlights": [
+            "Offline Solo: play 4-player matches anytime with no internet required against Easy, Normal, or Hard AI.",
+            "Local Group Mode: host or join a table with nearby friends over local Wi-Fi (QR code or link) or Pass & Play on one phone.",
+            "Optional Google Play Games: cloud save sync, achievements, and leaderboards.",
+            "1-Tap Hand Sorting: switch instantly between Rank order (3 to 2) and Suit order (♦♣♥♠, ♣♠♥♦, or ♣♦♥♠)."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Play Big Two (Dai Di, Pusoy Dos) offline vs fair AI, Wi-Fi group, or online!",
+          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos, and Capsa Banting) offline against fair computer opponents, with nearby friends over local Wi-Fi or Pass & Play, or in free optional online multiplayer!",
+          "highlights": [
+            "Offline Solo: play 4-player matches anytime with no internet required against Easy, Normal, or Hard AI.",
+            "Local Group Mode: host or join a table with nearby friends over local Wi-Fi (QR code or link) or Pass & Play on one phone.",
+            "Optional Google Play Games: cloud save sync, achievements, and leaderboards.",
+            "1-Tap Hand Sorting: switch instantly between Rank order (3 to 2) and Suit order (♦♣♥♠, ♣♠♥♦, or ♣♦♥♠)."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Jouez à Big Two (Dai Di, Pusoy Dos) hors ligne contre une IA équitable, un groupe Wi-Fi ou en ligne !",
+          "summary": "Jouez à Big Two (aussi appelé Big 2, Dai Di, Da Lao Er, Pusoy Dos ou Capsa Banting) hors ligne contre des adversaires IA équitables, avec vos amis à proximité via Wi-Fi local ou Pass & Play, ou en multijoueur en ligne gratuit et…",
+          "highlights": [
+            "Jeux Google Play (optionnels) : synchronisation des sauvegardes dans le cloud, succès et classements.",
+            "Taiwan Big Two (大老二) : ♣ < ♦ < ♥ < ♠, on commence avec 3♣, la carte la plus forte est le 2♠.",
+            "MODES SOLO HORS LIGNE, GROUPE LOCAL ET EN LIGNE GRATUIT",
+            "CONÇU POUR 13 CARTES SUR MOBILE"
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Spiele Big Two (Dai Di, Pusoy Dos) offline gegen eine faire KI, in einer WLAN-Gruppe oder online!",
+          "summary": "Spiele Big Two (auch bekannt als Big 2, Dai Di, Da Lao Er, Pusoy Dos und Capsa Banting) offline gegen faire Computergegner, mit Freunden in der Nähe über lokales WLAN oder Pass & Play oder im optionalen kostenlosen…",
+          "highlights": [
+            "Offline-Solo: Spiele jederzeit mit 4 Spielern ohne Internetverbindung gegen die KI (Leicht, Normal oder Schwer).",
+            "Optionale Google Play Spiele: Cloud-Speicherstandsynchronisierung, Erfolge und Bestenlisten.",
+            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, Eröffnung mit 3♣, höchste Karte 2♠.",
+            "Pusoy Dos (Philippinen): ♣ < ♠ < ♥ < ♦, Eröffnung mit 3♣, höchste Karte 2♦, Flush-Tiebreak nach höchster Karte, optionale Bomben."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Jogue Big Two (Dai Di, Pusoy Dos) offline contra IA justa, em grupo via Wi-Fi ou online!",
+          "summary": "Jogue Big Two (também conhecido como Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contra oponentes de computador justos, com amigos próximos via Wi-Fi local ou Pass & Play, ou no modo multijogador online gratuito…",
+          "highlights": [
+            "Jogos opcionais do Google Play: sincronização de salvamento na nuvem, conquistas e placares de líderes.",
+            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, abre com 3♣, carta mais alta 2♠.",
+            "Pusoy Dos (Filipinas): ♣ < ♠ < ♥ < ♦, abre com 3♣, carta mais alta 2♦, desempate por flush pela carta mais alta, bombas opcionais.",
+            "4 Modos Offline: Jogo Rápido, Torneio de 100 Pontos, Liga do Clube com 5 Divisões (Bronze a Mestre) e Desafios Diários rotativos."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-b8e5ec9018.webp",
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Jogue Big Two (Dai Di, Pusoy Dos) offline contra IA justa, em grupo via Wi-Fi ou online!",
+          "summary": "Jogue Big Two (também conhecido como Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contra oponentes de computador justos, com amigos próximos via Wi-Fi local ou Pass & Play, ou no modo multijogador online gratuito…",
+          "highlights": [
+            "Jogos opcionais do Google Play: sincronização de salvamento na nuvem, conquistas e placares de líderes.",
+            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, abre com 3♣, carta mais alta 2♠.",
+            "Pusoy Dos (Filipinas): ♣ < ♠ < ♥ < ♦, abre com 3♣, carta mais alta 2♦, desempate por flush pela carta mais alta, bombas opcionais.",
+            "4 Modos Offline: Jogo Rápido, Torneio de 100 Pontos, Liga do Clube com 5 Divisões (Bronze a Mestre) e Desafios Diários rotativos."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-b8e5ec9018.webp",
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Big Two: Dai Di & Pusoy Dos",
+          "short": "Gioca a Big Two (Dai Di, Pusoy Dos) offline contro un'IA equilibrata, in gruppo tramite Wi-Fi o online!",
+          "summary": "Gioca a Big Two (conosciuto anche come Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contro avversari controllati dal computer, con amici nelle vicinanze tramite Wi-Fi locale o Pass & Play, oppure nella modalità…",
+          "highlights": [
+            "Google Play Giochi opzionale: sincronizzazione dei salvataggi sul cloud, obiettivi e classifiche.",
+            "Ordinamento della mano con un tocco: passa istantaneamente dall'ordine di rango (da 3 a 2) all'ordine di seme (♦♣♥♠, ♣♠♥♦ o ♣♦♥♠).",
+            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, si apre con 3♣, carta più alta 2♠."
+          ],
+          "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
+          "screenshots": [
+            "assets/apps/bigtwo/shot-d92d1e152b.webp",
+            "assets/apps/bigtwo/shot-32637728ce.webp",
+            "assets/apps/bigtwo/shot-7fa7d44412.webp",
+            "assets/apps/bigtwo/shot-388b9a40f7.webp"
           ]
         }
       }
