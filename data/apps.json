@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-21T16:30:43Z",
+  "generatedAt": "2026-12-22T14:45:36Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -1823,6 +1823,211 @@
             "assets/apps/bigtwo/shot-32637728ce.webp",
             "assets/apps/bigtwo/shot-7fa7d44412.webp",
             "assets/apps/bigtwo/shot-388b9a40f7.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "crazyeights",
+      "package": "com.jarmsoft.crazyeights",
+      "category": "games",
+      "order": 12,
+      "accent": "#0E6B5E",
+      "rating": null,
+      "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+      "screenshots": [
+        "assets/apps/crazyeights/shot-d7ff8bec86.webp",
+        "assets/apps/crazyeights/shot-e819a418fb.webp",
+        "assets/apps/crazyeights/shot-05872cdcf0.webp",
+        "assets/apps/crazyeights/shot-a2c67e3b60.webp"
+      ],
+      "privacy": "privacy-crazyeights.html",
+      "terms": "terms-crazyeights.html",
+      "aliases": [
+        "crazy_eights",
+        "maumau",
+        "chupate2",
+        "switch"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Chúpate 2: baraja española",
+          "short": "Chúpate 2 con baraja española, sin internet o con amigos. Pistas claras.",
+          "summary": "Chúpate 2 es un juego de cartas con baraja española para jugar solo contra la máquina, sin internet y sin cuenta.",
+          "highlights": [
+            "Abres la app y entras directo al menú, sin registro.",
+            "Pulsas «Partida rápida» y eliges variante, rivales y dificultad.",
+            "Un tutorial breve en la primera mano te explica el comodín, el +2, la última carta y las pistas.",
+            "En tu turno se iluminan las cartas que puedes echar."
+          ],
+          "icon": "assets/apps/crazyeights/icon-9a189974a9.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-ca0c108bf6.webp",
+            "assets/apps/crazyeights/shot-72861f913a.webp",
+            "assets/apps/crazyeights/shot-f35d959155.webp",
+            "assets/apps/crazyeights/shot-91a9dde880.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Ocho Loco: cartas offline",
+          "short": "Ocho Loco sin internet contra la máquina o con amigos, con pistas claras.",
+          "summary": "Ocho Loco es un juego de cartas para jugar sin conexión contra la máquina, sin crear cuenta y con opción de jugar con amigos (en el mismo celular, por Wi-Fi local o en salas en línea sin chat libre). No hay apuestas ni dinero real.",
+          "highlights": [
+            "Abres la app y entras directo al menú, sin registro.",
+            "Tocas «Partida rápida» y eliges variante, número de rivales y dificultad.",
+            "Un tutorial corto en la primera mano te explica el comodín, el +2, la última carta y las pistas.",
+            "En tu turno se iluminan las cartas que puedes tirar."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-4e9f73b449.webp",
+            "assets/apps/crazyeights/shot-a0ec4ecde8.webp",
+            "assets/apps/crazyeights/shot-c99e6834b6.webp",
+            "assets/apps/crazyeights/shot-5e92425a94.webp"
+          ]
+        },
+        "en-US": {
+          "title": "Crazy Eights Card Game Offline",
+          "short": "Crazy Eights offline vs fair AI or with friends. Clear hints & house rules.",
+          "summary": "Crazy Eights is a single-player card game you play offline against fair computer rivals, with hints that help you learn the rules and play smarter.",
+          "highlights": [
+            "Open the app and deal right away, no sign-up.",
+            "Learn as you go with a short interactive tutorial in your first hand.",
+            "Playable cards are highlighted, so you always see your legal moves.",
+            "Tap Hint anytime to see the strongest move, explained from the cards you can see."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-d7ff8bec86.webp",
+            "assets/apps/crazyeights/shot-e819a418fb.webp",
+            "assets/apps/crazyeights/shot-05872cdcf0.webp",
+            "assets/apps/crazyeights/shot-a2c67e3b60.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "Switch Card Game: Crazy Eights",
+          "short": "Switch offline vs fair AI or with friends. Clear hints and house rules.",
+          "summary": "Play the Switch card game offline against fair computer rivals, with clear hints while you learn. Play solo offline with no account, or choose optional friend modes: pass-and-play, local Wi-Fi, or private online rooms (no free-text…",
+          "highlights": [
+            "Open the app and deal straight away, no sign-up.",
+            "A short interactive tutorial guides you through your first hand.",
+            "Playable cards are highlighted, so you always know your legal moves.",
+            "Tap Hint whenever you like for the strongest move, explained using only the cards you can see."
+          ],
+          "icon": "assets/apps/crazyeights/icon-cbefc8d1e9.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-857a1a3c06.webp",
+            "assets/apps/crazyeights/shot-ed0c4c21f6.webp",
+            "assets/apps/crazyeights/shot-05872cdcf0.webp",
+            "assets/apps/crazyeights/shot-91e33b148b.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "Crazy Eights Card Game Offline",
+          "short": "Crazy Eights offline vs fair AI or with friends. Clear hints & house rules.",
+          "summary": "Crazy Eights card game offline for solo play against fair computer players, with clear hints that help you learn quickly. Match the suit or rank, put down an eight to change the suit and finish your cards first.",
+          "highlights": [
+            "Open the app and start a deal, with no sign-up.",
+            "A short interactive tutorial guides you through your first hand.",
+            "Playable cards are highlighted, so you always know your legal moves.",
+            "Tap Hint anytime to see the strongest move, explained from the cards you can see."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-d7ff8bec86.webp",
+            "assets/apps/crazyeights/shot-e819a418fb.webp",
+            "assets/apps/crazyeights/shot-05872cdcf0.webp",
+            "assets/apps/crazyeights/shot-a2c67e3b60.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "Jeu de 8 américain hors ligne",
+          "short": "Jeu de 8 américain hors ligne contre l'IA ou entre amis, avec indices clairs.",
+          "summary": "Le 8 américain, aussi appelé huit américain, se joue ici en solo et hors ligne contre l'ordinateur, avec des indices pour apprendre et progresser. Ce jeu de cartes n'a pas de multijoueur en ligne ni de partie entre amis.",
+          "highlights": [
+            "Ouvrez l'application et lancez une manche sans inscription.",
+            "Un court tutoriel interactif vous guide pendant la première main.",
+            "Les cartes jouables sont mises en évidence à chaque tour.",
+            "Touchez Indice pour voir le meilleur coup, expliqué à partir des cartes visibles."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-75fddc6eb0.webp",
+            "assets/apps/crazyeights/shot-8c0d427389.webp",
+            "assets/apps/crazyeights/shot-de643672f8.webp",
+            "assets/apps/crazyeights/shot-5c7ebf676f.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "Mau-Mau Kartenspiel offline",
+          "short": "Mau-Mau offline gegen faire KI oder mit Freunden: Skat-Blatt & Hausregeln.",
+          "summary": "Mau-Mau Kartenspiel offline für dein Smartphone: Du spielst allein gegen bis zu fünf faire Computergegner, mit Bube wünscht, 7 zieht zwei und Mau-Ruf.",
+          "highlights": [
+            "Öffne die App ohne Anmeldung und starte direkt mit Schnelles Spiel.",
+            "Ein kurzes Tutorial begleitet dich durch die erste Hand, spielbare Karten werden hervorgehoben.",
+            "Lege eine Karte gleicher Farbe oder gleichen Werts ab oder ziehe eine nach.",
+            "Bei deiner letzten Karte tippst du innerhalb von 2,5 Sekunden auf Mau, sonst gibt es Strafkarten."
+          ],
+          "icon": "assets/apps/crazyeights/icon-cbefc8d1e9.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-096ff0c3e0.webp",
+            "assets/apps/crazyeights/shot-524b6ade56.webp",
+            "assets/apps/crazyeights/shot-8645054d19.webp",
+            "assets/apps/crazyeights/shot-75b1106ca0.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Mau-Mau: Cartas Offline",
+          "short": "Mau-Mau offline contra IA justa ou com amigos. Dicas claras e regras.",
+          "summary": "Mau-Mau é um jogo de cartas offline para jogar sozinho contra o computador, com dicas que ajudam a aprender as regras e a jogar melhor.",
+          "highlights": [
+            "Abra o app e comece a jogar na hora, sem cadastro.",
+            "Um tutorial interativo curto acompanha sua primeira mão.",
+            "As cartas que você pode jogar ficam destacadas na mesa.",
+            "Toque em Dica para ver a melhor jogada explicada com base nas cartas visíveis."
+          ],
+          "icon": "assets/apps/crazyeights/icon-cbefc8d1e9.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-0fcf564b9c.webp",
+            "assets/apps/crazyeights/shot-cbcc2a72b7.webp",
+            "assets/apps/crazyeights/shot-40584e75c5.webp",
+            "assets/apps/crazyeights/shot-68fda32b06.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Oito Maluco: cartas offline",
+          "short": "Oito Maluco offline contra IA justa ou com amigos. Dicas claras e regras.",
+          "summary": "Oito Maluco é um jogo de cartas offline para jogar sozinho contra o computador, com dicas que ajudam a aprender as regras e a jogar melhor.",
+          "highlights": [
+            "Abra a aplicação e comece logo a jogar, sem registo.",
+            "Um tutorial interativo curto acompanha a primeira mão.",
+            "As cartas que pode jogar ficam destacadas no ecrã.",
+            "Toque em Dica para ver a jogada mais forte, explicada com base nas cartas visíveis."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-af5f7b3732.webp",
+            "assets/apps/crazyeights/shot-e61020d3b0.webp",
+            "assets/apps/crazyeights/shot-b145a36ec7.webp",
+            "assets/apps/crazyeights/shot-d61a2c13ec.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "8 americano: carte offline",
+          "short": "8 Americano offline contro IA leale o con amici. Aiuti chiari e regole.",
+          "summary": "8 americano è il gioco di carte offline per sfidare il computer da solo, con aiuti chiari per imparare le regole e migliorare. Abbina seme o valore, cala un 8 per cambiare seme e resta senza carte per primo.",
+          "highlights": [
+            "Apri l'app e ricevi subito le carte, senza registrazione.",
+            "Un breve tutorial interattivo ti guida nella prima mano.",
+            "Le carte giocabili sono evidenziate, così vedi sempre le mosse valide.",
+            "Tocca Aiuto quando vuoi per vedere la giocata consigliata in base alle carte visibili."
+          ],
+          "icon": "assets/apps/crazyeights/icon-6b151f00c8.webp",
+          "screenshots": [
+            "assets/apps/crazyeights/shot-8e55e82c50.webp",
+            "assets/apps/crazyeights/shot-73149bd189.webp",
+            "assets/apps/crazyeights/shot-e684fb6922.webp",
+            "assets/apps/crazyeights/shot-2e50983c36.webp"
           ]
         }
       }
