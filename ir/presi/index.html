@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Presi — Descargar en Google Play (JarmSoft)</title>
+  <title>Presi — Google Play (JarmSoft)</title>
   <meta name="robots" content="noindex, follow">
   <style>
     body {
@@ -27,16 +27,18 @@
       text-align: center;
     }
     h1 { margin: 0 0 8px; font-size: 1.35rem; }
-    p { margin: 0 0 20px; color: #94a3b8; font-size: 0.94rem; }
+    p { margin: 0 0 20px; color: #cbd5e1; font-size: 0.94rem; line-height: 1.45; }
     a {
       display: block;
       padding: 14px 20px;
       border-radius: 14px;
-      background: #16a34a;
+      background: #15803d;
       color: #ffffff;
       font-weight: 700;
       text-decoration: none;
+      transition: background-color 0.15s ease;
     }
+    a:hover { background: #166534; }
   </style>
   <script>
     (function () {
@@ -53,15 +55,28 @@
 </head>
 <body>
   <main class="box">
-    <h1>Presi · Google Play</h1>
-    <p>Redirigiendo a la ficha oficial de Presi (JarmSoft)…</p>
+    <h1 id="p-title">Presi · Google Play</h1>
+    <p id="p-desc">Redirigiendo a la ficha oficial de Presi (JarmSoft)…</p>
     <a id="play-link" href="https://play.google.com/store/apps/details?id=com.jarmsoft.president&referrer=utm_source%3Dsocial_card%26utm_medium%3Dshort_url%26utm_campaign%3Dpresi_card" rel="noopener noreferrer">Abrir Presi en Google Play</a>
   </main>
   <script>
-    if (window.__presiPlayUrl) {
-      var el = document.getElementById("play-link");
-      if (el) el.href = window.__presiPlayUrl;
-    }
+    (function () {
+      var es = String(navigator.language || "es").toLowerCase().indexOf("es") === 0;
+      if (!es) {
+        document.documentElement.lang = "en";
+        document.title = "President — Google Play (JarmSoft)";
+        var t = document.getElementById("p-title");
+        var d = document.getElementById("p-desc");
+        var a = document.getElementById("play-link");
+        if (t) t.textContent = "President · Google Play";
+        if (d) d.textContent = "Opening the official President page on Google Play…";
+        if (a) a.textContent = "Open President in Google Play";
+      }
+      if (window.__presiPlayUrl) {
+        var el = document.getElementById("play-link");
+        if (el) el.href = window.__presiPlayUrl;
+      }
+    })();
   </script>
 </body>
 </html>

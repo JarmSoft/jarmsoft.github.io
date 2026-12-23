@@ -94,7 +94,7 @@
       escapeHtml(href) +
       '" rel="noopener noreferrer">' +
       (iconUrl
-        ? '<img class="app-icon" src="' + escapeHtml(iconUrl) + '" alt="" loading="lazy">'
+        ? '<img class="app-icon" src="' + escapeHtml(iconUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer">'
         : '<div class="app-icon"></div>') +
       '<div class="app-body">' +
       '<div class="app-top"><span class="app-name">' +
@@ -166,7 +166,10 @@
       if (sub) sub.textContent = "Pick the app you just saw in our videos.";
       if (fh) fh.textContent = "Featured in our videos";
       if (ah) ah.textContent = "All JarmSoft apps";
-      if (srch) srch.placeholder = "Search apps (President, AddMySteps…)";
+      if (srch) {
+        srch.placeholder = "Search apps (President, AddMySteps…)";
+        srch.setAttribute("aria-label", "Search JarmSoft apps");
+      }
       if (cat) cat.textContent = "Browse full JarmSoft web catalog";
     }
 

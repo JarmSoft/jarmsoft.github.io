@@ -118,12 +118,16 @@
       gap: 8px;
       padding: 13px 22px;
       border-radius: 14px;
-      background: #16a34a;
+      background: #15803d;
       color: #ffffff;
       font-weight: 700;
       font-size: 0.98rem;
       text-decoration: none;
       width: 100%;
+      transition: background-color 0.15s ease;
+    }
+    .btn-play:hover {
+      background: #166534;
     }
     .section-title {
       font-size: 0.78rem;
@@ -254,7 +258,7 @@
       </div>
 
       <div id="all-heading" class="section-title">Todas las apps de JarmSoft</div>
-      <input id="hub-search" class="search-box" type="search" placeholder="Buscar app (Presi, AddMySteps…)" autocomplete="off">
+      <input id="hub-search" class="search-box" type="search" aria-label="Buscar aplicaciones de JarmSoft" placeholder="Buscar app (Presi, AddMySteps…)" autocomplete="off">
       <div id="all-list" class="app-list"></div>
     </section>
 
