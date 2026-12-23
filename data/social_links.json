@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-12-23T15:05:57Z",
+  "account": {
+    "name": "JarmSoft",
+    "tiktok": "@jarmsoft",
+    "youtube": "@JarmSoft",
+    "instagram": "@jarmsoft"
+  },
+  "featured": [
+    {
+      "slug": "presi",
+      "package": "com.jarmsoft.president",
+      "campaign": "presi_offline_trip_en",
+      "badge_es": "Nuevo en nuestros vídeos",
+      "badge_en": "Featured in our videos"
+    }
+  ],
+  "campaigns": {
+    "presi_bares_qr": {
+      "slug": "presi",
+      "package": "com.jarmsoft.president",
+      "utm_campaign": "presi_bares_qr"
+    },
+    "presi_reglas_casa": {
+      "slug": "presi",
+      "package": "com.jarmsoft.president",
+      "utm_campaign": "presi_reglas_casa"
+    },
+    "presi_offline_trip_en": {
+      "slug": "presi",
+      "package": "com.jarmsoft.president",
+      "utm_campaign": "presi_offline_trip_en"
+    }
+  }
+}

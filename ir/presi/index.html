@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presi — Descargar en Google Play (JarmSoft)</title>
+  <meta name="robots" content="noindex, follow">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0b101b;
+      color: #f8fafc;
+    }
+    .box {
+      max-width: 420px;
+      width: 100%;
+      background: #121a2b;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 20px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.35rem; }
+    p { margin: 0 0 20px; color: #94a3b8; font-size: 0.94rem; }
+    a {
+      display: block;
+      padding: 14px 20px;
+      border-radius: 14px;
+      background: #16a34a;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search || "");
+      var s = (params.get("s") || "social_card").replace(/[^a-zA-Z0-9._-]+/g, "_");
+      var m = (params.get("m") || "short_url").replace(/[^a-zA-Z0-9._-]+/g, "_");
+      var c = (params.get("c") || "presi_card").replace(/[^a-zA-Z0-9._-]+/g, "_");
+      var ref = "utm_source=" + s + "&utm_medium=" + m + "&utm_campaign=" + c;
+      var target = "https://play.google.com/store/apps/details?id=com.jarmsoft.president&referrer=" + encodeURIComponent(ref);
+      window.__presiPlayUrl = target;
+      try { window.location.replace(target); } catch (e) { window.location.href = target; }
+    })();
+  </script>
+</head>
+<body>
+  <main class="box">
+    <h1>Presi · Google Play</h1>
+    <p>Redirigiendo a la ficha oficial de Presi (JarmSoft)…</p>
+    <a id="play-link" href="https://play.google.com/store/apps/details?id=com.jarmsoft.president&referrer=utm_source%3Dsocial_card%26utm_medium%3Dshort_url%26utm_campaign%3Dpresi_card" rel="noopener noreferrer">Abrir Presi en Google Play</a>
+  </main>
+  <script>
+    if (window.__presiPlayUrl) {
+      var el = document.getElementById("play-link");
+      if (el) el.href = window.__presiPlayUrl;
+    }
+  </script>
+</body>
+</html>
