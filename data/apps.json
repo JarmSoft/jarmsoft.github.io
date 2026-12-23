@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-22T14:45:36Z",
+  "generatedAt": "2026-12-23T14:34:20Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -1023,7 +1023,7 @@
       "order": 6,
       "accent": "#2563EB",
       "rating": 5.0,
-      "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+      "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
       "screenshots": [
         "assets/apps/loancalculator/shot-865f72c55d.webp",
         "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1047,7 +1047,7 @@
             "Consulta al momento la cuota, los intereses y el cuadro de amortización.",
             "Si quieres, guarda o comparte el resultado en PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1065,7 +1065,7 @@
             "Agrega abonos a capital o compara dos ofertas.",
             "Exporta la tabla de amortización en PDF para guardarla, imprimirla o compartirla."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1083,7 +1083,7 @@
             "Add an extra monthly payment to see your new payoff date and the interest you save.",
             "Open the full schedule or export it as a PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1101,7 +1101,7 @@
             "Add a regular overpayment to see your new end date and the interest saved.",
             "Save the full schedule as a PDF or share a summary."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1119,7 +1119,7 @@
             "Add a prepayment and choose whether to reduce your tenure or your EMI.",
             "Save the repayment schedule as a PDF to keep or share."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1137,7 +1137,7 @@
             "Ajoutez un remboursement anticipé pour voir les mois et les intérêts que vous économisez.",
             "Parcourez le tableau d'amortissement mois par mois ou exportez-le en PDF."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1155,7 +1155,7 @@
             "Sondertilgung hinzufügen und sehen, wie viel Zinsen Sie sparen und wann der Kredit abbezahlt ist.",
             "Tilgungsplan als PDF speichern oder teilen."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1173,9 +1173,9 @@
             "Veja na hora a parcela, o total de juros e a tabela mês a mês.",
             "Se quiser, simule um pagamento extra ou compare duas propostas."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-0052fa5546.webp",
+            "assets/apps/loancalculator/shot-84457be199.webp",
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
             "assets/apps/loancalculator/shot-e0ddb0d1ec.webp"
@@ -1191,9 +1191,9 @@
             "Acrescente uma amortização antecipada e compare reduzir o prazo ou baixar a prestação.",
             "Exporte o plano em PDF para guardar ou partilhar."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
-            "assets/apps/loancalculator/shot-0052fa5546.webp",
+            "assets/apps/loancalculator/shot-84457be199.webp",
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
             "assets/apps/loancalculator/shot-e0ddb0d1ec.webp"
@@ -1209,7 +1209,7 @@
             "Leggi rata, interessi e costo totale, poi apri il piano di ammortamento.",
             "Aggiungi un rimborso extra mensile e guarda quanto risparmi."
           ],
-          "icon": "assets/apps/loancalculator/icon-29ac3b09fd.webp",
+          "icon": "assets/apps/loancalculator/icon-4f259e5e9d.webp",
           "screenshots": [
             "assets/apps/loancalculator/shot-865f72c55d.webp",
             "assets/apps/loancalculator/shot-0a189b35be.webp",
@@ -1701,14 +1701,14 @@
           ]
         },
         "en-GB": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Play Big Two (Dai Di, Pusoy Dos) offline vs fair AI, Wi-Fi group, or online!",
-          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos, and Capsa Banting) offline against fair computer opponents, with nearby friends over local Wi-Fi or Pass & Play, or in free optional online multiplayer!",
+          "title": "Big Two: Dai Di Card Tactics",
+          "short": "13-card climbing game with fair AI, local Wi-Fi tables, or casual online rooms.",
+          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos and Capsa Banting) with genuine 52-card strategy against fair computer opponents, with friends over local Wi-Fi or Pass & Play, or in optional online rooms.",
           "highlights": [
-            "Offline Solo: play 4-player matches anytime with no internet required against Easy, Normal, or Hard AI.",
-            "Local Group Mode: host or join a table with nearby friends over local Wi-Fi (QR code or link) or Pass & Play on one phone.",
-            "Optional Google Play Games: cloud save sync, achievements, and leaderboards.",
-            "1-Tap Hand Sorting: switch instantly between Rank order (3 to 2) and Suit order (♦♣♥♠, ♣♠♥♦, or ♣♦♥♠)."
+            "Pick your regional ruleset with one tap (Dai Di, Taiwan, Pusoy Dos or Capsa Banting).",
+            "Receive 13 fairly shuffled cards on your device.",
+            "Tap the smart combo bar or Smart Hint to lead or beat the trick and clear your hand first.",
+            "Offline solo: 4-player matches with no mobile data needed against Easy, Normal or Hard AI."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1719,14 +1719,14 @@
           ]
         },
         "en-IN": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Play Big Two (Dai Di, Pusoy Dos) offline vs fair AI, Wi-Fi group, or online!",
-          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos, and Capsa Banting) offline against fair computer opponents, with nearby friends over local Wi-Fi or Pass & Play, or in free optional online multiplayer!",
+          "title": "Big Two: Dai Di & 13-Card Play",
+          "short": "Tactical 4-player card game offline vs fair AI, Wi-Fi group, or online rooms.",
+          "summary": "Play Big Two (also known as Big 2, Dai Di, Da Lao Er, Pusoy Dos and Capsa Banting) with real 52-card strategy against fair AI opponents, with friends over local Wi-Fi or Pass & Play, or in optional online rooms.",
           "highlights": [
-            "Offline Solo: play 4-player matches anytime with no internet required against Easy, Normal, or Hard AI.",
-            "Local Group Mode: host or join a table with nearby friends over local Wi-Fi (QR code or link) or Pass & Play on one phone.",
-            "Optional Google Play Games: cloud save sync, achievements, and leaderboards.",
-            "1-Tap Hand Sorting: switch instantly between Rank order (3 to 2) and Suit order (♦♣♥♠, ♣♠♥♦, or ♣♦♥♠)."
+            "Select your regional ruleset with one tap (Dai Di, Taiwan, Pusoy Dos or Capsa Banting).",
+            "Get 13 genuinely shuffled cards dealt directly on your phone.",
+            "Tap the smart combo bar or Smart Hint to beat the table and empty your hand first.",
+            "Offline solo: 4-player matches with zero mobile data required against Easy, Normal or Hard AI."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1737,14 +1737,14 @@
           ]
         },
         "fr-FR": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Jouez à Big Two (Dai Di, Pusoy Dos) hors ligne contre une IA équitable, un groupe Wi-Fi ou en ligne !",
-          "summary": "Jouez à Big Two (aussi appelé Big 2, Dai Di, Da Lao Er, Pusoy Dos ou Capsa Banting) hors ligne contre des adversaires IA équitables, avec vos amis à proximité via Wi-Fi local ou Pass & Play, ou en multijoueur en ligne gratuit et…",
+          "title": "Big Two : jeu de cartes Dai Di",
+          "short": "Dai Di, Pusoy Dos et Capsa Banting hors ligne vs IA, Wi-Fi local ou en ligne.",
+          "summary": "Jouez à Big Two (aussi appelé Dai Di, Da Lao Er, Pusoy Dos ou Capsa Banting) sur mobile contre une IA équitable, avec des proches en Wi-Fi local ou Passer et jouer, ou en multijoueur en ligne optionnel.",
           "highlights": [
-            "Jeux Google Play (optionnels) : synchronisation des sauvegardes dans le cloud, succès et classements.",
-            "Taiwan Big Two (大老二) : ♣ < ♦ < ♥ < ♠, on commence avec 3♣, la carte la plus forte est le 2♠.",
-            "MODES SOLO HORS LIGNE, GROUPE LOCAL ET EN LIGNE GRATUIT",
-            "CONÇU POUR 13 CARTES SUR MOBILE"
+            "Sélectionnez votre variante régionale en un geste (Dai Di, Taïwan, Pusoy Dos ou Capsa Banting).",
+            "Recevez 13 cartes distribuées de manière aléatoire sur votre appareil.",
+            "Solo hors ligne : parties à 4 joueurs sans connexion internet, contre une IA Facile, Normale ou Difficile.",
+            "Modes solo variés : Match 100 pts, Ligue du Club en 5 divisions (Bronze à Maître) et Défis quotidiens."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1755,14 +1755,14 @@
           ]
         },
         "de-DE": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Spiele Big Two (Dai Di, Pusoy Dos) offline gegen eine faire KI, in einer WLAN-Gruppe oder online!",
-          "summary": "Spiele Big Two (auch bekannt als Big 2, Dai Di, Da Lao Er, Pusoy Dos und Capsa Banting) offline gegen faire Computergegner, mit Freunden in der Nähe über lokales WLAN oder Pass & Play oder im optionalen kostenlosen…",
+          "title": "Big Two: Dai Di Kartenspiel",
+          "short": "Dai Di, Pusoy Dos & Capsa Banting offline gegen faire KI, WLAN oder online.",
+          "summary": "Spiele Big Two (auch bekannt als Dai Di, Da Lao Er, Pusoy Dos und Capsa Banting) mit echtem 52-Karten-Strategiegefühl gegen faire Computergegner, lokal mit Freunden per WLAN oder Weiterspielen auf einem Gerät oder optional online.",
           "highlights": [
-            "Offline-Solo: Spiele jederzeit mit 4 Spielern ohne Internetverbindung gegen die KI (Leicht, Normal oder Schwer).",
-            "Optionale Google Play Spiele: Cloud-Speicherstandsynchronisierung, Erfolge und Bestenlisten.",
-            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, Eröffnung mit 3♣, höchste Karte 2♠.",
-            "Pusoy Dos (Philippinen): ♣ < ♠ < ♥ < ♦, Eröffnung mit 3♣, höchste Karte 2♦, Flush-Tiebreak nach höchster Karte, optionale Bomben."
+            "Wähle deine regionale Regelvariante mit einem Tipp (Dai Di, Taiwan, Pusoy Dos oder Capsa Banting).",
+            "Erhalte 13 zufällig gemischte Karten direkt auf deinem Gerät.",
+            "Nutze die clevere Combo-Leiste oder den Tipp, um deine erste gültige Kombination zu legen und die Hand zuerst zu leeren.",
+            "Offline solo: Partien für 4 Spieler ohne Internetverbindung gegen leichte, normale oder schwere KI."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1773,14 +1773,14 @@
           ]
         },
         "pt-BR": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Jogue Big Two (Dai Di, Pusoy Dos) offline contra IA justa, em grupo via Wi-Fi ou online!",
-          "summary": "Jogue Big Two (também conhecido como Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contra oponentes de computador justos, com amigos próximos via Wi-Fi local ou Pass & Play, ou no modo multijogador online gratuito…",
+          "title": "Big Two: cartas Dai Di e IA",
+          "short": "Jogue Big Two, Pusoy Dos e Dai Di offline com IA justa, Wi-Fi local ou online.",
+          "summary": "Jogue Big Two (também conhecido como Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) contra uma IA justa, com amigos via Wi-Fi local ou Passar e Jogar, ou em partidas online opcionais.",
           "highlights": [
-            "Jogos opcionais do Google Play: sincronização de salvamento na nuvem, conquistas e placares de líderes.",
-            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, abre com 3♣, carta mais alta 2♠.",
-            "Pusoy Dos (Filipinas): ♣ < ♠ < ♥ < ♦, abre com 3♣, carta mais alta 2♦, desempate por flush pela carta mais alta, bombas opcionais.",
-            "4 Modos Offline: Jogo Rápido, Torneio de 100 Pontos, Liga do Clube com 5 Divisões (Bronze a Mestre) e Desafios Diários rotativos."
+            "Escolha as regras regionais em um toque (Dai Di, Taiwan, Pusoy Dos ou Capsa Banting).",
+            "Receba 13 cartas embaralhadas aleatoriamente no aparelho.",
+            "Use a barra de combos ou a Dica para fazer sua jogada e esvaziar a mão primeiro.",
+            "Solo offline: 4 jogadores sem internet, IA Fácil, Normal ou Difícil."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1791,14 +1791,14 @@
           ]
         },
         "pt-PT": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Jogue Big Two (Dai Di, Pusoy Dos) offline contra IA justa, em grupo via Wi-Fi ou online!",
-          "summary": "Jogue Big Two (também conhecido como Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contra oponentes de computador justos, com amigos próximos via Wi-Fi local ou Pass & Play, ou no modo multijogador online gratuito…",
+          "title": "Big Two: cartas Dai Di offline",
+          "short": "Joga Dai Di e Pusoy Dos sem internet contra IA justa, Wi-Fi local ou online.",
+          "summary": "Joga Big Two (também conhecido como Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) com baralho clássico de 52 cartas contra uma IA justa, com amigos por Wi-Fi local ou Passar e jogar, ou em salas online opcionais.",
           "highlights": [
-            "Jogos opcionais do Google Play: sincronização de salvamento na nuvem, conquistas e placares de líderes.",
-            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, abre com 3♣, carta mais alta 2♠.",
-            "Pusoy Dos (Filipinas): ♣ < ♠ < ♥ < ♦, abre com 3♣, carta mais alta 2♦, desempate por flush pela carta mais alta, bombas opcionais.",
-            "4 Modos Offline: Jogo Rápido, Torneio de 100 Pontos, Liga do Clube com 5 Divisões (Bronze a Mestre) e Desafios Diários rotativos."
+            "Escolhe as regras regionais num toque (Dai Di, Taiwan, Pusoy Dos ou Capsa Banting).",
+            "Recebe 13 cartas baralhadas ao acaso diretamente no telemóvel.",
+            "Usa a barra de combinações ou a Sugestão para jogar uma combinação válida e ficar sem cartas primeiro.",
+            "Solo offline: partidas de 4 jogadores sem gastar dados móveis contra IA Fácil, Normal ou Difícil."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
@@ -1809,13 +1809,14 @@
           ]
         },
         "it-IT": {
-          "title": "Big Two: Dai Di & Pusoy Dos",
-          "short": "Gioca a Big Two (Dai Di, Pusoy Dos) offline contro un'IA equilibrata, in gruppo tramite Wi-Fi o online!",
-          "summary": "Gioca a Big Two (conosciuto anche come Big 2, Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) offline contro avversari controllati dal computer, con amici nelle vicinanze tramite Wi-Fi locale o Pass & Play, oppure nella modalità…",
+          "title": "Big Two: carte Dai Di e IA",
+          "short": "Gioca a Dai Di e Pusoy Dos offline contro IA leale, Wi-Fi locale o online.",
+          "summary": "Gioca a Big Two (conosciuto anche come Dai Di, Da Lao Er, Pusoy Dos e Capsa Banting) con un mazzo standard da 52 carte contro un'IA leale, con amici via Wi-Fi locale o Passa e gioca, oppure in stanze online facoltative.",
           "highlights": [
-            "Google Play Giochi opzionale: sincronizzazione dei salvataggi sul cloud, obiettivi e classifiche.",
-            "Ordinamento della mano con un tocco: passa istantaneamente dall'ordine di rango (da 3 a 2) all'ordine di seme (♦♣♥♠, ♣♠♥♦ o ♣♦♥♠).",
-            "Taiwan Big Two (大老二): ♣ < ♦ < ♥ < ♠, si apre con 3♣, carta più alta 2♠."
+            "Scegli le regole regionali con un tocco (Dai Di, Taiwan, Pusoy Dos o Capsa Banting).",
+            "Ricevi 13 carte mescolate a caso direttamente sul tuo dispositivo.",
+            "Usa la barra combinazioni o il Suggerimento per giocare una presa valida e restare senza carte per primo.",
+            "Solo offline: partite a 4 giocatori senza connessione dati contro IA Facile, Normale o Difficile."
           ],
           "icon": "assets/apps/bigtwo/icon-ebb05ef072.webp",
           "screenshots": [
