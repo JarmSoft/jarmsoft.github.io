@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-23T14:34:20Z",
+  "generatedAt": "2026-12-24T14:35:23Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -1422,203 +1422,201 @@
       }
     },
     {
-      "slug": "vinku",
-      "package": "com.jarmsoft.vinku",
-      "category": "finance",
-      "order": 8,
-      "accent": "#EA580C",
-      "rating": 4.5,
-      "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+      "slug": "wipeshot",
+      "package": "com.jarmsoft.wipeshot",
+      "category": "utilities",
+      "order": 9,
+      "accent": "#087554",
+      "rating": null,
+      "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
       "screenshots": [
-        "assets/apps/vinku/shot-8873cdafa3.webp",
-        "assets/apps/vinku/shot-4704619695.webp",
-        "assets/apps/vinku/shot-6529bc7acd.webp",
-        "assets/apps/vinku/shot-967659a845.webp"
+        "assets/apps/wipeshot/shot-d8a283863c.webp",
+        "assets/apps/wipeshot/shot-78c2211ee9.webp",
+        "assets/apps/wipeshot/shot-545cbf5e11.webp",
+        "assets/apps/wipeshot/shot-efe8939cd4.webp"
       ],
-      "privacy": "privacy-vinku.html",
-      "terms": "terms-vinku.html",
+      "privacy": "wipeshot/privacy/index.html",
+      "terms": "wipeshot/terms/index.html",
       "aliases": [
-        "hipoteca"
+        "screenshots",
+        "capturas"
       ],
       "locales": {
         "es-ES": {
-          "title": "Calcular hipotecas: simulador",
-          "short": "Compara ofertas con seguros y gastos: descubre si compensa cada bonificación",
-          "summary": "Calcula tu hipoteca con su coste real en España: cuota mensual, seguros vinculados, bonificaciones, comisiones y gastos de compraventa.",
+          "title": "WipeShot: Limpiar Capturas",
+          "short": "Borra capturas antiguas, duplicadas y borrosas deslizando — 100 % sin nube.",
+          "summary": "Libera espacio en tu móvil eliminando capturas de pantalla olvidadas en minutos, sin subir ni una sola foto a la nube.",
           "highlights": [
-            "Añade otras ofertas para compararlas lado a lado en una misma tabla.",
-            "Revisa la cuota mensual, el coste real mensual con seguros, la TAE real y el total acumulado en toda la vida del préstamo.",
-            "Exporta un informe detallado en PDF y llévalo al banco para negociar con datos.",
-            "Calculadora rápida de préstamos con cuadro de amortización mensual completo y glosario financiero integrado."
+            "Análisis local inteligente: Agrupa capturas de pantalla, fotos borrosas y tomas similares directamente en tu teléfono.",
+            "Borrado seguro por lotes: Revisa todo antes de confirmar mediante la papelera y el diálogo nativo de Android.",
+            "USO DIARIO Y WIPESHOT PRO"
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "es-419": {
-          "title": "Hipotecas en España: simulador",
-          "short": "Crédito hipotecario solo para España: compara bancos, seguros y gastos reales",
-          "summary": "Calcula el costo real de comprar casa o departamento en España antes de firmar. Este simulador compara hasta 6 ofertas de bancos españoles lado a lado, sumando cuota mensual, seguros vinculados, comisión de apertura e impuestos…",
+          "title": "WipeShot: Limpiar Capturas",
+          "short": "Borra capturas antiguas, duplicadas y borrosas deslizando — 100 % sin nube.",
+          "summary": "Libera espacio en tu móvil eliminando capturas de pantalla olvidadas en minutos, sin subir ni una sola foto a la nube.",
           "highlights": [
-            "Suma otras ofertas para compararlas lado a lado bajo el mismo criterio.",
-            "Revisa la cuota mensual, el costo mensual real con seguros, la TAE real y el total que pagarás a lo largo del préstamo.",
-            "Exporta un informe en PDF para negociar con el banco o compartir con tu asesor.",
-            "Amortización anticipada: compara bajar la cuota o acortar el plazo al hacer un abono a capital, con la comisión bancaria incluida."
+            "Análisis local inteligente: Agrupa capturas de pantalla, fotos borrosas y tomas similares directamente en tu teléfono.",
+            "Borrado seguro por lotes: Revisa todo antes de confirmar mediante la papelera y el diálogo nativo de Android.",
+            "USO DIARIO Y WIPESHOT PRO"
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "en-US": {
-          "title": "Spain Mortgages: True Cost",
-          "short": "Compare Spanish bank offers: real APR with bundled insurance, Euribor and fees",
-          "summary": "Calculate the true cost of buying a home in Spain before you sign. This mortgage calculator for Spain lets you compare up to 6 Spanish bank offers side by side, including monthly payments, tied life and home insurance, opening fees…",
+          "title": "WipeShot: Screenshot Cleaner",
+          "short": "Swipe to clean screenshots, duplicates & blurry photos fast — 100% offline.",
+          "summary": "Clear out old screenshots and reclaim storage space in minutes — without uploading a single photo to the cloud.",
           "highlights": [
-            "Add multiple quotes to compare them side by side.",
-            "Check the monthly payment, real monthly cost with insurance included, true APR (Spanish TAE), and total cumulative cost.",
-            "Export a detailed PDF comparison report to take to your bank or mortgage broker.",
-            "Early repayment simulator: compare lowering your monthly payment versus shortening your term, including early payoff fees."
+            "Smart Local Scan: Automatically groups screenshots, blurry photos, and similar shots directly on your device.",
+            "Fast Swipe Cleanup: Swipe left to stage for deletion, swipe right to keep, or undo any mistake before confirming.",
+            "Safe Deletion: Files are reviewed in a batch before confirmation using Android's native system delete/trash flow.",
+            "100% Private & Offline Analysis: All photo scanning and OCR happen locally on your phone. Your images never leave your device."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "en-GB": {
-          "title": "Mortgages in Spain: Calculator",
-          "short": "Buying property in Spain? Compare bank quotes, tied insurance, taxes & Euribor",
-          "summary": "Work out what a Spanish mortgage really costs before you commit. Built for buyers and homeowners dealing with banks in Spain, this calculator compares up to 6 mortgage offers side by side, factoring in monthly repayments, tied…",
+          "title": "WipeShot: Screenshot Cleaner",
+          "short": "Swipe to clean screenshots, duplicates & blurry photos fast — 100% offline.",
+          "summary": "Clear out old screenshots and reclaim storage space in minutes — without uploading a single photo to the cloud.",
           "highlights": [
-            "Add competing quotes to compare them side by side.",
-            "Export a PDF comparison report to share with your bank, broker, or solicitor.",
-            "Early repayment simulator: compare reducing your monthly repayment against shortening the term, after early repayment charges.",
-            "Quick loan calculator with a full monthly amortisation table and a glossary of Spanish mortgage terms."
+            "Smart Local Scan: Automatically groups screenshots, blurry photos, and similar shots directly on your device.",
+            "Fast Swipe Cleanup: Swipe left to stage for deletion, swipe right to keep, or undo any mistake before confirming.",
+            "Safe Deletion: Files are reviewed in a batch before confirmation using Android's native system delete/trash flow.",
+            "100% Private & Offline Analysis: All photo scanning and OCR happen locally on your phone. Your images never leave your device."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "en-IN": {
-          "title": "Spain Mortgages: Home Loan EMI",
-          "short": "Compare Spanish bank EMIs, bundled insurance, processing fees & Euribor.",
-          "summary": "Estimate the real cost of buying property or reviewing a mortgage in Spain in euros before signing. This app is an informational calculator only: it is not a bank, does not grant or process home loans, does not link to bank accounts…",
+          "title": "WipeShot: Screenshot Cleaner",
+          "short": "Swipe to clean screenshots, duplicates & blurry photos fast — 100% offline.",
+          "summary": "Clear out old screenshots and reclaim storage space in minutes — without uploading a single photo to the cloud.",
           "highlights": [
-            "Compare up to 6 bank offers side by side.",
-            "Check monthly EMI, true monthly cost with insurance, real APR (TAE), and cumulative total.",
-            "Export a detailed PDF comparison report and share it easily.",
-            "Euribor simulator: test favourable and adverse paths, refresh the reference rate, and find the fixed vs variable break-even point."
+            "Smart Local Scan: Automatically groups screenshots, blurry photos, and similar shots directly on your device.",
+            "Fast Swipe Cleanup: Swipe left to stage for deletion, swipe right to keep, or undo any mistake before confirming.",
+            "Safe Deletion: Files are reviewed in a batch before confirmation using Android's native system delete/trash flow.",
+            "100% Private & Offline Analysis: All photo scanning and OCR happen locally on your phone. Your images never leave your device."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "fr-FR": {
-          "title": "Hypothèques Espagne: prêt immo",
-          "short": "Crédit immobilier espagnol : comparez coût réel, assurances liées et frais",
-          "summary": "Calculez le coût réel de votre achat immobilier en Espagne avant de signer chez le notaire. Ce simulateur compare jusqu'à 6 offres de banques espagnoles côte à côte, en incluant la mensualité, les assurances liées, les commissions…",
+          "title": "WipeShot: Trieur de captures",
+          "short": "Triez captures, doublons et photos floues d'un glissement — 100 % hors ligne.",
+          "summary": "Libérez de l'espace de stockage en quelques minutes en supprimant vos anciennes captures d'écran — sans envoyer aucune photo dans le cloud.",
           "highlights": [
-            "Ajoutez d'autres propositions bancaires pour les comparer sur un pied d'égalité.",
-            "Consultez la mensualité, le coût réel par mois assurances comprises, le TAEG espagnol (TAE) réel et le coût total cumulé.",
-            "Exportez un rapport détaillé en PDF à présenter à la banque ou à votre courtier.",
-            "Remboursement anticipé : comparez la baisse de mensualité ou la réduction de durée, indemnité incluse."
+            "Analyse locale intelligente : Regroupe automatiquement captures d'écran, photos floues et clichés similaires sur votre téléphone.",
+            "Suppression sécurisée par lot : Vérifiez la sélection avant de confirmer via la corbeille système Android.",
+            "Suivi de l'espace et séries : Mesurez les Mo/Go libérés avec des rappels optionnels et un widget d'accueil.",
+            "100 % privé et hors ligne : Toute l'analyse et l'OCR s'exécutent localement. Vos images ne quittent jamais votre appareil."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "de-DE": {
-          "title": "Hypotheken Spanien: Rechner",
-          "short": "Baufinanzierung in Spanien: Angebote, Versicherungen, Euribor und Kaufkosten",
-          "summary": "Berechnen Sie die tatsächlichen Kosten einer Immobilienfinanzierung in Spanien, bevor Sie unterschreiben.",
+          "title": "WipeShot: Screenshot-Cleaner",
+          "short": "Screenshots, Duplikate & unscharfe Fotos per Wisch löschen – 100 % offline.",
+          "summary": "Schaffe in wenigen Minuten wieder freien Speicherplatz – ganz ohne Cloud-Upload.",
           "highlights": [
-            "Legen Sie weitere Angebote an, um sie direkt zu vergleichen.",
-            "Exportieren Sie einen ausführlichen PDF-Bericht für das Gespräch mit Bank oder Berater.",
-            "Sondertilgungsrechner: Vergleichen Sie Ratensenkung und Laufzeitverkürzung inklusive Vorfälligkeitsentschädigung.",
-            "Schneller Kreditrechner mit monatlichem Tilgungsplan und integriertem Glossar spanischer Finanzierungsbegriffe."
+            "Intelligenter Lokal-Scan: Gruppiert Screenshots, unscharfe Fotos und ähnliche Aufnahmen direkt auf dem Gerät.",
+            "Schnelles Wisch-Aufräumen: Nach links wischen zum Löschen vormerken, nach rechts wischen zum Behalten – inkl. Rückgängig-Funktion.",
+            "Sicheres Stapel-Löschen: Alle ausgewählten Dateien werden über den nativen Android-Papierkorb bestätigt und sicher entfernt.",
+            "Kategorien & Texterkennung: Finde Screenshots dank lokaler OCR-Suche nach Belegen, Tickets, Notizen oder Chats."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         },
         "pt-BR": {
-          "title": "Hipotecas na Espanha: cálculo",
-          "short": "Financiamento imobiliário na Espanha: compare parcelas, seguros, taxas e TAE",
-          "summary": "Calcule o custo real de financiar um imóvel na Espanha antes de assinar no cartório. Este simulador compara até 6 propostas de bancos espanhóis lado a lado, somando parcela mensal, seguros vinculados, bonificações de juros, taxas de…",
+          "title": "WipeShot: Limpar Capturas",
+          "short": "Limpe capturas antigas, duplicadas e fotos borradas com um deslize — offline.",
+          "summary": "Libere espaço no celular em minutos eliminando capturas de tela esquecidas — sem enviar nenhuma foto para a nuvem.",
           "highlights": [
-            "Adicione outras propostas para comparar tudo lado a lado.",
-            "Veja a parcela mensal, o custo real por mês com seguros diluídos, a TAE real e o valor total acumulado no prazo.",
-            "Exporte um relatório completo em PDF para levar ao banco ou ao seu assessor.",
-            "Amortização antecipada: compare reduzir a parcela ou diminuir o prazo, já com a tarifa de amortização incluída."
+            "Análise local inteligente: Agrupa capturas de tela, fotos borradas e cliques parecidos direto no aparelho.",
+            "Limpeza rápida com swipe: Deslize para a esquerda para apagar, para a direita para manter ou desfaça antes de confirmar.",
+            "Exclusão segura em lote: Revise tudo antes de confirmar pela lixeira nativa do Android.",
+            "Busca por texto (OCR) e categorias: Encontre recibos, ingressos, anotações ou conversas com reconhecimento de texto local."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-e523cc2a0c.webp",
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp"
+            "assets/apps/wipeshot/shot-8ed17d6f2a.webp",
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp"
           ]
         },
         "pt-PT": {
-          "title": "Hipotecas Espanha: simulador",
-          "short": "Crédito habitação em Espanha: prestação, seguros e TAEG. Não para Portugal.",
-          "summary": "Calcule quanto custa realmente uma hipoteca em Espanha antes de assinar: prestação mensal, seguros, comissões e impostos de compra.",
+          "title": "WipeShot: Limpar Capturas",
+          "short": "Limpe capturas antigas, duplicadas e fotos desfocadas a deslizar — offline.",
+          "summary": "O seu telemóvel está cheio de capturas antigas, fotografias duplicadas e recibos de que já não precisa?",
           "highlights": [
-            "Abra o exemplo integrado ou introduza propostas de bancos espanhóis (taxa fixa, variável ou mista).",
-            "Adicione bonificações (seguro de vida, habitação, alarme, ordenado ou cartões) e o custo anual.",
-            "Compare lado a lado: prestação, custo mensal real com seguros, TAEG real e total acumulado.",
-            "Exporte o relatório detalhado em PDF ou partilhe-o."
+            "Privacidade em primeiro lugar: Todas as análises, OCR e deteção de duplicadas decorrem localmente no seu telemóvel.",
+            "FUNCIONALIDADES PRINCIPAIS",
+            "NOTA SOBRE PRIVACIDADE E PERMISSÕES"
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-e523cc2a0c.webp",
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp"
+            "assets/apps/wipeshot/shot-8ed17d6f2a.webp",
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp"
           ]
         },
         "it-IT": {
-          "title": "Mutui Spagna: calcolo e TAEG",
-          "short": "Confronta rate, polizze e imposte spagnole per comprare casa. Non per l'Italia.",
-          "summary": "Calcola quanto costa davvero comprare casa con un mutuo in Spagna: rata mensile, polizze abbinate, commissioni e imposte locali.",
+          "title": "WipeShot: Pulisci Screenshot",
+          "short": "Elimina screenshot, duplicati e foto sfocate con uno swipe — 100% offline.",
+          "summary": "Libera spazio sul telefono in pochi minuti eliminando i vecchi screenshot, senza caricare neanche una foto sul cloud.",
           "highlights": [
-            "Apri l'esempio integrato o inserisci le offerte delle banche spagnole (fisso, variabile o misto).",
-            "Aggiungi i prodotti collegati (polizza vita, casa, allarme, stipendio o carte) con il costo annuo.",
-            "Confronta le offerte affiancate: rata, costo mensile reale con assicurazioni, TAEG reale e totale.",
-            "Scarica il rapporto PDF dettagliato o condividilo."
+            "Scansione locale intelligente: Raggruppa screenshot, foto sfocate e scatti simili direttamente sul tuo dispositivo.",
+            "Pulizia rapida a swipe: Scorri a sinistra per eliminare, a destra per tenere oppure annulla prima di confermare.",
+            "Eliminazione sicura in blocco: Controlli ogni file prima di confermare tramite il cestino di sistema Android.",
+            "Ricerca OCR e categorie: Trova ricevute, biglietti, appunti o chat grazie al riconoscimento del testo sul dispositivo."
           ],
-          "icon": "assets/apps/vinku/icon-cac12bc70b.webp",
+          "icon": "assets/apps/wipeshot/icon-01906b6025.webp",
           "screenshots": [
-            "assets/apps/vinku/shot-8873cdafa3.webp",
-            "assets/apps/vinku/shot-4704619695.webp",
-            "assets/apps/vinku/shot-6529bc7acd.webp",
-            "assets/apps/vinku/shot-967659a845.webp"
+            "assets/apps/wipeshot/shot-d8a283863c.webp",
+            "assets/apps/wipeshot/shot-78c2211ee9.webp",
+            "assets/apps/wipeshot/shot-545cbf5e11.webp",
+            "assets/apps/wipeshot/shot-efe8939cd4.webp"
           ]
         }
       }
