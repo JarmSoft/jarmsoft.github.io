@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autorización segura — PlayASO (JarmSoft)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0b101b;
+      color: #f8fafc;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: #121a2b;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 18px;
+      padding: 26px 24px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(2, 6, 23, 0.55);
+    }
+    h1 { margin: 0 0 10px; font-size: 1.25rem; }
+    p { margin: 0 0 14px; font-size: 0.92rem; color: #cbd5e1; line-height: 1.45; }
+    .btn {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .code-box {
+      margin-top: 14px;
+      padding: 10px;
+      border-radius: 10px;
+      background: #0b101b;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      word-break: break-all;
+      color: #93c5fd;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="title">Completando conexión con PlayASO…</h1>
+    <p id="desc">Esta página no guarda ningún dato: solo devuelve el código de autorización directamente a PlayASO en tu propio ordenador.</p>
+    <a id="open-local" class="btn" href="#" style="display:none;">Enviar autorización a PlayASO</a>
+    <div id="code-wrap" style="display:none;">
+      <p style="margin-top:14px;margin-bottom:6px;font-size:0.82rem;color:#94a3b8;">Si el navegador bloquea la redirección local, copia esta dirección completa:</p>
+      <div class="code-box" id="code-box"></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var search = window.location.search || "";
+      var params = new URLSearchParams(search);
+      var hasCode = params.has("code") || params.has("error");
+      var titleEl = document.getElementById("title");
+      var descEl = document.getElementById("desc");
+      var btnEl = document.getElementById("open-local");
+      var wrapEl = document.getElementById("code-wrap");
+      var boxEl = document.getElementById("code-box");
+
+      if (!hasCode) {
+        titleEl.textContent = "Puente OAuth de PlayASO";
+        descEl.textContent = "Cuando autorices TikTok o Instagram desde tu ordenador local, esta página reenviará automáticamente el código a PlayASO sin almacenar nada.";
+        return;
+      }
+
+      var target = "http://127.0.0.1:8765/callback" + search;
+      btnEl.href = target;
+      btnEl.style.display = "inline-block";
+      boxEl.textContent = target;
+      wrapEl.style.display = "block";
+      descEl.textContent = "Redirigiendo a PlayASO en tu ordenador (127.0.0.1:8765)… Si no se abre solo, pulsa el botón de abajo.";
+
+      setTimeout(function () {
+        window.location.replace(target);
+      }, 150);
+    })();
+  </script>
+</body>
+</html>
