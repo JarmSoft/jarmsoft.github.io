@@ -4,7 +4,7 @@
     "email": "jarmsoft@gmail.com",
     "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=7895326224582492458"
   },
-  "generatedAt": "2026-12-24T14:35:23Z",
+  "generatedAt": "2026-12-25T14:27:55Z",
   "apps": [
     {
       "slug": "mineanalyzer",
@@ -1220,208 +1220,6 @@
       }
     },
     {
-      "slug": "boxyield",
-      "package": "com.jarmsoft.boxyield",
-      "category": "finance",
-      "order": 7,
-      "accent": "#059669",
-      "rating": 4.3,
-      "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-      "screenshots": [
-        "assets/apps/boxyield/shot-cf31db3ed2.webp",
-        "assets/apps/boxyield/shot-5f9fd579ff.webp",
-        "assets/apps/boxyield/shot-1af873ec71.webp",
-        "assets/apps/boxyield/shot-bbf7767b0c.webp"
-      ],
-      "privacy": "privacy-boxyield.html",
-      "terms": "terms-boxyield.html",
-      "aliases": [
-        "options"
-      ],
-      "locales": {
-        "es-ES": {
-          "title": "Opciones Bolsa: Calculadora",
-          "short": "Calcula la rentabilidad real de tus opciones en bolsa. Gratis y sin registro.",
-          "summary": "¿Operas con opciones en bolsa y quieres saber exactamente cuánto puedes ganar antes de abrir una posición?",
-          "highlights": [
-            "Cash-Secured Put (CSP): calcula la prima, el ROI anualizado y el breakeven por vender puts respaldadas con efectivo.",
-            "Covered Call (CC): mide la rentabilidad de vender calls cubiertas sobre acciones que ya tienes en cartera.",
-            "Naked Put y Naked Call: analiza el rendimiento y el riesgo de vender opciones sin cobertura.",
-            "Bull Put Spread y Bear Call Spread: rentabilidad con pérdida máxima limitada. Ideal para gestionar el riesgo en bolsa."
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "es-419": {
-          "title": "Opciones Bolsa: Calculadora",
-          "short": "Calcula rendimiento, punto de equilibrio y riesgo en opciones financieras.",
-          "summary": "¿Operas con opciones financieras y quieres evaluar tus escenarios antes de abrir posición? Esta calculadora de opciones te muestra el rendimiento anualizado, el beneficio neto estimado y el punto de equilibrio en segundos…",
-          "highlights": [
-            "Covered Call (CC): evalúa el retorno de vender calls cubiertas sobre acciones de tu portafolio.",
-            "Naked Put y Naked Call: proyecta el rendimiento y los niveles de exposición al vender opciones sin cobertura.",
-            "Bull Put Spread y Bear Call Spread: calcula escenarios con riesgo y pérdida máxima acotados para proteger tu capital.",
-            "Iron Condor: determina beneficio máximo teórico, pérdida potencial y puntos de equilibrio en rangos neutrales."
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "en-US": {
-          "title": "Options Calc: Profit & Risk",
-          "short": "Covered call, wheel, iron condor & spreads — calculate yield in seconds.",
-          "summary": "Selling a covered call on AAPL and want to know your annualized yield before you place the trade? Need to check if rolling your short put to the next expiry is worth the extra days?",
-          "highlights": [
-            "Covered Call (CC)",
-            "Cash-Secured Put (CSP)",
-            "Naked Put / Naked Call",
-            "Bull Put Spread (BPS)"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "en-GB": {
-          "title": "Options Profit Calculator",
-          "short": "Free options calculator: profit, risk, annualised return & break-even instantly",
-          "summary": "The most complete free options calculator for traders who sell options for income. Calculate profit, risk, annualised return and break-even for 8 strategies — including Covered Call, Cash-Secured Put, Iron Condor, Bull Put Spread…",
-          "highlights": [
-            "OPTIONS PROFIT CALCULATOR",
-            "CREDIT SPREAD & IRON CONDOR CALCULATOR",
-            "BOX SPREAD CALCULATOR",
-            "POSITION SIZING & RISK MANAGEMENT"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "en-IN": {
-          "title": "Options Trading Calculator",
-          "short": "Calculate options profit, annualized yield, breakeven and strategy risk fast.",
-          "summary": "Calculate options profit, annualized yield, and breakeven before opening any trade. This options trading calculator helps options traders analyse premiums, payoff graphs, and risk management in seconds — without complex spreadsheets…",
-          "highlights": [
-            "Cash-Secured Put (CSP): Determine premium received, annualized ROI, and downside breakeven price.",
-            "Covered Call (CC): Calculate yield on holding shares, strike protection, and assignment profit.",
-            "Naked Put and Naked Call: Evaluate upfront credit, margin exposure, and return on capital.",
-            "Bull Put Spread and Bear Call Spread: Define defined-risk credit spreads with exact maximum loss and maximum gain."
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "fr-FR": {
-          "title": "Calcul Options Bourse: Primes",
-          "short": "Calculez rendement, P&L et risque de vos options. Covered Call, Put, Spreads.",
-          "summary": "Calculez le rendement réel de vos options en quelques secondes. Primes, P&L net, rendement annualisé, point mort et gestion du risque : tout ce dont un trader a besoin pour prendre de meilleures décisions en bourse, dans une seule…",
-          "highlights": [
-            "Rendement annualisé et rendement de la période",
-            "P&L net après commissions",
-            "Point mort (break-even) exact",
-            "Graphique de risque P&L à l'échelle réelle"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "de-DE": {
-          "title": "Optionsrechner: Rendite & P&L",
-          "short": "Kostenloser Optionsrechner: Rendite, P&L & Break-Even sofort berechnen.",
-          "summary": "Optionsrechner für Covered Calls, Short Puts, Spreads, Iron Condor, Wheel und Box Spread – berechne Rendite, P&L und Break-Even für jede Optionsstrategie in Sekunden.",
-          "highlights": [
-            "DEINE VORTEILE AUF EINEN BLICK",
-            "TIR bei 50%-Schließung — Berechne die annualisierte Rendite, wenn du die Position bei 50% Gewinn zur Hälfte der Laufzeit schließt.",
-            "WELCHES PROBLEM LÖST DIESER OPTIONSRECHNER?",
-            "Gib Strike, Prämie, Kontrakte und Laufzeit ein"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        },
-        "pt-BR": {
-          "title": "Calculadora de Opções e Lucro",
-          "short": "Calcule o rendimento real das suas opções. Venda coberta, put, spreads e mais.",
-          "summary": "Calculadora de opções completa para investidores que querem saber o rendimento real antes de operar. Simule lucro, risco, ponto de equilíbrio e rendimento anualizado para qualquer estratégia com opções de ações — da venda coberta ao…",
-          "highlights": [
-            "Venda Coberta (Covered Call) — rendimento anualizado + break-even",
-            "Venda de Put (Cash-Secured Put / Naked Put) — lucro líquido + margem necessária",
-            "Credit Spreads (Bull Put / Bear Call) — risco definido + lucro máximo",
-            "Iron Condor — break-even superior e inferior + perfil de risco"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-96019f3333.webp",
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp"
-          ]
-        },
-        "pt-PT": {
-          "title": "Calculadora de Opções: Bolsa",
-          "short": "Calcule o rendimento de opções: venda coberta, put, spreads e rolagem.",
-          "summary": "Esta calculadora de opções na bolsa permite saber o rendimento real, o lucro líquido e o ponto de equilíbrio de cada operação antes de abrir posição.",
-          "highlights": [
-            "Escolha a estratégia que pretende analisar.",
-            "Introduza o strike, o prémio, os contratos e os dias até ao vencimento.",
-            "Veja de imediato o rendimento anualizado, o ponto de equilíbrio e o gráfico de risco.",
-            "Venda Coberta (Covered Call): rendimento anualizado e ponto de equilíbrio sobre ações em carteira."
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-96019f3333.webp",
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp"
-          ]
-        },
-        "it-IT": {
-          "title": "Opzioni: Calcola Rendimento",
-          "short": "Calcola rendimento, rischio e premi delle tue opzioni in pochi secondi.",
-          "summary": "Calcola il rendimento reale delle tue opzioni in pochi secondi. Che tu venda covered call, cash secured put o strategie avanzate come iron condor e box spread, questa app ti mostra il rendimento annualizzato, il break-even e il P&L…",
-          "highlights": [
-            "Rendimento annualizzato e rendimento del periodo",
-            "Break-even esatto della posizione",
-            "P&L netto al centesimo (commissioni incluse)",
-            "Profilo di rischio visivo con grafico P&L"
-          ],
-          "icon": "assets/apps/boxyield/icon-16baa22fa2.webp",
-          "screenshots": [
-            "assets/apps/boxyield/shot-cf31db3ed2.webp",
-            "assets/apps/boxyield/shot-5f9fd579ff.webp",
-            "assets/apps/boxyield/shot-1af873ec71.webp",
-            "assets/apps/boxyield/shot-bbf7767b0c.webp"
-          ]
-        }
-      }
-    },
-    {
       "slug": "wipeshot",
       "package": "com.jarmsoft.wipeshot",
       "category": "utilities",
@@ -1617,6 +1415,209 @@
             "assets/apps/wipeshot/shot-78c2211ee9.webp",
             "assets/apps/wipeshot/shot-545cbf5e11.webp",
             "assets/apps/wipeshot/shot-efe8939cd4.webp"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gpxfitconverter",
+      "package": "com.jarmsoft.gpxfitconverter",
+      "category": "health",
+      "order": 10,
+      "accent": "#B83B0A",
+      "rating": null,
+      "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+      "screenshots": [
+        "assets/apps/gpxfitconverter/shot-6da4c6c3cd.webp",
+        "assets/apps/gpxfitconverter/shot-04e42fcb3b.webp",
+        "assets/apps/gpxfitconverter/shot-bf53fc6892.webp",
+        "assets/apps/gpxfitconverter/shot-1232bb382b.webp"
+      ],
+      "privacy": "privacy-gpxfitconverter.html",
+      "terms": "terms-gpxfitconverter.html",
+      "aliases": [
+        "gpx",
+        "gpxtofit"
+      ],
+      "locales": {
+        "es-ES": {
+          "title": "Convertidor GPX a FIT y Editor",
+          "short": "Convierte GPX, FIT, TCX, KML, KMZ, GeoJSON y CSV sin conexión con ritmo realista",
+          "summary": "Convierte cualquier ruta GPS entre 7 formatos estándar y añade fecha, tiempos, ritmo realista adaptado al desnivel y pausas — 100 % sin conexión, sin registro y sin subir tus archivos a ningún servidor.",
+          "highlights": [
+            "GPX 1.1 — Estándar universal compatible con Strava, Wikiloc, Komoot, AllTrails y visores GPS",
+            "FIT — Formato binario nativo de Garmin con deporte, desnivel, cadencia y pasos",
+            "TCX — XML deportivo con vueltas, calorías y cadencia (Garmin, Polar, Wahoo, Strava)",
+            "KML y KMZ — Rutas 3D con marcadores de inicio y fin para Google Earth y Google My Maps"
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-d4f537db4d.webp",
+            "assets/apps/gpxfitconverter/shot-85e7990044.webp",
+            "assets/apps/gpxfitconverter/shot-5cbc653c32.webp",
+            "assets/apps/gpxfitconverter/shot-d7e0ad14f9.webp"
+          ]
+        },
+        "es-419": {
+          "title": "Convertidor GPX a FIT y Editor",
+          "short": "Convierte GPX, FIT, TCX, KML, KMZ, GeoJSON y CSV sin conexión con ritmo realista",
+          "summary": "Convierte cualquier ruta GPS entre 7 formatos estándar y añade fecha, tiempos, ritmo realista adaptado al desnivel y pausas — 100 % sin conexión, sin registro y sin subir tus archivos a ningún servidor.",
+          "highlights": [
+            "GPX 1.1 — Estándar universal compatible con Strava, Wikiloc, Komoot, AllTrails y visores GPS",
+            "FIT — Formato binario nativo de Garmin con deporte, desnivel, cadencia y pasos",
+            "TCX — XML deportivo con vueltas, calorías y cadencia (Garmin, Polar, Wahoo, Strava)",
+            "KML y KMZ — Rutas 3D con marcadores de inicio y fin para Google Earth y Google My Maps"
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-d4f537db4d.webp",
+            "assets/apps/gpxfitconverter/shot-85e7990044.webp",
+            "assets/apps/gpxfitconverter/shot-5cbc653c32.webp",
+            "assets/apps/gpxfitconverter/shot-d7e0ad14f9.webp"
+          ]
+        },
+        "en-US": {
+          "title": "GPX to FIT Converter & Editor",
+          "short": "Convert GPX, FIT, TCX, KML, KMZ, GeoJSON & CSV offline. Add realistic GPS pace.",
+          "summary": "Convert any GPS route between 7 industry-standard formats and add realistic timestamps, pace and elevation-adjusted speed — 100% offline, with zero accounts and zero file uploads.",
+          "highlights": [
+            "GPX 1.1 — Universal GPS tracks for Strava, Wikiloc, Komoot, AllTrails and outdoor apps",
+            "FIT — Native Garmin binary format with sport type, elevation, cadence and step count",
+            "TCX — Garmin Training Center XML with laps, distance, calories and cadence (Polar, Wahoo, Strava)",
+            "KML & KMZ — 3D routes with start/finish pins for Google Earth and Google My Maps"
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-6da4c6c3cd.webp",
+            "assets/apps/gpxfitconverter/shot-04e42fcb3b.webp",
+            "assets/apps/gpxfitconverter/shot-bf53fc6892.webp",
+            "assets/apps/gpxfitconverter/shot-1232bb382b.webp"
+          ]
+        },
+        "en-GB": {
+          "title": "GPX to FIT Converter & Editor",
+          "short": "Convert GPX, FIT, TCX, KML, KMZ, GeoJSON & CSV offline. Add realistic GPS pace.",
+          "summary": "Convert any GPS route between 7 industry-standard formats and add realistic timestamps, pace and elevation-adjusted speed — 100% offline, with zero accounts and zero file uploads.",
+          "highlights": [
+            "GPX 1.1 — Universal GPS tracks for Strava, Wikiloc, Komoot, AllTrails and outdoor apps",
+            "FIT — Native Garmin binary format with sport type, elevation, cadence and step count",
+            "TCX — Garmin Training Center XML with laps, distance, calories and cadence (Polar, Wahoo, Strava)",
+            "KML & KMZ — 3D routes with start/finish pins for Google Earth and Google My Maps"
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-6da4c6c3cd.webp",
+            "assets/apps/gpxfitconverter/shot-04e42fcb3b.webp",
+            "assets/apps/gpxfitconverter/shot-bf53fc6892.webp",
+            "assets/apps/gpxfitconverter/shot-1232bb382b.webp"
+          ]
+        },
+        "en-IN": {
+          "title": "GPX to FIT Converter & Editor",
+          "short": "Convert GPX, FIT, TCX, KML, KMZ, GeoJSON & CSV offline. Add realistic GPS pace.",
+          "summary": "Convert any GPS route between 7 industry-standard formats and add realistic timestamps, pace and elevation-adjusted speed — 100% offline, with zero accounts and zero file uploads.",
+          "highlights": [
+            "GPX 1.1 — Universal GPS tracks for Strava, Wikiloc, Komoot, AllTrails and outdoor apps",
+            "FIT — Native Garmin binary format with sport type, elevation, cadence and step count",
+            "TCX — Garmin Training Center XML with laps, distance, calories and cadence (Polar, Wahoo, Strava)",
+            "KML & KMZ — 3D routes with start/finish pins for Google Earth and Google My Maps"
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-6da4c6c3cd.webp",
+            "assets/apps/gpxfitconverter/shot-04e42fcb3b.webp",
+            "assets/apps/gpxfitconverter/shot-bf53fc6892.webp",
+            "assets/apps/gpxfitconverter/shot-1232bb382b.webp"
+          ]
+        },
+        "fr-FR": {
+          "title": "GPX en FIT : Convertisseur",
+          "short": "Convertissez GPX, FIT, TCX, KML, KMZ, GeoJSON et CSV hors ligne avec allure.",
+          "summary": "Convertissez vos traces GPS entre 7 formats (GPX, FIT, TCX, KML, KMZ, GeoJSON, CSV) et générez des temps et une allure réalistes adaptés au dénivelé — 100 % hors ligne et sans compte.",
+          "highlights": [
+            "Import et export 7x7 : GPX 1.1, Garmin FIT binaire (cadence et dénivelé), TCX, KML, KMZ, GeoJSON et CSV.",
+            "Allure ou durée cible : ajustez l'allure, les pauses, le réalisme ou inversez le sens du tracé en un geste.",
+            "Conversion directe : conservez les horodatages d'origine pour convertir FIT en GPX ou GPX en TCX.",
+            "100 % hors ligne et privé : aucune autorisation GPS ou santé requise."
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-25d7850b45.webp",
+            "assets/apps/gpxfitconverter/shot-f82b0c3904.webp",
+            "assets/apps/gpxfitconverter/shot-8c0f7710e3.webp",
+            "assets/apps/gpxfitconverter/shot-820f0a3623.webp"
+          ]
+        },
+        "de-DE": {
+          "title": "GPX zu FIT Konverter & Editor",
+          "short": "GPX, FIT, TCX, KML, KMZ, GeoJSON & CSV offline konvertieren mit realistischem.",
+          "summary": "Konvertiere GPS-Routen offline zwischen 7 Formaten (GPX, FIT, TCX, KML, KMZ, GeoJSON und CSV) und füge realistische Zeitstempel, Tempo und Höhenanpassung hinzu — ganz ohne Konto oder Cloud-Upload.",
+          "highlights": [
+            "7x7 Import & Export: GPX 1.1, Garmin FIT (mit Trittfrequenz & Höhenmetern), TCX, KML, KMZ, GeoJSON und CSV.",
+            "Tempo- oder Zeitziel: Wähle dein Wunschtempo oder eine feste Gesamtdauer, füge Pausen hinzu oder kehre die Route um.",
+            "Originalzeiten behalten: Direkte Konvertierung (z. B. FIT zu GPX) ohne Tempoänderung.",
+            "100 % Offline & Datenschutz: Keine Standort- oder Gesundheitsberechtigung nötig."
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-0c7a3bcffd.webp",
+            "assets/apps/gpxfitconverter/shot-b21a175dbb.webp",
+            "assets/apps/gpxfitconverter/shot-bdd1055c87.webp",
+            "assets/apps/gpxfitconverter/shot-813c02d27f.webp"
+          ]
+        },
+        "pt-BR": {
+          "title": "Conversor GPX para FIT Editor",
+          "short": "Converta GPX, FIT, TCX, KML, KMZ, GeoJSON e CSV offline com ritmo realista.",
+          "summary": "Converta qualquer rota GPS entre 7 formatos padrão e adicione data, horários, ritmo realista ajustado ao declive e pausas — 100% offline, sem conta e sem enviar arquivos para a nuvem.",
+          "highlights": [
+            "Importação e exportação 7x7: GPX 1.1, Garmin FIT (cadência e elevação), TCX, KML, KMZ, GeoJSON e CSV.",
+            "Ritmo ou tempo alvo: defina ritmo, duração exata, pausas ou inverta o sentido da rota em um toque.",
+            "Manter horários originais: converta diretamente entre formatos (ex. FIT para GPX).",
+            "100% privado e offline: sem permissão de localização ou saúde."
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-97ad19893f.webp",
+            "assets/apps/gpxfitconverter/shot-97148f9736.webp",
+            "assets/apps/gpxfitconverter/shot-7cd2da6021.webp",
+            "assets/apps/gpxfitconverter/shot-c61f1bd22d.webp"
+          ]
+        },
+        "pt-PT": {
+          "title": "Conversor GPX para FIT Editor",
+          "short": "Converta GPX, FIT, TCX, KML, KMZ, GeoJSON e CSV offline com ritmo realista.",
+          "summary": "Converta qualquer rota GPS entre 7 formatos padrão e adicione data, horários, ritmo realista ajustado ao declive e pausas — 100% offline, sem conta e sem enviar arquivos para a nuvem.",
+          "highlights": [
+            "Importação e exportação 7x7: GPX 1.1, Garmin FIT (cadência e elevação), TCX, KML, KMZ, GeoJSON e CSV.",
+            "Ritmo ou tempo alvo: defina ritmo, duração exata, pausas ou inverta o sentido da rota em um toque.",
+            "Manter horários originais: converta diretamente entre formatos (ex. FIT para GPX).",
+            "100% privado e offline: sem permissão de localização ou saúde."
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-97ad19893f.webp",
+            "assets/apps/gpxfitconverter/shot-97148f9736.webp",
+            "assets/apps/gpxfitconverter/shot-7cd2da6021.webp",
+            "assets/apps/gpxfitconverter/shot-c61f1bd22d.webp"
+          ]
+        },
+        "it-IT": {
+          "title": "Convertitore GPX in FIT Editor",
+          "short": "Converti GPX, FIT, TCX, KML, KMZ, GeoJSON e CSV offline con ritmo realistico.",
+          "summary": "Converti qualsiasi traccia GPS tra 7 formati standard e aggiungi orari, ritmo realistico adattato alla pendenza e pause — 100% offline, senza account e senza caricare file sul cloud.",
+          "highlights": [
+            "Importazione ed esportazione 7x7: GPX 1.1, Garmin FIT (cadenza e dislivello), TCX, KML, KMZ, GeoJSON e CSV.",
+            "Ritmo o durata obiettivo: imposta passo o tempo totale, aggiungi pause o inverti la direzione del percorso.",
+            "Mantieni orari originali: conversione diretta tra formati (es. FIT in GPX).",
+            "100% offline e privato: nessun permesso di posizione o salute richiesto."
+          ],
+          "icon": "assets/apps/gpxfitconverter/icon-956e046b4a.webp",
+          "screenshots": [
+            "assets/apps/gpxfitconverter/shot-c014aed4ce.webp",
+            "assets/apps/gpxfitconverter/shot-fc9ff10fcc.webp",
+            "assets/apps/gpxfitconverter/shot-c926a8a687.webp",
+            "assets/apps/gpxfitconverter/shot-0db7726c3b.webp"
           ]
         }
       }
