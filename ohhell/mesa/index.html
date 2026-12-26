@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Oh Hell! · La Pocha</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+         justify-content: center; background: #092c27; color: #f4efe2;
+         font-family: system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; width: 100%; }
+  .brand-symbol { font-size: 3rem; margin-bottom: 8px; line-height: 1; user-select: none; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; }
+  p { font-size: 1.1rem; line-height: 1.4; }
+  .loading { margin-top: 16px; font-size: 1rem; color: #f5c451; font-style: italic; }
+  a.big { display: block; margin-top: 24px; padding: 20px 16px;
+          background: #f5c451; color: #1b1b1b; font-size: 1.4rem;
+          font-weight: 700; border-radius: 14px; text-decoration: none;
+          transition: background-color 0.15s ease, transform 0.1s ease; }
+  a.big:hover { background: #ffd778; }
+  a.big:active { transform: scale(0.98); }
+  a.big:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand-symbol" aria-hidden="true"><svg width="64" height="58" viewBox="0 0 64 58" focusable="false"><g transform="rotate(-11 26 30)"><rect x="11" y="7" width="28" height="40" rx="4.5" fill="#ede4d2" stroke="#c89632" stroke-width="1.6"/><circle cx="25" cy="27" r="6" fill="#d4a030"/></g><g transform="rotate(10 39 30)"><rect x="25" y="7" width="28" height="40" rx="4.5" fill="#fcf9f2" stroke="#f5c451" stroke-width="2"/><path d="M39 19 C35 24.5 32.5 27 32.5 29.8 C32.5 32 34.3 33.6 36.4 33.6 C37.5 33.6 38.4 33.1 39 32.3 C39.6 33.1 40.5 33.6 41.6 33.6 C43.7 33.6 45.5 32 45.5 29.8 C45.5 27 43 24.5 39 19 Z M37.2 33.2 L35.8 37 L42.2 37 L40.8 33.2 Z" fill="#1c2226"/></g></svg></div>
+  <h1 id="name">Oh Hell!</h1>
+  <p id="msg" aria-live="polite"></p>
+  <div id="loader" class="loading" aria-live="polite" hidden></div>
+  <a id="btn" class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha" hidden></a>
+</main>
+<script>
+(function () {
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha';
+  var dict = {
+    en: {
+      invite: 'You have been invited to a {n} table. Install the game and the table will open.',
+      generic: '{n}, the exact-bid trick-taking card game.',
+      download: 'Download {n}',
+      redirecting: 'Opening Google Play Store...',
+      ios: 'Android only for now.',
+      moreInfo: 'Learn more about {n}'
+    },
+    es: {
+      invite: 'Te han invitado a una mesa de {n}. Instala el juego y se abrirá la mesa.',
+      generic: '{n}, el juego de bazas con predicción exacta.',
+      download: 'Descargar {n}',
+      redirecting: 'Abriendo Google Play Store...',
+      ios: 'Disponible por ahora solo en Android.',
+      moreInfo: 'Conocer más sobre {n}'
+    },
+    pt: {
+      invite: 'Você foi convidado para uma mesa de {n}. Instale o jogo e a mesa vai abrir.',
+      generic: '{n}, o jogo de cartas de vazas e palpites.',
+      download: 'Baixar {n}',
+      redirecting: 'Abrindo a Google Play Store...',
+      ios: 'Disponível por enquanto apenas no Android.',
+      moreInfo: 'Saiba mais sobre {n}'
+    },
+    de: {
+      invite: 'Du wurdest an einen {n}-Tisch eingeladen. Installiere das Spiel, dann öffnet sich der Tisch.',
+      generic: '{n}, das Stichspiel mit exakter Ansage.',
+      download: '{n} herunterladen',
+      redirecting: 'Google Play Store wird geöffnet...',
+      ios: 'Derzeit nur für Android verfügbar.',
+      moreInfo: 'Mehr über {n} erfahren'
+    },
+    fr: {
+      invite: 'Vous êtes invité à une table de {n}. Installez le jeu et la table s’ouvrira.',
+      generic: '{n}, le jeu de plis à prédiction exacte.',
+      download: 'Télécharger {n}',
+      redirecting: 'Ouverture de Google Play Store...',
+      ios: 'Disponible pour l’instant uniquement sur Android.',
+      moreInfo: 'En savoir plus sur {n}'
+    },
+    hi: {
+      invite: 'आपको {n} की मेज़ पर बुलाया गया है। गेम इंस्टॉल करें और मेज़ खुल जाएगी।',
+      generic: '{n}, सटीक बोली वाला ताश का खेल।',
+      download: '{n} डाउनलोड करें',
+      redirecting: 'Google Play Store खुल रहा है...',
+      ios: 'अभी केवल Android के लिए उपलब्ध है।',
+      moreInfo: '{n} के बारे में जानें'
+    }
+  };
+  var names = {
+    en: 'Oh Hell!', es: 'La Pocha', pt: 'Fodinha', de: 'Stiche-Raten',
+    fr: 'L’Ascenseur', hi: 'Kachufool', nl: 'Boerenbridge', sv: 'Plump',
+    ro: 'Whist', hu: 'Rikiki', tr: 'Batak', ru: 'Джокер'
+  };
+  var parts = (navigator.language || 'en').toLowerCase().split('-');
+  var lang = parts[0];
+  var region = (parts[parts.length - 1] || '').toUpperCase();
+  var text = dict[lang] || dict.en;
+  var name = names[lang] || 'Oh Hell!';
+  if (lang === 'en' && region === 'GB') name = 'Nomination Whist';
+  if (lang === 'en' && region === 'IN') name = 'Kachufool';
+  if (lang === 'es' && (region === 'AR' || region === 'UY' || region === 'CL' || region === 'MX' || region === 'CO')) name = 'La Podrida';
+  if (lang === 'pt' && region === 'PT') name = 'Oh Hell';
+  function t(key) { return text[key].replace('{n}', name); }
+  document.documentElement.lang = lang;
+  document.title = name;
+
+  var title = document.getElementById('name');
+  var msg = document.getElementById('msg');
+  var loader = document.getElementById('loader');
+  var btn = document.getElementById('btn');
+  var hash = location.hash.slice(1);
+  var isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  title.textContent = name;
+
+  if (isIos) {
+    msg.textContent = text.ios;
+    btn.textContent = t('moreInfo');
+    btn.href = '/';
+    btn.hidden = false;
+    return;
+  }
+  msg.textContent = hash ? t('invite') : t('generic');
+  btn.textContent = t('download');
+  btn.hidden = false;
+  if (!hash) return;
+
+  var url = PLAY + '&referrer=' +
+    encodeURIComponent('invite=' + encodeURIComponent(hash));
+  btn.href = url;
+  if (isAndroid) {
+    if (loader) {
+      loader.textContent = text.redirecting;
+      loader.hidden = false;
+    }
+    location.replace(url);
+  }
+})();
+</script>
+</body>
+</html>

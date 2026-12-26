@@ -68,5 +68,18 @@
         "DB:91:8A:75:AD:1F:73:EF:A9:E2:21:2E:78:97:56:70:95:C1:CD:4A:64:D2:F9:A0:28:80:15:25:1F:17:72:49"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha",
+      "sha256_cert_fingerprints": [
+        "C5:20:A0:FA:9C:DE:E9:8D:8F:71:9D:E4:A7:0E:C6:91:A4:81:CA:D6:B0:57:2D:7A:88:41:C8:2B:0A:30:65:04",
+        "DB:91:8A:75:AD:1F:73:EF:A9:E2:21:2E:78:97:56:70:95:C1:CD:4A:64:D2:F9:A0:28:80:15:25:1F:17:72:49"
+      ]
+    }
   }
 ]

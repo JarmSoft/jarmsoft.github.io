@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Oh Hell! · La Pocha | JarmSoft</title>
+  <meta name="description" content="Privacy Policy for Oh Hell! / La Pocha / Kachufool / Fodinha by JarmSoft.">
+  <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B101B" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jarmsoft_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://jarmsoft.github.io/">
+        <img class="brand-logo" src="assets/brand/logo-jarmsoft.svg" alt="JarmSoft" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">JarmSoft</span>
+          <span class="brand-tagline" data-i18n="tagline">Useful, fast &amp; thoughtfully crafted Android apps</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a class="btn-home" href="https://jarmsoft.github.io/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+          </svg>
+          <span data-i18n="home">Home</span>
+        </a>
+
+        <div class="lang-select-wrap">
+          <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-aria="langLabel">
+            <option value="en">EN · English</option>
+            <option value="es">ES · Español</option>
+            <option value="pt">PT · Português</option>
+            <option value="fr">FR · Français</option>
+          </select>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content legal-main">
+    <div class="container legal-container">
+      <nav class="legal-breadcrumb" aria-label="Breadcrumb" data-i18n-aria="navBreadcrumb">
+        <a href="https://jarmsoft.github.io/" data-i18n="breadcrumbHome">Home</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span>Oh Hell! · La Pocha</span>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="privacy">Privacy Policy</span>
+      </nav>
+
+      <section class="legal-hero">
+        <div class="legal-hero-copy">
+          <span class="legal-eyebrow" data-i18n="privacy">Privacy Policy</span>
+          <h1 class="legal-title">Oh Hell! · La Pocha · Kachufool · Fodinha</h1>
+          <p class="legal-meta">
+            <span><strong data-i18n="developerLabel">Developer</strong>: JarmSoft</span>
+            <span aria-hidden="true">·</span>
+            <span><strong data-i18n="updatedLabel">Last updated</strong>: <span id="legal-updated-value">December 2026</span></span>
+          </p>
+        </div>
+
+        <nav class="legal-doc-switch" aria-label="Legal documents" data-i18n-aria="navLegalDocs">
+          <span class="legal-tab" aria-current="page" data-i18n="privacy">Privacy Policy</span>
+          <a class="legal-tab" href="terms-ohhell.html" data-i18n="terms">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="legal-layout">
+        <aside class="legal-aside">
+          <details class="legal-toc" id="legal-toc" open>
+            <summary>
+              <span data-i18n="tocTitle">On this page</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill="currentColor" d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </summary>
+            <ol class="legal-toc-list" id="legal-toc-list">
+              <li><a href="#sec-en-1">1. Overview</a></li>
+              <li><a href="#sec-en-2">2. Information Stored on Your Device</a></li>
+              <li><a href="#sec-en-3">3. Playing with Friends (Group Mode &amp; Online Multiplayer)</a></li>
+              <li><a href="#sec-en-4">4. Advertising &amp; Mediation (AdMob, Unity Ads &amp; Liftoff)</a></li>
+              <li><a href="#sec-en-5">5. Diagnostics and Analytics (Firebase)</a></li>
+              <li><a href="#sec-en-6">6. Optional User Feedback and Reports</a></li>
+              <li><a href="#sec-en-7">7. Google Play Games Services (Optional)</a></li>
+              <li><a href="#sec-en-8">8. In-App Purchases (RevenueCat &amp; Google Play)</a></li>
+              <li><a href="#sec-en-9">9. Data Security, Retention, and Deletion</a></li>
+              <li><a href="#sec-en-10">10. Children’s Privacy</a></li>
+              <li><a href="#sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</a></li>
+              <li><a href="#sec-en-12">12. Changes to This Policy</a></li>
+              <li><a href="#sec-en-13">13. Contact</a></li>
+            </ol>
+          </details>
+        </aside>
+
+        <div class="legal-card">
+        <article class="legal-doc" data-lang="en" data-title="Privacy Policy — Oh Hell! · La Pocha | JarmSoft" data-description="Privacy Policy for Oh Hell! / La Pocha / Kachufool / Fodinha by JarmSoft." data-updated="December 2026">
+          <section aria-labelledby="sec-en-1">
+            <h2 id="sec-en-1">1. Overview</h2>
+            <p>This Privacy Policy applies to <strong>Oh Hell! / La Pocha / Kachufool / Fodinha</strong> (package <code>com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha</code>), developed and published by JarmSoft. It explains what information is processed when you use the application and how you can exercise your privacy choices.</p>
+          </section>
+          <section aria-labelledby="sec-en-2">
+            <h2 id="sec-en-2">2. Information Stored on Your Device</h2>
+            <p>The app does not require an account or login. Settings, regional rule preferences, league progress, statistics, cosmetics, and saved matches are stored locally on your device using standard Android storage (<code>shared_preferences</code>). Region hints (SIM/network country code and time zone) are read strictly on-device on first launch to select your local game variant and are never transmitted.</p>
+            <p>Solo play uses fair-play local bots running entirely on your device; your cards are never uploaded to any server.</p>
+          </section>
+          <section aria-labelledby="sec-en-3">
+            <h2 id="sec-en-3">3. Playing with Friends (Group Mode &amp; Optional Online Multiplayer)</h2>
+            <p>You can play completely offline. If you choose to host or join a local Wi-Fi table or an optional online multiplayer room (via Firebase Realtime Database), only the minimal technical session data and display name you choose are exchanged while the match is active. Optional local group mode may request <strong>Camera</strong> permission solely to scan table QR codes and <strong>Nearby Wi-Fi / Local Network</strong> permissions to discover nearby tables (on Android 8–12, Android groups Wi-Fi discovery under Location permission, which is never read or stored). When opening an invitation link from Google Play, the Android install referrer is used solely to route you into the invited table.</p>
+          </section>
+          <section aria-labelledby="sec-en-4">
+            <h2 id="sec-en-4">4. Advertising and Consent (Google AdMob, Unity Ads &amp; Liftoff Monetize)</h2>
+            <p>Free versions of the application display advertisements served by <strong>Google AdMob</strong> and mediation partners <strong>Unity Ads</strong> (Unity Technologies) and <strong>Liftoff Monetize</strong> (Vungle). Depending on your region and consent choices, these advertising networks may process device identifiers (such as the Android Advertising ID), approximate location, and ad interaction diagnostics.</p>
+            <ul>
+              <li>In the European Economic Area (EEA) and the United Kingdom, a privacy consent prompt (Google UMP) lets you choose or update your ad preferences, and consent strings are respected by mediation partners.</li>
+              <li>In applicable US states (CCPA/CPRA), your US Privacy opt-out signal is synchronized to Unity Ads and Liftoff Monetize before ads initialize.</li>
+              <li>You can manage or opt out of personalized advertising at any time through the in-app Ad Privacy Settings, Google Ad Settings, or your Android device settings.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+              <li><a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Liftoff Monetize (Vungle) Privacy Policy</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-5">
+            <h2 id="sec-en-5">5. Diagnostics and Analytics (Firebase)</h2>
+            <p>We use Google Firebase services — <strong>Firebase Analytics</strong>, <strong>Firebase Crashlytics</strong>, <strong>Firebase Remote Config</strong>, <strong>Cloud Firestore</strong>, <strong>Firebase Realtime Database</strong>, and <strong>Firebase Authentication</strong> (anonymous) — to monitor stability, diagnose crashes, tune remote settings, operate optional online multiplayer rooms, and understand aggregated usage patterns. No cards, hands, personal contact data, or free-form chat are collected.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-6">
+            <h2 id="sec-en-6">6. Optional User Feedback and Reports</h2>
+            <p>If you voluntarily submit feedback or report an abusive online player name, only your submitted message/reason and minimal technical metadata (app version, anonymous UID) are written to Cloud Firestore so JarmSoft can review it. No email address is required.</p>
+          </section>
+          <section aria-labelledby="sec-en-7">
+            <h2 id="sec-en-7">7. Google Play Games Services (Optional)</h2>
+            <p>If you choose to sign in to Google Play Games Services, Google manages your player profile and achievements under Google’s Privacy Policy. Signing in is completely optional.</p>
+          </section>
+          <section aria-labelledby="sec-en-8">
+            <h2 id="sec-en-8">8. In-App Purchases (RevenueCat &amp; Google Play)</h2>
+            <p>The optional one-time “Ad-Free · Pro” unlock is billed securely through Google Play and validated using RevenueCat with anonymous app identifiers. JarmSoft never accesses or stores payment card details.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-en-9">
+            <h2 id="sec-en-9">9. Data Security, Retention, and Deletion</h2>
+            <p>All network communications with third-party providers are encrypted in transit (HTTPS/TLS). Local data remains on your device until you clear app storage or uninstall the app.</p>
+          </section>
+          <section aria-labelledby="sec-en-10">
+            <h2 id="sec-en-10">10. Children’s Privacy</h2>
+            <p>This application is not directed to children under 13 (or the minimum digital consent age in your country). We do not knowingly collect personal information from children.</p>
+          </section>
+          <section aria-labelledby="sec-en-11">
+            <h2 id="sec-en-11">11. Your Privacy Rights (GDPR and CCPA)</h2>
+            <p>Where GDPR or CCPA/CPRA applies, you may request access, correction, deletion, or restriction of personal data, withdraw consent at any time, and contact your local supervisory authority. JarmSoft does not sell personal information.</p>
+          </section>
+          <section aria-labelledby="sec-en-12">
+            <h2 id="sec-en-12">12. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically. Updates take effect when published on this page with the revised date.</p>
+          </section>
+          <section aria-labelledby="sec-en-13">
+            <h2 id="sec-en-13">13. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, you can contact JarmSoft by email.</p>
+            <div class="legal-contact-card">
+              <p>Questions about this document? Write to JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+
+        <article class="legal-doc" data-lang="es" hidden data-title="Política de privacidad — La Pocha · Oh Hell! | JarmSoft" data-description="Política de privacidad de La Pocha / Oh Hell! / Kachufool / Fodinha, desarrollada por JarmSoft." data-updated="Diciembre de 2026">
+          <section aria-labelledby="sec-es-1">
+            <h2 id="sec-es-1">1. Introducción</h2>
+            <p>Esta Política de privacidad se aplica a <strong>La Pocha / Oh Hell! / Kachufool / Fodinha</strong> (paquete <code>com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha</code>), desarrollada y publicada por JarmSoft. Explica qué información se trata al utilizar la aplicación y cómo gestionar tus opciones de privacidad.</p>
+          </section>
+          <section aria-labelledby="sec-es-2">
+            <h2 id="sec-es-2">2. Información almacenada en tu dispositivo</h2>
+            <p>La aplicación no requiere crear cuenta ni iniciar sesión. Tus ajustes, preferencias regionales, progreso de Liga, estadísticas, cosméticos y partidas guardadas se almacenan localmente en tu teléfono (<code>shared_preferences</code>). Los indicios de país (SIM, red y zona horaria) se leen solo en el teléfono al abrir por primera vez para elegir tu variante local y nunca se envían a ningún servidor.</p>
+            <p>En modo solitario, los bots juegan en tu propio dispositivo con reparto justo y jamás ven tus cartas.</p>
+          </section>
+          <section aria-labelledby="sec-es-3">
+            <h2 id="sec-es-3">3. Jugar con Amigos (Modo Grupo y multijugador online opcional)</h2>
+            <p>Puedes jugar completamente sin conexión. Si decides crear o unirte a una mesa local por Wi-Fi o a una sala online opcional (sobre Firebase Realtime Database), solo se intercambian los datos técnicos mínimos de sesión y el alias que elijas mientras dura la partida. El modo grupo local puede pedir permiso de <strong>Cámara</strong> solo para escanear el código QR de la mesa y permisos de <strong>Wi-Fi cercano / Red local</strong> para encontrar mesas próximas (en Android 8–12 el sistema agrupa el Wi-Fi bajo Ubicación, que nunca se lee ni se guarda). Al abrir una invitación desde Google Play, el <em>install referrer</em> se usa únicamente para llevarte a esa mesa.</p>
+          </section>
+          <section aria-labelledby="sec-es-4">
+            <h2 id="sec-es-4">4. Publicidad y mediación (Google AdMob, Unity Ads y Liftoff Monetize)</h2>
+            <p>La versión gratuita muestra anuncios servidos por <strong>Google AdMob</strong> y sus socios de mediación <strong>Unity Ads</strong> (Unity Technologies) y <strong>Liftoff Monetize</strong> (Vungle). Según tu región y preferencias de consentimiento, estas redes pueden tratar identificadores publicitarios del dispositivo (AAID), ubicación aproximada y diagnósticos técnicos de anuncios.</p>
+            <ul>
+              <li>En el Espacio Económico Europeo (EEE) y el Reino Unido, el aviso de consentimiento de Google UMP te permite elegir o modificar tus preferencias en cualquier momento.</li>
+              <li>En los estados de EE. UU. aplicables (CCPA/CPRA), tu preferencia de privacidad se sincroniza con Unity Ads y Liftoff Monetize antes de iniciar los anuncios.</li>
+              <li>Puedes gestionar la privacidad publicitaria desde «Opciones de privacidad de anuncios» dentro de Ajustes o en la configuración de Android.</li>
+            </ul>
+            <ul>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a></li>
+              <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Política de privacidad de Unity</a></li>
+              <li><a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Política de privacidad de Liftoff Monetize (Vungle)</a></li>
+              <li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-5">
+            <h2 id="sec-es-5">5. Diagnóstico y analítica (Firebase)</h2>
+            <p>Usamos servicios de Google Firebase — <strong>Firebase Analytics</strong>, <strong>Crashlytics</strong>, <strong>Remote Config</strong>, <strong>Cloud Firestore</strong>, <strong>Realtime Database</strong> y <strong>Firebase Authentication</strong> (sesión anónima) — para detectar fallos, supervisar la estabilidad, ajustar la configuración remota, operar las salas online opcionales y entender el uso agregado. Nunca se envían cartas, manos ni texto libre.</p>
+            <ul>
+              <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacidad y seguridad de Firebase</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-6">
+            <h2 id="sec-es-6">6. Comentarios voluntarios y denuncias</h2>
+            <p>Si decides enviar un comentario o denunciar un nombre ofensivo en una partida online, solo se guarda tu mensaje o motivo junto con la versión de la app y tu identificador anónimo en Cloud Firestore para que JarmSoft lo revise. No se solicita correo electrónico.</p>
+          </section>
+          <section aria-labelledby="sec-es-7">
+            <h2 id="sec-es-7">7. Google Play Games Services (opcional)</h2>
+            <p>Si decides iniciar sesión en Google Play Games Services, Google gestiona tu perfil y logros conforme a su Política de privacidad. Es completamente opcional.</p>
+          </section>
+          <section aria-labelledby="sec-es-8">
+            <h2 id="sec-es-8">8. Compras integradas (RevenueCat y Google Play)</h2>
+            <p>El desbloqueo único opcional «Sin anuncios · Pro» se cobra de forma segura mediante Google Play y se valida con RevenueCat mediante identificadores anónimos. JarmSoft nunca ve ni almacena tarjetas bancarias.</p>
+            <ul>
+              <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad de RevenueCat</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="sec-es-9">
+            <h2 id="sec-es-9">9. Seguridad, conservación y borrado</h2>
+            <p>Todas las comunicaciones externas viajan cifradas (HTTPS/TLS). Los datos locales permanecen en tu dispositivo hasta que borres los datos de la app o la desinstales.</p>
+          </section>
+          <section aria-labelledby="sec-es-10">
+            <h2 id="sec-es-10">10. Privacidad de menores</h2>
+            <p>Esta aplicación no está dirigida a menores de 13 años (o la edad mínima legal en tu país). No recopilamos datos personales de menores de forma consciente.</p>
+          </section>
+          <section aria-labelledby="sec-es-11">
+            <h2 id="sec-es-11">11. Tus derechos (RGPD y CCPA)</h2>
+            <p>Cuando proceda el RGPD o la CCPA/CPRA, puedes ejercer derechos de acceso, rectificación, supresión, limitación, retirar tu consentimiento en cualquier momento y reclamar ante tu autoridad de control (como la AEPD). JarmSoft no vende datos personales.</p>
+          </section>
+          <section aria-labelledby="sec-es-12">
+            <h2 id="sec-es-12">12. Cambios en esta política</h2>
+            <p>Podemos actualizar esta Política de privacidad periódicamente; los cambios entran en vigor al publicarse en esta página.</p>
+          </section>
+          <section aria-labelledby="sec-es-13">
+            <h2 id="sec-es-13">13. Contacto</h2>
+            <p>Si tienes cualquier pregunta sobre esta Política de privacidad, puedes contactar con JarmSoft por correo electrónico.</p>
+            <div class="legal-contact-card">
+              <p>¿Tienes alguna consulta sobre este documento? Escribe a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+
+        <article class="legal-doc" data-lang="pt" hidden data-title="Política de privacidade — Fodinha · Oh Hell! | JarmSoft" data-description="Política de privacidade de Fodinha / Oh Hell! / La Pocha, desenvolvida pela JarmSoft." data-updated="Dezembro de 2026">
+          <section aria-labelledby="sec-pt-1">
+            <h2 id="sec-pt-1">1. Introdução</h2>
+            <p>Esta Política de privacidade aplica-se ao aplicativo <strong>Fodinha / Oh Hell! / La Pocha</strong> (pacote <code>com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha</code>), desenvolvido e publicado pela JarmSoft.</p>
+          </section>
+          <section aria-labelledby="sec-pt-2">
+            <h2 id="sec-pt-2">2. Dados salvos no seu dispositivo</h2>
+            <p>Não é necessário criar conta nem fazer login. Preferências, estatísticas, progresso na Liga e partidas salvas ficam armazenados localmente no seu dispositivo.</p>
+          </section>
+          <section aria-labelledby="sec-pt-3">
+            <h2 id="sec-pt-3">3. Modo Grupo e Multijogador Online</h2>
+            <p>Você pode jogar totalmente offline. Ao usar o modo local (Wi-Fi) ou salas online opcionais (Firebase Realtime Database), apenas os dados técnicos mínimos da partida e o apelido escolhido são trocados durante o jogo.</p>
+          </section>
+          <section aria-labelledby="sec-pt-4">
+            <h2 id="sec-pt-4">4. Publicidade e Mediação (AdMob, Unity Ads e Liftoff Monetize)</h2>
+            <p>A versão gratuita exibe anúncios via Google AdMob, Unity Ads e Liftoff Monetize (Vungle). Você pode gerenciar o consentimento de anúncios a qualquer momento nas configurações do aplicativo ou do Android.</p>
+          </section>
+          <section aria-labelledby="sec-pt-5">
+            <h2 id="sec-pt-5">5. Diagnóstico e Analítica (Firebase)</h2>
+            <p>Usamos Firebase Analytics, Crashlytics, Remote Config, Firestore, Realtime Database e autenticação anônima para estabilidade, diagnóstico de erros e funcionamento das salas online.</p>
+          </section>
+          <section aria-labelledby="sec-pt-6">
+            <h2 id="sec-pt-6">6. Compras no App (RevenueCat e Google Play)</h2>
+            <p>A compra única opcional “Sem Anúncios · Pro” é processada exclusivamente pelo Google Play e validada via RevenueCat. A JarmSoft nunca acessa dados de cartão.</p>
+          </section>
+          <section aria-labelledby="sec-pt-7">
+            <h2 id="sec-pt-7">7. Contato</h2>
+            <div class="legal-contact-card">
+              <p>Dúvidas sobre este documento? Escreva para a JarmSoft:</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+
+        <article class="legal-doc" data-lang="fr" hidden data-title="Politique de confidentialité — L’Ascenseur · Oh Hell! | JarmSoft" data-description="Politique de confidentialité de L’Ascenseur / Oh Hell! par JarmSoft." data-updated="Décembre 2026">
+          <section aria-labelledby="sec-fr-1">
+            <h2 id="sec-fr-1">1. Présentation</h2>
+            <p>Cette Politique de confidentialité s’applique à <strong>L’Ascenseur / Oh Hell! / La Pocha</strong> (<code>com.jarmsoft.pocha.ohhell.whist.kachuful.fodinha</code>), publiée par JarmSoft.</p>
+          </section>
+          <section aria-labelledby="sec-fr-2">
+            <h2 id="sec-fr-2">2. Données locales et jeu hors ligne</h2>
+            <p>Aucun compte n’est requis. Vos réglages, statistiques et parties enregistrées restent stockés localement sur votre appareil.</p>
+          </section>
+          <section aria-labelledby="sec-fr-3">
+            <h2 id="sec-fr-3">3. Publicité et Médiation (AdMob, Unity Ads et Liftoff Monetize)</h2>
+            <p>La version gratuite affiche des annonces via Google AdMob, Unity Ads et Liftoff Monetize (Vungle), conformément à vos choix de consentement Google UMP (RGPD/CCPA).</p>
+          </section>
+          <section aria-labelledby="sec-fr-4">
+            <h2 id="sec-fr-4">4. Firebase et Achats intégrés</h2>
+            <p>Nous utilisons Firebase (Analytics, Crashlytics, Remote Config, Firestore, Realtime Database et authentification anonyme) ainsi que Google Play et RevenueCat pour l’achat unique optionnel « Sans pub · Pro ».</p>
+          </section>
+          <section aria-labelledby="sec-fr-5">
+            <h2 id="sec-fr-5">5. Contact</h2>
+            <div class="legal-contact-card">
+              <p>Une question sur ce document ? Contactez JarmSoft :</p>
+              <a class="legal-contact-email" href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+            </div>
+          </section>
+        </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>© 2026 JarmSoft</span>
+        <nav class="footer-links" aria-label="Legal and support" data-i18n-aria="navLegalSupport">
+          <a href="https://jarmsoft.github.io/" data-i18n="home">Home</a>
+          <a href="terms-ohhell.html" data-i18n="terms">Terms of Use</a>
+          <a href="privacy.html" data-i18n="generalPrivacy">General Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=7895326224582492458" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="mailto:jarmsoft@gmail.com" data-i18n="support">Support</a>
+          <a href="mailto:jarmsoft@gmail.com">jarmsoft@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/legal.js" defer></script>
+</body>
+</html>
