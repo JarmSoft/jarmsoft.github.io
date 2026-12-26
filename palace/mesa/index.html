@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Palace</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+         justify-content: center; background: #0d4a37; color: #f4efe2;
+         font-family: system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; width: 100%; }
+  .brand-symbol { font-size: 3rem; margin-bottom: 8px; line-height: 1; user-select: none; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; }
+  p { font-size: 1.1rem; line-height: 1.4; }
+  .loading { margin-top: 16px; font-size: 1rem; color: #f5d47a; font-style: italic; }
+  a.big { display: block; margin-top: 24px; padding: 20px 16px;
+          background: #f5d47a; color: #07211d; font-size: 1.4rem;
+          font-weight: 700; border-radius: 14px; text-decoration: none;
+          transition: background-color 0.15s ease, transform 0.1s ease; }
+  a.big:hover { background: #ffe399; }
+  a.big:active { transform: scale(0.98); }
+  a.big:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand-symbol" aria-hidden="true">
+    <svg width="72" height="72" viewBox="0 0 72 72" focusable="false">
+      <rect x="8" y="10" width="16" height="22" rx="3" fill="#175248" stroke="#f5d47a" stroke-width="1.8"/>
+      <rect x="28" y="10" width="16" height="22" rx="3" fill="#175248" stroke="#f5d47a" stroke-width="1.8"/>
+      <rect x="48" y="10" width="16" height="22" rx="3" fill="#175248" stroke="#f5d47a" stroke-width="1.8"/>
+      <rect x="14" y="28" width="24" height="32" rx="4" transform="rotate(-10 26 44)" fill="#fffdf8" stroke="#d9a441" stroke-width="2"/>
+      <text x="26" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#c82838" transform="rotate(-10 26 44)">2♥</text>
+      <rect x="34" y="26" width="24" height="32" rx="4" transform="rotate(8 46 42)" fill="#fffdf8" stroke="#d9a441" stroke-width="2"/>
+      <text x="46" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#161e24" transform="rotate(8 46 42)">10♠</text>
+    </svg>
+  </div>
+  <h1 id="name">Palace</h1>
+  <p id="msg" aria-live="polite"></p>
+  <div id="loader" class="loading" aria-live="polite" hidden></div>
+  <a id="btn" class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.palace.shed.vandtia.pesten.karma" hidden></a>
+</main>
+<script>
+(function () {
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.jarmsoft.palace.shed.vandtia.pesten.karma';
+  var dict = {
+    en: {
+      invite: 'You have been invited to a {n} table. Install the game and the table will open.',
+      generic: '{n}, the classic 3-layer card game.',
+      download: 'Download {n}',
+      redirecting: 'Opening Google Play Store...',
+      androidOnly: 'Group mode is only available on Android for now.'
+    },
+    es: {
+      invite: 'Te han invitado a una mesa de {n}. Instala el juego y se abrirá la mesa.',
+      generic: '{n}, el clásico juego de cartas en 3 capas.',
+      download: 'Descargar {n}',
+      redirecting: 'Abriendo Google Play Store...',
+      androidOnly: 'El modo grupo solo está disponible en Android por ahora.'
+    },
+    es_419: {
+      invite: 'Te invitaron a una mesa de {n}. Instala el juego y la mesa se abrirá.',
+      generic: '{n}, el clásico juego de cartas en 3 capas.',
+      download: 'Descargar {n}',
+      redirecting: 'Abriendo Google Play Store...',
+      androidOnly: 'Por ahora, el modo grupo solo está disponible en Android.'
+    },
+    sv: {
+      invite: 'Du har bjudits in till ett {n}-bord. Installera spelet så öppnas bordet.',
+      generic: '{n}, det klassiska kortspelet i 3 lager.',
+      download: 'Ladda ner {n}',
+      redirecting: 'Öppnar Google Play Store...',
+      androidOnly: 'Gruppläget är bara tillgängligt på Android än så länge.'
+    },
+    nl: {
+      invite: 'Je bent uitgenodigd voor een {n}-tafel. Installeer het spel en de tafel opent.',
+      generic: '{n}, het klassieke kaartspel in 3 lagen.',
+      download: '{n} downloaden',
+      redirecting: 'Google Play Store wordt geopend...',
+      androidOnly: 'De groepsmodus is voorlopig alleen beschikbaar op Android.'
+    },
+    nb: {
+      invite: 'Du er invitert til et {n}-bord. Installer spillet så åpnes bordet.',
+      generic: '{n}, det klassiske kortspillet i 3 lag.',
+      download: 'Last ned {n}',
+      redirecting: 'Åpner Google Play Store...',
+      androidOnly: 'Gruppemodus er kun tilgjengelig på Android foreløpig.'
+    },
+    da: {
+      invite: 'Du er inviteret til et {n}-bord. Installer spillet, så åbnes bordet.',
+      generic: '{n}, det klassiske kortspil i 3 lag.',
+      download: 'Hent {n}',
+      redirecting: 'Åbner Google Play Store...',
+      androidOnly: 'Gruppetilstand er kun tilgængelig på Android lige nu.'
+    },
+    fi: {
+      invite: 'Sinut on kutsuttu {n}-pöytään. Asenna peli, niin pöytä avautuu.',
+      generic: '{n}, klassinen kolmikerroksinen korttipeli.',
+      download: 'Lataa {n}',
+      redirecting: 'Avataan Google Play -kauppaa...',
+      androidOnly: 'Ryhmätila on toistaiseksi saatavilla vain Androidilla.'
+    },
+    fr: {
+      invite: 'Vous êtes invité à une table de {n}. Installez le jeu et la table s’ouvrira.',
+      generic: '{n}, le jeu de cartes classique en 3 niveaux.',
+      download: 'Télécharger {n}',
+      redirecting: 'Ouverture de Google Play Store...',
+      androidOnly: 'Le mode groupe n’est disponible que sur Android pour l’instant.'
+    },
+    de: {
+      invite: 'Du wurdest an einen {n}-Tisch eingeladen. Installiere das Spiel, dann öffnet sich der Tisch.',
+      generic: '{n}, das klassische Kartenspiel in 3 Ebenen.',
+      download: '{n} herunterladen',
+      redirecting: 'Google Play Store wird geöffnet...',
+      androidOnly: 'Der Gruppenmodus ist vorerst nur auf Android verfügbar.'
+    },
+    it: {
+      invite: 'Sei stato invitato a un tavolo di {n}. Installa il gioco e il tavolo si aprirà.',
+      generic: '{n}, il classico gioco di carte a 3 livelli.',
+      download: 'Scarica {n}',
+      redirecting: 'Apertura di Google Play Store...',
+      androidOnly: 'La modalità gruppo è disponibile solo su Android per ora.'
+    },
+    pt: {
+      invite: 'Você foi convidado para uma mesa de {n}. Instale o jogo e a mesa vai abrir.',
+      generic: '{n}, o clássico jogo de cartas em 3 camadas.',
+      download: 'Baixar {n}',
+      redirecting: 'Abrindo a Google Play Store...',
+      androidOnly: 'O modo grupo está disponível apenas no Android por enquanto.'
+    }
+  };
+  var parts = (navigator.language || 'en').toLowerCase().replace(/_/g, '-').split('-');
+  var lang = parts[0];
+  var country = parts.length > 1 ? parts[parts.length - 1] : '';
+  if (lang === 'no' || lang === 'nn') lang = 'nb';
+  if (lang === 'es' && parts.length > 1 && country !== 'es') lang = 'es_419';
+  if (!dict[lang]) lang = 'en';
+  var text = dict[lang];
+  var name = 'Palace';
+  if (lang === 'en' && (country === 'gb' || country === 'ie')) name = 'Shed';
+  else if (lang === 'sv') name = 'Vändtia';
+  else if (lang === 'nl') name = 'Zweeds Pesten';
+  else if (lang === 'nb') name = 'Mattis';
+  else if (lang === 'fr') name = 'Danish';
+  else if (lang === 'es' || lang === 'es_419') name = 'Palacio';
+  else if (lang === 'it') name = 'Palazzo';
+  else if (lang === 'pt') name = 'Palácio';
+  function t(key) { return text[key].replace('{n}', name); }
+  document.documentElement.lang = lang.replace('_', '-');
+  document.title = name;
+
+  var title = document.getElementById('name');
+  var msg = document.getElementById('msg');
+  var loader = document.getElementById('loader');
+  var btn = document.getElementById('btn');
+  var hash = location.hash.slice(1);
+  var isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  title.textContent = name;
+
+  if (isIos) {
+    msg.textContent = text.androidOnly;
+    return;
+  }
+  msg.textContent = hash ? t('invite') : t('generic');
+  btn.textContent = t('download');
+  btn.hidden = false;
+  if (!hash) return;
+
+  var url = PLAY + '&referrer=' +
+    encodeURIComponent('invite=' + encodeURIComponent(hash));
+  btn.href = url;
+  if (isAndroid) {
+    if (loader) {
+      loader.textContent = text.redirecting;
+      loader.hidden = false;
+    }
+    location.replace(url);
+  }
+})();
+</script>
+</body>
+</html>
