@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Cambio</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+         justify-content: center; background: #0d4a37; color: #f4efe2;
+         font-family: system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; width: 100%; }
+  .brand-symbol { font-size: 3rem; margin-bottom: 8px; line-height: 1; user-select: none; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; }
+  p { font-size: 1.1rem; line-height: 1.4; }
+  .loading { margin-top: 16px; font-size: 1rem; color: #f5c451; font-style: italic; }
+  a.big { display: block; margin-top: 24px; padding: 20px 16px;
+          background: #f5c451; color: #1b1b1b; font-size: 1.4rem;
+          font-weight: 700; border-radius: 14px; text-decoration: none;
+          transition: background-color 0.15s ease, transform 0.1s ease; }
+  a.big:hover { background: #ffd778; }
+  a.big:active { transform: scale(0.98); }
+  a.big:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand-symbol" aria-hidden="true"><svg width="68" height="68" viewBox="0 0 68 68" focusable="false"><rect x="10" y="12" width="22" height="28" rx="4" fill="#17382e" stroke="#f5c451" stroke-width="2"/><rect x="36" y="12" width="22" height="28" rx="4" fill="#17382e" stroke="#f5c451" stroke-width="2"/><rect x="10" y="44" width="22" height="16" rx="4" fill="#f7f2e6" stroke="#c89632" stroke-width="2"/><rect x="36" y="44" width="22" height="16" rx="4" fill="#f7f2e6" stroke="#c89632" stroke-width="2"/><text x="21" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#c8322b">K♥</text><text x="47" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#1c2226">A♠</text></svg></div>
+  <h1 id="name">Cambio</h1>
+  <p id="msg" aria-live="polite"></p>
+  <div id="loader" class="loading" aria-live="polite" hidden></div>
+  <a id="btn" class="big" href="https://play.google.com/store/apps/details?id=com.jarmsoft.cambio.dutch.tamalou.golf.kaboo" hidden></a>
+</main>
+<script>
+(function () {
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.jarmsoft.cambio.dutch.tamalou.golf.kaboo';
+  var dict = {
+    en: {
+      invite: 'You have been invited to a {n} table. Install the game and the table will open.',
+      generic: '{n}, the memory card game.',
+      download: 'Download {n}',
+      redirecting: 'Opening Google Play Store...',
+      androidOnly: 'Group mode is only available on Android for now.'
+    },
+    es: {
+      invite: 'Te han invitado a una mesa de {n}. Instala el juego y se abrirá la mesa.',
+      generic: '{n}, el juego de cartas y memoria.',
+      download: 'Descargar {n}',
+      redirecting: 'Abriendo Google Play Store...',
+      androidOnly: 'El modo grupo solo está disponible en Android por ahora.'
+    },
+    es_419: {
+      invite: 'Te invitaron a una mesa de {n}. Instala el juego y la mesa se abrirá.',
+      generic: '{n}, el juego de cartas y memoria.',
+      download: 'Descargar {n}',
+      redirecting: 'Abriendo Google Play Store...',
+      androidOnly: 'Por ahora, el modo grupo solo está disponible en Android.'
+    },
+    de: {
+      invite: 'Du wurdest an einen {n}-Tisch eingeladen. Installiere das Spiel, dann öffnet sich der Tisch.',
+      generic: '{n}, das Kartenspiel.',
+      download: '{n} herunterladen',
+      redirecting: 'Google Play Store wird geöffnet...',
+      androidOnly: 'Der Gruppenmodus ist vorerst nur auf Android verfügbar.'
+    },
+    fr: {
+      invite: 'Vous êtes invité à une table de {n}. Installez le jeu et la table s’ouvrira.',
+      generic: '{n}, le jeu de cartes et de mémoire.',
+      download: 'Télécharger {n}',
+      redirecting: 'Ouverture de Google Play Store...',
+      androidOnly: 'Le mode groupe n’est disponible que sur Android pour l’instant.'
+    },
+    it: {
+      invite: 'Sei stato invitato a un tavolo di {n}. Installa il gioco e il tavolo si aprirà.',
+      generic: '{n}, il gioco di carte e memoria.',
+      download: 'Scarica {n}',
+      redirecting: 'Apertura di Google Play Store...',
+      androidOnly: 'La modalità gruppo, per ora, è disponibile solo su Android.'
+    },
+    pt: {
+      invite: 'Você foi convidado para uma mesa de {n}. Instale o jogo e a mesa vai abrir.',
+      generic: '{n}, o jogo de cartas e memória.',
+      download: 'Baixar {n}',
+      redirecting: 'Abrindo a Google Play Store...',
+      androidOnly: 'O modo grupo está disponível apenas no Android por enquanto.'
+    },
+    pt_PT: {
+      invite: 'Foste convidado para uma mesa de {n}. Instala o jogo e a mesa vai abrir.',
+      generic: '{n}, o jogo de cartas e memória.',
+      download: 'Descarregar {n}',
+      redirecting: 'A abrir a Google Play Store...',
+      androidOnly: 'O modo grupo está disponível apenas para Android por enquanto.'
+    },
+    nl: {
+      invite: 'Je bent uitgenodigd voor een tafel van {n}. Installeer het spel en de tafel gaat open.',
+      generic: '{n}, het kaartspel.',
+      download: '{n} downloaden',
+      redirecting: 'Google Play Store wordt geopend...',
+      androidOnly: 'De groepsmodus is voorlopig alleen beschikbaar op Android.'
+    },
+    pl: {
+      invite: 'Zaproszono Cię do stołu w grze {n}. Zainstaluj grę, a stół się otworzy.',
+      generic: '{n}, gra karciana.',
+      download: 'Pobierz {n}',
+      redirecting: 'Otwieranie Sklepu Google Play...',
+      androidOnly: 'Tryb grupowy jest na razie dostępny tylko na Androidzie.'
+    }
+  };
+  var parts = (navigator.language || 'en').toLowerCase().replace(/_/g, '-').split('-');
+  var lang = parts[0];
+  var country = parts.length > 1 ? parts[parts.length - 1] : '';
+  if (lang === 'pt' && country === 'pt') lang = 'pt_PT';
+  if (lang === 'es' && parts.length > 1 && country !== 'es') lang = 'es_419';
+  if (!dict[lang]) lang = 'en';
+  var text = dict[lang];
+  var name = 'Cambio';
+  if (lang === 'fr') name = 'Dutch';
+  else if (lang === 'pl') name = 'Kaktus';
+  else if (lang === 'nl') name = 'Cactus';
+  else if (lang === 'en' && (country === 'us' || country === 'ca')) name = 'Golf';
+  else if (lang === 'en' && (country === 'au' || country === 'nz')) name = 'Kaboo';
+  function t(key) { return text[key].replace('{n}', name); }
+  document.documentElement.lang = lang.replace('_', '-');
+  document.title = name;
+
+  var title = document.getElementById('name');
+  var msg = document.getElementById('msg');
+  var loader = document.getElementById('loader');
+  var btn = document.getElementById('btn');
+  var hash = location.hash.slice(1);
+  var isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  title.textContent = name;
+
+  if (isIos) {
+    msg.textContent = text.androidOnly;
+    return;
+  }
+  msg.textContent = hash ? t('invite') : t('generic');
+  btn.textContent = t('download');
+  btn.hidden = false;
+  if (!hash) return;
+
+  var url = PLAY + '&referrer=' +
+    encodeURIComponent('invite=' + encodeURIComponent(hash));
+  btn.href = url;
+  if (isAndroid) {
+    if (loader) {
+      loader.textContent = text.redirecting;
+      loader.hidden = false;
+    }
+    location.replace(url);
+  }
+})();
+</script>
+</body>
+</html>
