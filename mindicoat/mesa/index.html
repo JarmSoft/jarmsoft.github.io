@@ -48,6 +48,7 @@
   var dict = {
     en: {
       invite: 'You have been invited to a Mindi Coat table. Install the game and the table will open.',
+      duel: 'You have been challenged in Mindi Coat with the exact same cards. Install the game and the duel will open.',
       generic: 'Mindi Coat, the Mendikot card game.',
       download: 'Download Mindi Coat',
       redirecting: 'Opening Google Play Store...',
@@ -56,6 +57,7 @@
     },
     es: {
       invite: 'Te han invitado a una mesa de Mindi Coat. Instala el juego y se abrirá la mesa.',
+      duel: 'Te han retado a superar una mano de Mindi Coat con las mismas cartas. Instala el juego y se abrirá el duelo.',
       generic: 'Mindi Coat, el juego de cartas Mendikot.',
       download: 'Descargar Mindi Coat',
       redirecting: 'Abriendo Google Play Store...',
@@ -178,7 +180,8 @@
     btn.hidden = false;
     return;
   }
-  msg.textContent = hash ? text.invite : text.generic;
+  var isDuel = /(^|&)d=1(&|$)/.test(hash);
+  msg.textContent = hash ? (isDuel ? (text.duel || text.invite) : text.invite) : text.generic;
   btn.textContent = text.download;
   btn.hidden = false;
   if (!hash) return;

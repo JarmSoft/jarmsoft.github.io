@@ -39,6 +39,7 @@
   var dict = {
     en: {
       invite: 'You have been invited to a {n} table. Install the game and the table will open.',
+      duel: 'You have been challenged in {n} with the exact same cards. Install the game and the duel will open.',
       generic: '{n}, the memory card game.',
       download: 'Download {n}',
       redirecting: 'Opening Google Play Store...',
@@ -46,6 +47,7 @@
     },
     es: {
       invite: 'Te han invitado a una mesa de {n}. Instala el juego y se abrirá la mesa.',
+      duel: 'Te han retado a superar una mano de {n} con las mismas cartas. Instala el juego y se abrirá el duelo.',
       generic: '{n}, el juego de cartas y memoria.',
       download: 'Descargar {n}',
       redirecting: 'Abriendo Google Play Store...',
@@ -138,7 +140,8 @@
     msg.textContent = text.androidOnly;
     return;
   }
-  msg.textContent = hash ? t('invite') : t('generic');
+  var isDuel = /(^|&)d=1(&|$)/.test(hash);
+  msg.textContent = hash ? (isDuel && text.duel ? t('duel') : t('invite')) : t('generic');
   btn.textContent = t('download');
   btn.hidden = false;
   if (!hash) return;

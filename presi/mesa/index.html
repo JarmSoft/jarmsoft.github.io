@@ -73,6 +73,7 @@
     },
     en: {
       invite: 'You have been invited to a Presi table. Install the game and the table will open.',
+      duel: 'You have been challenged in Presi with the exact same cards. Install the game and the duel will open.',
       generic: 'Presi, the President card game.',
       download: 'Download Presi',
       redirecting: 'Opening Google Play Store...',
@@ -81,6 +82,7 @@
     },
     es: {
       invite: 'Te han invitado a una mesa de Presi. Instala el juego y se abrirá la mesa.',
+      duel: 'Te han retado a superar una mano de Presi con las mismas cartas. Instala el juego y se abrirá el duelo.',
       generic: 'Presi, el juego de cartas del presidente.',
       download: 'Descargar Presi',
       redirecting: 'Abriendo Google Play Store...',
@@ -211,7 +213,8 @@
     btn.hidden = false;
     return;
   }
-  msg.textContent = hash ? text.invite : text.generic;
+  var isDuel = /(^|&)d=1(&|$)/.test(hash);
+  msg.textContent = hash ? (isDuel ? (text.duel || text.invite) : text.invite) : text.generic;
   btn.textContent = text.download;
   btn.hidden = false;
   if (!hash) return;
