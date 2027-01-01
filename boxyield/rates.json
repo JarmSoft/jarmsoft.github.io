@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T13:56:54.356Z",
+  "updatedAt": "2027-01-01T14:34:35.577Z",
   "rates": {
     "ARS": {
       "name": "Repo 1d",
@@ -12,14 +12,14 @@
     "BRL": {
       "name": "Selic",
       "value": 13.65,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "Banco Central do Brasil",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados/ultimos/1?formato=json"
     },
     "CAD": {
       "name": "CORRA",
-      "value": 2.83,
-      "date": "2026-12-29",
+      "value": 2.87,
+      "date": "2026-12-30",
       "source": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?recent=1"
     },
@@ -54,7 +54,7 @@
     "ILS": {
       "name": "SHIR",
       "value": 3.25,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "Bank of Israel",
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/?format=csv&lastNObservations=1"
     },
